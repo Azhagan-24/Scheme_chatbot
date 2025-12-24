@@ -1,0 +1,2221 @@
+{
+  "metadata": {
+    "database": "central_government",
+    "collection": "employment",
+    "exported_at": "2025-07-26T22:40:39.713092",
+    "total_schemes": 80,
+    "export_source": "MongoDB Atlas"
+  },
+  "schemes": [
+    {
+      "_id": "6880d4be5cec5b6d6a0d054f",
+      "scheme_name": "Rashtriya Swayamsevak Sangh Employment Scheme",
+      "description": "Employment generation through community service and social development programs",
+      "ministry": "Ministry of Labour and Employment",
+      "eligibility": [
+        "Indian Citizens",
+        "18-60 years",
+        "Community service oriented"
+      ],
+      "benefits": [
+        "Monthly stipend",
+        "Skill development",
+        "Community recognition"
+      ],
+      "application_process": "Apply through RSS local units",
+      "required_documents": [
+        "Aadhaar Card",
+        "Address Proof",
+        "Character Certificate"
+      ],
+      "official_website": "https://rss.org/employment",
+      "scheme_type": "Employment",
+      "target_beneficiaries": "Rural and Urban youth",
+      "geographical_coverage": "Pan India",
+      "government_level": "central",
+      "last_updated": "2025-07-23T12:25:34.013000",
+      "data_source": "Additional Employment Schemes Scraper Phase 2",
+      "scraping_timestamp": "2025-07-23T12:25:34.014000",
+      "migration_date": "2025-07-23T14:17:48.378000",
+      "migrated_from": "Scheme_chatbot.central_government.employment"
+    },
+    {
+      "_id": "6880d4be5cec5b6d6a0d0550",
+      "scheme_name": "Digital India Employment Mission",
+      "description": "Creating employment opportunities in digital technology and IT sector",
+      "ministry": "Ministry of Electronics and Information Technology",
+      "eligibility": [
+        "Graduate/Diploma holders",
+        "Basic computer knowledge",
+        "18-35 years"
+      ],
+      "benefits": [
+        "Job placement",
+        "Digital skills training",
+        "Certification"
+      ],
+      "application_process": "Online application through Digital India portal",
+      "required_documents": [
+        "Educational certificates",
+        "Aadhaar Card",
+        "Bank details"
+      ],
+      "official_website": "https://digitalindia.gov.in/employment",
+      "scheme_type": "Employment",
+      "target_beneficiaries": "Tech-skilled youth",
+      "geographical_coverage": "All states",
+      "government_level": "central",
+      "last_updated": "2025-07-23T12:25:34.423000",
+      "data_source": "Additional Employment Schemes Scraper Phase 2",
+      "scraping_timestamp": "2025-07-23T12:25:34.423000",
+      "migration_date": "2025-07-23T14:17:48.378000",
+      "migrated_from": "Scheme_chatbot.central_government.employment"
+    },
+    {
+      "_id": "6880d4be5cec5b6d6a0d0551",
+      "scheme_name": "Skill Development for Manufacturing Employment",
+      "description": "Training and employment in manufacturing sector under Make in India",
+      "ministry": "Ministry of Skill Development and Entrepreneurship",
+      "eligibility": [
+        "10th pass minimum",
+        "18-40 years",
+        "Interest in manufacturing"
+      ],
+      "benefits": [
+        "Industry training",
+        "Job guarantee",
+        "Financial assistance"
+      ],
+      "application_process": "Apply through NSDC partner institutes",
+      "required_documents": [
+        "Educational certificates",
+        "Aadhaar Card",
+        "Medical certificate"
+      ],
+      "official_website": "https://msde.gov.in/manufacturing-employment",
+      "scheme_type": "Employment",
+      "target_beneficiaries": "Manufacturing sector workers",
+      "geographical_coverage": "Industrial areas nationwide",
+      "government_level": "central",
+      "last_updated": "2025-07-23T12:25:34.618000",
+      "data_source": "Additional Employment Schemes Scraper Phase 2",
+      "scraping_timestamp": "2025-07-23T12:25:34.618000",
+      "migration_date": "2025-07-23T14:17:48.378000",
+      "migrated_from": "Scheme_chatbot.central_government.employment"
+    },
+    {
+      "_id": "6880d4be5cec5b6d6a0d0552",
+      "scheme_name": "National Apprenticeship Promotion Scheme (NAPS)",
+      "description": "Promoting apprenticeship training and employment opportunities",
+      "ministry": "Ministry of Skill Development and Entrepreneurship",
+      "eligibility": [
+        "8th pass and above",
+        "14-40 years",
+        "Industry partnership"
+      ],
+      "benefits": [
+        "Stipend during training",
+        "Job placement",
+        "Industry certification"
+      ],
+      "application_process": "Register through apprenticeship portal",
+      "required_documents": [
+        "Educational certificates",
+        "Aadhaar Card",
+        "Age proof"
+      ],
+      "official_website": "https://apprenticeship.gov.in",
+      "scheme_type": "Employment",
+      "target_beneficiaries": "Industrial apprentices",
+      "geographical_coverage": "Pan India",
+      "government_level": "central",
+      "last_updated": "2025-07-23T12:25:34.751000",
+      "data_source": "Additional Employment Schemes Scraper Phase 2",
+      "scraping_timestamp": "2025-07-23T12:25:34.751000",
+      "migration_date": "2025-07-23T14:17:48.378000",
+      "migrated_from": "Scheme_chatbot.central_government.employment"
+    },
+    {
+      "_id": "6880d4bf5cec5b6d6a0d0553",
+      "scheme_name": "Aajeevika Skills Development Programme",
+      "description": "Rural employment through skills training and livelihood programs",
+      "ministry": "Ministry of Rural Development",
+      "eligibility": [
+        "Rural residents",
+        "BPL families",
+        "18-45 years"
+      ],
+      "benefits": [
+        "Skills training",
+        "Employment linkage",
+        "Financial support"
+      ],
+      "application_process": "Apply through SRLM offices",
+      "required_documents": [
+        "BPL certificate",
+        "Aadhaar Card",
+        "Bank passbook"
+      ],
+      "official_website": "https://aajeevika.gov.in/skills",
+      "scheme_type": "Employment",
+      "target_beneficiaries": "Rural poor",
+      "geographical_coverage": "Rural areas",
+      "government_level": "central",
+      "last_updated": "2025-07-23T12:25:35.040000",
+      "data_source": "Additional Employment Schemes Scraper Phase 2",
+      "scraping_timestamp": "2025-07-23T12:25:35.040000",
+      "migration_date": "2025-07-23T14:17:48.378000",
+      "migrated_from": "Scheme_chatbot.central_government.employment"
+    },
+    {
+      "_id": "6880d4bf5cec5b6d6a0d0554",
+      "scheme_name": "Green Jobs Initiative",
+      "description": "Employment in renewable energy and environmental conservation",
+      "ministry": "Ministry of New and Renewable Energy",
+      "eligibility": [
+        "Technical qualification",
+        "Environment consciousness",
+        "18-45 years"
+      ],
+      "benefits": [
+        "Green sector employment",
+        "Technical training",
+        "Environmental impact"
+      ],
+      "application_process": "Apply through MNRE portal",
+      "required_documents": [
+        "Technical certificates",
+        "Aadhaar Card",
+        "Experience proof"
+      ],
+      "official_website": "https://mnre.gov.in/green-jobs",
+      "scheme_type": "Employment",
+      "target_beneficiaries": "Environmentally conscious youth",
+      "geographical_coverage": "All states",
+      "government_level": "central",
+      "last_updated": "2025-07-23T12:25:35.175000",
+      "data_source": "Additional Employment Schemes Scraper Phase 2",
+      "scraping_timestamp": "2025-07-23T12:25:35.175000",
+      "migration_date": "2025-07-23T14:17:48.378000",
+      "migrated_from": "Scheme_chatbot.central_government.employment"
+    },
+    {
+      "_id": "6880d4bf5cec5b6d6a0d0555",
+      "scheme_name": "Healthcare Employment Mission",
+      "description": "Creating employment opportunities in healthcare and medical sector",
+      "ministry": "Ministry of Health and Family Welfare",
+      "eligibility": [
+        "Medical/paramedical qualification",
+        "Service orientation",
+        "21-50 years"
+      ],
+      "benefits": [
+        "Healthcare jobs",
+        "Professional development",
+        "Social service"
+      ],
+      "application_process": "Apply through health department",
+      "required_documents": [
+        "Medical certificates",
+        "Registration proof",
+        "Experience letters"
+      ],
+      "official_website": "https://mohfw.gov.in/employment",
+      "scheme_type": "Employment",
+      "target_beneficiaries": "Healthcare professionals",
+      "geographical_coverage": "Pan India",
+      "government_level": "central",
+      "last_updated": "2025-07-23T12:25:35.288000",
+      "data_source": "Additional Employment Schemes Scraper Phase 2",
+      "scraping_timestamp": "2025-07-23T12:25:35.288000",
+      "migration_date": "2025-07-23T14:17:48.378000",
+      "migrated_from": "Scheme_chatbot.central_government.employment"
+    },
+    {
+      "_id": "6880d4bf5cec5b6d6a0d0556",
+      "scheme_name": "Infrastructure Employment Program",
+      "description": "Employment generation through infrastructure development projects",
+      "ministry": "Ministry of Road Transport and Highways",
+      "eligibility": [
+        "Skilled/unskilled workers",
+        "Construction experience preferred",
+        "18-55 years"
+      ],
+      "benefits": [
+        "Project-based employment",
+        "Skills enhancement",
+        "Good wages"
+      ],
+      "application_process": "Register with construction companies",
+      "required_documents": [
+        "Aadhaar Card",
+        "Skill certificates",
+        "Medical fitness"
+      ],
+      "official_website": "https://morth.gov.in/employment",
+      "scheme_type": "Employment",
+      "target_beneficiaries": "Construction workers",
+      "geographical_coverage": "National highways projects",
+      "government_level": "central",
+      "last_updated": "2025-07-23T12:25:35.391000",
+      "data_source": "Additional Employment Schemes Scraper Phase 2",
+      "scraping_timestamp": "2025-07-23T12:25:35.391000",
+      "migration_date": "2025-07-23T14:17:48.378000",
+      "migrated_from": "Scheme_chatbot.central_government.employment"
+    },
+    {
+      "_id": "6880d4bf5cec5b6d6a0d0557",
+      "scheme_name": "Cultural Heritage Employment Scheme",
+      "description": "Employment in cultural preservation and heritage tourism",
+      "ministry": "Ministry of Culture",
+      "eligibility": [
+        "Interest in culture",
+        "Local heritage knowledge",
+        "18-50 years"
+      ],
+      "benefits": [
+        "Cultural sector jobs",
+        "Heritage preservation",
+        "Tourism development"
+      ],
+      "application_process": "Apply through cultural departments",
+      "required_documents": [
+        "Educational certificates",
+        "Local residence proof",
+        "Cultural background"
+      ],
+      "official_website": "https://indiaculture.nic.in/employment",
+      "scheme_type": "Employment",
+      "target_beneficiaries": "Cultural enthusiasts",
+      "geographical_coverage": "Heritage sites nationwide",
+      "government_level": "central",
+      "last_updated": "2025-07-23T12:25:35.522000",
+      "data_source": "Additional Employment Schemes Scraper Phase 2",
+      "scraping_timestamp": "2025-07-23T12:25:35.522000",
+      "migration_date": "2025-07-23T14:17:48.378000",
+      "migrated_from": "Scheme_chatbot.central_government.employment"
+    },
+    {
+      "_id": "6880d4bf5cec5b6d6a0d0558",
+      "scheme_name": "Agriculture Technology Employment Initiative",
+      "description": "Employment in agriculture technology and mechanization",
+      "ministry": "Ministry of Agriculture and Farmers Welfare",
+      "eligibility": [
+        "Agricultural background",
+        "Technical skills",
+        "20-45 years"
+      ],
+      "benefits": [
+        "Agritech employment",
+        "Modern farming exposure",
+        "Good income"
+      ],
+      "application_process": "Apply through agriculture departments",
+      "required_documents": [
+        "Educational certificates",
+        "Aadhaar Card",
+        "Farming background proof"
+      ],
+      "official_website": "https://agricoop.gov.in/agritech-employment",
+      "scheme_type": "Employment",
+      "target_beneficiaries": "Agricultural technicians",
+      "geographical_coverage": "Agricultural states",
+      "government_level": "central",
+      "last_updated": "2025-07-23T12:25:35.658000",
+      "data_source": "Additional Employment Schemes Scraper Phase 2",
+      "scraping_timestamp": "2025-07-23T12:25:35.658000",
+      "migration_date": "2025-07-23T14:17:48.378000",
+      "migrated_from": "Scheme_chatbot.central_government.employment"
+    },
+    {
+      "_id": "6880d4bf5cec5b6d6a0d0559",
+      "scheme_name": "Tourism Employment Development Program",
+      "description": "Creating employment opportunities in tourism and hospitality sector",
+      "ministry": "Ministry of Tourism",
+      "eligibility": [
+        "Hospitality interest",
+        "Communication skills",
+        "18-40 years"
+      ],
+      "benefits": [
+        "Tourism jobs",
+        "Hospitality training",
+        "Cultural exposure"
+      ],
+      "application_process": "Register with tourism boards",
+      "required_documents": [
+        "Educational certificates",
+        "Language proficiency",
+        "Service attitude"
+      ],
+      "official_website": "https://tourism.gov.in/employment",
+      "scheme_type": "Employment",
+      "target_beneficiaries": "Tourism professionals",
+      "geographical_coverage": "Tourist destinations",
+      "government_level": "central",
+      "last_updated": "2025-07-23T12:25:35.799000",
+      "data_source": "Additional Employment Schemes Scraper Phase 2",
+      "scraping_timestamp": "2025-07-23T12:25:35.799000",
+      "migration_date": "2025-07-23T14:17:48.378000",
+      "migrated_from": "Scheme_chatbot.central_government.employment"
+    },
+    {
+      "_id": "6880d4bf5cec5b6d6a0d055a",
+      "scheme_name": "Sports Employment Promotion Scheme",
+      "description": "Employment opportunities in sports development and management",
+      "ministry": "Ministry of Youth Affairs and Sports",
+      "eligibility": [
+        "Sports background",
+        "Physical fitness",
+        "18-35 years"
+      ],
+      "benefits": [
+        "Sports sector jobs",
+        "Athletic development",
+        "Youth engagement"
+      ],
+      "application_process": "Apply through sports authorities",
+      "required_documents": [
+        "Sports certificates",
+        "Physical fitness proof",
+        "Educational background"
+      ],
+      "official_website": "https://yas.nic.in/sports-employment",
+      "scheme_type": "Employment",
+      "target_beneficiaries": "Sports professionals",
+      "geographical_coverage": "Sports facilities nationwide",
+      "government_level": "central",
+      "last_updated": "2025-07-23T12:25:35.912000",
+      "data_source": "Additional Employment Schemes Scraper Phase 2",
+      "scraping_timestamp": "2025-07-23T12:25:35.912000",
+      "migration_date": "2025-07-23T14:17:48.378000",
+      "migrated_from": "Scheme_chatbot.central_government.employment"
+    },
+    {
+      "_id": "6880d4c05cec5b6d6a0d055b",
+      "scheme_name": "Fisheries Employment Enhancement Program",
+      "description": "Employment generation in fisheries and aquaculture sector",
+      "ministry": "Department of Fisheries",
+      "eligibility": [
+        "Coastal/inland areas",
+        "Fishing interest",
+        "18-50 years"
+      ],
+      "benefits": [
+        "Fisheries employment",
+        "Aquaculture training",
+        "Cooperative support"
+      ],
+      "application_process": "Register with fisheries departments",
+      "required_documents": [
+        "Residence proof",
+        "Fishing license",
+        "Community certificate"
+      ],
+      "official_website": "https://dof.gov.in/employment",
+      "scheme_type": "Employment",
+      "target_beneficiaries": "Fishing communities",
+      "geographical_coverage": "Coastal and inland areas",
+      "government_level": "central",
+      "last_updated": "2025-07-23T12:25:36.101000",
+      "data_source": "Additional Employment Schemes Scraper Phase 2",
+      "scraping_timestamp": "2025-07-23T12:25:36.101000",
+      "migration_date": "2025-07-23T14:17:48.378000",
+      "migrated_from": "Scheme_chatbot.central_government.employment"
+    },
+    {
+      "_id": "6880d4c05cec5b6d6a0d055c",
+      "scheme_name": "Textile Industry Employment Mission",
+      "description": "Creating jobs in textile manufacturing and garment industry",
+      "ministry": "Ministry of Textiles",
+      "eligibility": [
+        "Textile interest",
+        "Manual dexterity",
+        "18-45 years"
+      ],
+      "benefits": [
+        "Textile jobs",
+        "Skill development",
+        "Export opportunities"
+      ],
+      "application_process": "Apply through textile clusters",
+      "required_documents": [
+        "Educational proof",
+        "Skill certificates",
+        "Health clearance"
+      ],
+      "official_website": "https://texmin.nic.in/employment",
+      "scheme_type": "Employment",
+      "target_beneficiaries": "Textile workers",
+      "geographical_coverage": "Textile hubs",
+      "government_level": "central",
+      "last_updated": "2025-07-23T12:25:36.218000",
+      "data_source": "Additional Employment Schemes Scraper Phase 2",
+      "scraping_timestamp": "2025-07-23T12:25:36.218000",
+      "migration_date": "2025-07-23T14:17:48.378000",
+      "migrated_from": "Scheme_chatbot.central_government.employment"
+    },
+    {
+      "_id": "6880d4c05cec5b6d6a0d055d",
+      "scheme_name": "Food Processing Employment Scheme",
+      "description": "Employment in food processing and agro-based industries",
+      "ministry": "Ministry of Food Processing Industries",
+      "eligibility": [
+        "Food technology background",
+        "Quality consciousness",
+        "20-45 years"
+      ],
+      "benefits": [
+        "Food industry jobs",
+        "Technology exposure",
+        "Value addition skills"
+      ],
+      "application_process": "Register with food processing units",
+      "required_documents": [
+        "Technical certificates",
+        "Health clearance",
+        "Experience proof"
+      ],
+      "official_website": "https://mofpi.nic.in/employment",
+      "scheme_type": "Employment",
+      "target_beneficiaries": "Food processing workers",
+      "geographical_coverage": "Food processing zones",
+      "government_level": "central",
+      "last_updated": "2025-07-23T12:25:36.393000",
+      "data_source": "Additional Employment Schemes Scraper Phase 2",
+      "scraping_timestamp": "2025-07-23T12:25:36.393000",
+      "migration_date": "2025-07-23T14:17:48.378000",
+      "migrated_from": "Scheme_chatbot.central_government.employment"
+    },
+    {
+      "_id": "6880d4c05cec5b6d6a0d055e",
+      "scheme_name": "Mining Sector Employment Initiative",
+      "description": "Employment opportunities in mining and mineral processing",
+      "ministry": "Ministry of Coal and Mines",
+      "eligibility": [
+        "Technical background",
+        "Safety consciousness",
+        "21-50 years"
+      ],
+      "benefits": [
+        "Mining jobs",
+        "Safety training",
+        "Good compensation"
+      ],
+      "application_process": "Apply through mining companies",
+      "required_documents": [
+        "Technical qualifications",
+        "Safety certifications",
+        "Medical fitness"
+      ],
+      "official_website": "https://coal.nic.in/employment",
+      "scheme_type": "Employment",
+      "target_beneficiaries": "Mining professionals",
+      "geographical_coverage": "Mining areas",
+      "government_level": "central",
+      "last_updated": "2025-07-23T12:25:36.526000",
+      "data_source": "Additional Employment Schemes Scraper Phase 2",
+      "scraping_timestamp": "2025-07-23T12:25:36.526000",
+      "migration_date": "2025-07-23T14:17:48.378000",
+      "migrated_from": "Scheme_chatbot.central_government.employment"
+    },
+    {
+      "_id": "6880d4c05cec5b6d6a0d055f",
+      "scheme_name": "Cooperative Sector Employment Program",
+      "description": "Employment through cooperative societies and self-help groups",
+      "ministry": "Ministry of Cooperation",
+      "eligibility": [
+        "Cooperative mindset",
+        "Community involvement",
+        "18-55 years"
+      ],
+      "benefits": [
+        "Cooperative employment",
+        "Collective benefits",
+        "Social impact"
+      ],
+      "application_process": "Join cooperative societies",
+      "required_documents": [
+        "Membership proof",
+        "Community certificates",
+        "Contribution capacity"
+      ],
+      "official_website": "https://cooperation.gov.in/employment",
+      "scheme_type": "Employment",
+      "target_beneficiaries": "Cooperative members",
+      "geographical_coverage": "Rural and urban areas",
+      "government_level": "central",
+      "last_updated": "2025-07-23T12:25:36.638000",
+      "data_source": "Additional Employment Schemes Scraper Phase 2",
+      "scraping_timestamp": "2025-07-23T12:25:36.638000",
+      "migration_date": "2025-07-23T14:17:48.378000",
+      "migrated_from": "Scheme_chatbot.central_government.employment"
+    },
+    {
+      "_id": "6880d4c05cec5b6d6a0d0560",
+      "scheme_name": "Handicrafts Employment Revival Scheme",
+      "description": "Reviving traditional handicrafts and creating employment",
+      "ministry": "Development Commissioner Handicrafts",
+      "eligibility": [
+        "Traditional craft skills",
+        "Artistic ability",
+        "18-60 years"
+      ],
+      "benefits": [
+        "Craft employment",
+        "Skill preservation",
+        "Market linkage"
+      ],
+      "application_process": "Register with handicrafts boards",
+      "required_documents": [
+        "Craft certificates",
+        "Traditional knowledge proof",
+        "Product samples"
+      ],
+      "official_website": "https://handicrafts.nic.in/employment",
+      "scheme_type": "Employment",
+      "target_beneficiaries": "Traditional artisans",
+      "geographical_coverage": "Craft clusters nationwide",
+      "government_level": "central",
+      "last_updated": "2025-07-23T12:25:36.755000",
+      "data_source": "Additional Employment Schemes Scraper Phase 2",
+      "scraping_timestamp": "2025-07-23T12:25:36.755000",
+      "migration_date": "2025-07-23T14:17:48.378000",
+      "migrated_from": "Scheme_chatbot.central_government.employment"
+    },
+    {
+      "_id": "6880d4c05cec5b6d6a0d0561",
+      "scheme_name": "Railway Employment Generation Program",
+      "description": "Employment opportunities in railway construction and maintenance",
+      "ministry": "Ministry of Railways",
+      "eligibility": [
+        "Technical aptitude",
+        "Physical fitness",
+        "18-40 years"
+      ],
+      "benefits": [
+        "Railway jobs",
+        "Technical training",
+        "Job security"
+      ],
+      "application_process": "Apply through Railway Recruitment Boards",
+      "required_documents": [
+        "Educational certificates",
+        "Medical fitness",
+        "Age proof"
+      ],
+      "official_website": "https://indianrailways.gov.in/employment",
+      "scheme_type": "Employment",
+      "target_beneficiaries": "Railway professionals",
+      "geographical_coverage": "Railway network areas",
+      "government_level": "central",
+      "last_updated": "2025-07-23T12:25:36.888000",
+      "data_source": "Additional Employment Schemes Scraper Phase 2",
+      "scraping_timestamp": "2025-07-23T12:25:36.888000",
+      "migration_date": "2025-07-23T14:17:48.378000",
+      "migrated_from": "Scheme_chatbot.central_government.employment"
+    },
+    {
+      "_id": "6880d4c15cec5b6d6a0d0562",
+      "scheme_name": "Shipping and Port Employment Initiative",
+      "description": "Employment in shipping, ports and maritime sector",
+      "ministry": "Ministry of Ports, Shipping and Waterways",
+      "eligibility": [
+        "Maritime interest",
+        "Physical fitness",
+        "18-45 years"
+      ],
+      "benefits": [
+        "Maritime employment",
+        "International exposure",
+        "Good wages"
+      ],
+      "application_process": "Apply through port authorities",
+      "required_documents": [
+        "Educational certificates",
+        "Medical clearance",
+        "Seafaring aptitude"
+      ],
+      "official_website": "https://shipping.gov.in/employment",
+      "scheme_type": "Employment",
+      "target_beneficiaries": "Maritime professionals",
+      "geographical_coverage": "Coastal areas and ports",
+      "government_level": "central",
+      "last_updated": "2025-07-23T12:25:37.002000",
+      "data_source": "Additional Employment Schemes Scraper Phase 2",
+      "scraping_timestamp": "2025-07-23T12:25:37.002000",
+      "migration_date": "2025-07-23T14:17:48.378000",
+      "migrated_from": "Scheme_chatbot.central_government.employment"
+    },
+    {
+      "_id": "6880d4c15cec5b6d6a0d0563",
+      "scheme_name": "Defense Production Employment Scheme",
+      "description": "Employment in defense manufacturing and ordnance factories",
+      "ministry": "Ministry of Defence",
+      "eligibility": [
+        "Technical qualifications",
+        "Security clearance",
+        "21-45 years"
+      ],
+      "benefits": [
+        "Defense jobs",
+        "Technical expertise",
+        "National service"
+      ],
+      "application_process": "Apply through defense establishments",
+      "required_documents": [
+        "Technical certificates",
+        "Security clearance",
+        "Character verification"
+      ],
+      "official_website": "https://mod.gov.in/defense-employment",
+      "scheme_type": "Employment",
+      "target_beneficiaries": "Defense production workers",
+      "geographical_coverage": "Defense production centers",
+      "government_level": "central",
+      "last_updated": "2025-07-23T12:25:37.112000",
+      "data_source": "Additional Employment Schemes Scraper Phase 2",
+      "scraping_timestamp": "2025-07-23T12:25:37.112000",
+      "migration_date": "2025-07-23T14:17:48.378000",
+      "migrated_from": "Scheme_chatbot.central_government.employment"
+    },
+    {
+      "_id": "6880d4c15cec5b6d6a0d0564",
+      "scheme_name": "Postal Services Employment Program",
+      "description": "Employment opportunities in postal and communication services",
+      "ministry": "Department of Posts",
+      "eligibility": [
+        "Communication skills",
+        "Service orientation",
+        "18-40 years"
+      ],
+      "benefits": [
+        "Postal employment",
+        "Community service",
+        "Stable income"
+      ],
+      "application_process": "Apply through postal circles",
+      "required_documents": [
+        "Educational certificates",
+        "Local knowledge",
+        "Service aptitude"
+      ],
+      "official_website": "https://indiapost.gov.in/employment",
+      "scheme_type": "Employment",
+      "target_beneficiaries": "Postal service workers",
+      "geographical_coverage": "Postal network areas",
+      "government_level": "central",
+      "last_updated": "2025-07-23T12:25:37.236000",
+      "data_source": "Additional Employment Schemes Scraper Phase 2",
+      "scraping_timestamp": "2025-07-23T12:25:37.236000",
+      "migration_date": "2025-07-23T14:17:48.378000",
+      "migrated_from": "Scheme_chatbot.central_government.employment"
+    },
+    {
+      "_id": "6880d4c15cec5b6d6a0d0565",
+      "scheme_name": "Banking Sector Employment Initiative",
+      "description": "Employment generation in banking and financial services",
+      "ministry": "Department of Financial Services",
+      "eligibility": [
+        "Financial aptitude",
+        "Customer service skills",
+        "21-35 years"
+      ],
+      "benefits": [
+        "Banking jobs",
+        "Financial literacy",
+        "Career growth"
+      ],
+      "application_process": "Apply through banking exams",
+      "required_documents": [
+        "Educational certificates",
+        "Banking eligibility",
+        "Character verification"
+      ],
+      "official_website": "https://financialservices.gov.in/employment",
+      "scheme_type": "Employment",
+      "target_beneficiaries": "Banking professionals",
+      "geographical_coverage": "Banking network areas",
+      "government_level": "central",
+      "last_updated": "2025-07-23T12:25:37.348000",
+      "data_source": "Additional Employment Schemes Scraper Phase 2",
+      "scraping_timestamp": "2025-07-23T12:25:37.348000",
+      "migration_date": "2025-07-23T14:17:48.378000",
+      "migrated_from": "Scheme_chatbot.central_government.employment"
+    },
+    {
+      "_id": "6880d4c15cec5b6d6a0d0566",
+      "scheme_name": "Space Technology Employment Program",
+      "description": "Employment in space technology and satellite programs",
+      "ministry": "Department of Space",
+      "eligibility": [
+        "Technical/scientific background",
+        "Innovation mindset",
+        "22-40 years"
+      ],
+      "benefits": [
+        "Space sector jobs",
+        "Cutting-edge technology",
+        "Research opportunities"
+      ],
+      "application_process": "Apply through ISRO centers",
+      "required_documents": [
+        "Technical degrees",
+        "Research aptitude",
+        "Innovation portfolio"
+      ],
+      "official_website": "https://isro.gov.in/employment",
+      "scheme_type": "Employment",
+      "target_beneficiaries": "Space technology professionals",
+      "geographical_coverage": "Space centers nationwide",
+      "government_level": "central",
+      "last_updated": "2025-07-23T12:25:37.448000",
+      "data_source": "Additional Employment Schemes Scraper Phase 2",
+      "scraping_timestamp": "2025-07-23T12:25:37.448000",
+      "migration_date": "2025-07-23T14:17:48.378000",
+      "migrated_from": "Scheme_chatbot.central_government.employment"
+    },
+    {
+      "_id": "6880d4c15cec5b6d6a0d0567",
+      "scheme_name": "Weather and Climate Employment Scheme",
+      "description": "Employment in meteorology and climate monitoring",
+      "ministry": "Ministry of Earth Sciences",
+      "eligibility": [
+        "Scientific background",
+        "Environmental awareness",
+        "22-45 years"
+      ],
+      "benefits": [
+        "Meteorological jobs",
+        "Climate research",
+        "Environmental impact"
+      ],
+      "application_process": "Apply through IMD offices",
+      "required_documents": [
+        "Scientific qualifications",
+        "Research background",
+        "Environmental commitment"
+      ],
+      "official_website": "https://moes.gov.in/employment",
+      "scheme_type": "Employment",
+      "target_beneficiaries": "Climate professionals",
+      "geographical_coverage": "Weather monitoring stations",
+      "government_level": "central",
+      "last_updated": "2025-07-23T12:25:37.578000",
+      "data_source": "Additional Employment Schemes Scraper Phase 2",
+      "scraping_timestamp": "2025-07-23T12:25:37.578000",
+      "migration_date": "2025-07-23T14:17:48.378000",
+      "migrated_from": "Scheme_chatbot.central_government.employment"
+    },
+    {
+      "_id": "6880d4c15cec5b6d6a0d0568",
+      "scheme_name": "Nuclear Energy Employment Initiative",
+      "description": "Employment in nuclear energy and atomic research",
+      "ministry": "Department of Atomic Energy",
+      "eligibility": [
+        "Nuclear/atomic science background",
+        "High security clearance",
+        "25-45 years"
+      ],
+      "benefits": [
+        "Nuclear sector jobs",
+        "Advanced technology",
+        "National importance"
+      ],
+      "application_process": "Apply through nuclear establishments",
+      "required_documents": [
+        "Nuclear qualifications",
+        "Security clearance",
+        "Specialized training"
+      ],
+      "official_website": "https://dae.gov.in/employment",
+      "scheme_type": "Employment",
+      "target_beneficiaries": "Nuclear professionals",
+      "geographical_coverage": "Nuclear facilities",
+      "government_level": "central",
+      "last_updated": "2025-07-23T12:25:37.692000",
+      "data_source": "Additional Employment Schemes Scraper Phase 2",
+      "scraping_timestamp": "2025-07-23T12:25:37.692000",
+      "migration_date": "2025-07-23T14:17:48.378000",
+      "migrated_from": "Scheme_chatbot.central_government.employment"
+    },
+    {
+      "_id": "6880d4c15cec5b6d6a0d0569",
+      "scheme_name": "Water Resources Employment Program",
+      "description": "Employment in water conservation and management projects",
+      "ministry": "Ministry of Jal Shakti",
+      "eligibility": [
+        "Water engineering background",
+        "Conservation mindset",
+        "22-50 years"
+      ],
+      "benefits": [
+        "Water sector jobs",
+        "Conservation projects",
+        "Community impact"
+      ],
+      "application_process": "Apply through water departments",
+      "required_documents": [
+        "Engineering certificates",
+        "Project experience",
+        "Conservation commitment"
+      ],
+      "official_website": "https://jalshakti.gov.in/employment",
+      "scheme_type": "Employment",
+      "target_beneficiaries": "Water management professionals",
+      "geographical_coverage": "Water projects nationwide",
+      "government_level": "central",
+      "last_updated": "2025-07-23T12:25:37.831000",
+      "data_source": "Additional Employment Schemes Scraper Phase 2",
+      "scraping_timestamp": "2025-07-23T12:25:37.831000",
+      "migration_date": "2025-07-23T14:17:48.378000",
+      "migrated_from": "Scheme_chatbot.central_government.employment"
+    },
+    {
+      "_id": "6880d4c15cec5b6d6a0d056a",
+      "scheme_name": "Tribal Development Employment Scheme",
+      "description": "Special employment programs for tribal communities",
+      "ministry": "Ministry of Tribal Affairs",
+      "eligibility": [
+        "Tribal community member",
+        "Local area knowledge",
+        "18-50 years"
+      ],
+      "benefits": [
+        "Tribal employment",
+        "Cultural preservation",
+        "Community development"
+      ],
+      "application_process": "Apply through tribal welfare departments",
+      "required_documents": [
+        "Tribal certificate",
+        "Community identity",
+        "Local residence"
+      ],
+      "official_website": "https://tribal.gov.in/employment",
+      "scheme_type": "Employment",
+      "target_beneficiaries": "Tribal communities",
+      "geographical_coverage": "Tribal areas",
+      "government_level": "central",
+      "last_updated": "2025-07-23T12:25:37.937000",
+      "data_source": "Additional Employment Schemes Scraper Phase 2",
+      "scraping_timestamp": "2025-07-23T12:25:37.937000",
+      "migration_date": "2025-07-23T14:17:48.378000",
+      "migrated_from": "Scheme_chatbot.central_government.employment"
+    },
+    {
+      "_id": "6880d4c25cec5b6d6a0d056b",
+      "scheme_name": "Northeast Development Employment Initiative",
+      "description": "Special employment programs for Northeast states development",
+      "ministry": "Ministry of Development of North Eastern Region",
+      "eligibility": [
+        "Northeast region resident",
+        "Local development interest",
+        "18-45 years"
+      ],
+      "benefits": [
+        "Regional employment",
+        "Area development",
+        "Cultural integration"
+      ],
+      "application_process": "Apply through DONER offices",
+      "required_documents": [
+        "Northeast residence",
+        "Educational certificates",
+        "Development commitment"
+      ],
+      "official_website": "https://doner.gov.in/employment",
+      "scheme_type": "Employment",
+      "target_beneficiaries": "Northeast residents",
+      "geographical_coverage": "Northeast states",
+      "government_level": "central",
+      "last_updated": "2025-07-23T12:25:38.057000",
+      "data_source": "Additional Employment Schemes Scraper Phase 2",
+      "scraping_timestamp": "2025-07-23T12:25:38.058000",
+      "migration_date": "2025-07-23T14:17:48.378000",
+      "migrated_from": "Scheme_chatbot.central_government.employment"
+    },
+    {
+      "_id": "6880d4c25cec5b6d6a0d056c",
+      "scheme_name": "Border Area Employment Security Program",
+      "description": "Employment in border area development and security",
+      "ministry": "Ministry of Home Affairs",
+      "eligibility": [
+        "Border area resident",
+        "Security consciousness",
+        "21-45 years"
+      ],
+      "benefits": [
+        "Border employment",
+        "Security training",
+        "National service"
+      ],
+      "application_process": "Apply through border development agencies",
+      "required_documents": [
+        "Border area residence",
+        "Security clearance",
+        "Patriotic commitment"
+      ],
+      "official_website": "https://mha.gov.in/border-employment",
+      "scheme_type": "Employment",
+      "target_beneficiaries": "Border area residents",
+      "geographical_coverage": "International border areas",
+      "government_level": "central",
+      "last_updated": "2025-07-23T12:25:38.193000",
+      "data_source": "Additional Employment Schemes Scraper Phase 2",
+      "scraping_timestamp": "2025-07-23T12:25:38.193000",
+      "migration_date": "2025-07-23T14:17:48.378000",
+      "migrated_from": "Scheme_chatbot.central_government.employment"
+    },
+    {
+      "_id": "6844b727bb6451ca6983f099adec028d",
+      "scheme_name": "Pradhan Mantri Kisan Maandhan Yojana",
+      "benefits": "Pension scheme for small and marginal farmers",
+      "category": "Employment",
+      "eligibility": {
+        "age": "18-40",
+        "profession": "Small farmers",
+        "land": "Up to 2 hectares"
+      },
+      "how_to_apply": "Apply through respective ministry portal",
+      "language": "en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://india.gov.in",
+      "required_documents": [
+        "Aadhaar Card",
+        "Bank Account",
+        "Land Records"
+      ],
+      "scraped_date": "2025-07-23T12:35:42.400000",
+      "source": "Government of India",
+      "state": "India",
+      "migration_date": "2025-07-23T14:17:48.378000",
+      "migrated_from": "Scheme_chatbot.central_government.employment"
+    },
+    {
+      "_id": "b0669230fdc5d6a19927ad5fdf047e2e",
+      "scheme_name": "Pradhan Mantri Fasal Bima Yojana Employment Component",
+      "benefits": "Employment in agriculture insurance sector",
+      "category": "Employment",
+      "eligibility": {
+        "age": "21-50",
+        "profession": "Agriculture graduates",
+        "experience": "2+ years"
+      },
+      "how_to_apply": "Apply through respective ministry portal",
+      "language": "en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://india.gov.in",
+      "required_documents": [
+        "Educational Certificate",
+        "Experience Letter",
+        "Aadhaar Card"
+      ],
+      "scraped_date": "2025-07-23T12:35:42.516000",
+      "source": "Government of India",
+      "state": "India",
+      "migration_date": "2025-07-23T14:17:48.378000",
+      "migrated_from": "Scheme_chatbot.central_government.employment"
+    },
+    {
+      "_id": "5201f341fe9a423b9b8523990a1c9376",
+      "scheme_name": "National Rural Livelihood Mission - Aajeevika",
+      "benefits": "Rural employment and livelihood opportunities",
+      "category": "Employment",
+      "eligibility": {
+        "age": "18-60",
+        "location": "Rural areas",
+        "income": "BPL families"
+      },
+      "how_to_apply": "Apply through respective ministry portal",
+      "language": "en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://india.gov.in",
+      "required_documents": [
+        "BPL Certificate",
+        "Aadhaar Card",
+        "Bank Account"
+      ],
+      "scraped_date": "2025-07-23T12:35:42.630000",
+      "source": "Government of India",
+      "state": "India",
+      "migration_date": "2025-07-23T14:17:48.378000",
+      "migrated_from": "Scheme_chatbot.central_government.employment"
+    },
+    {
+      "_id": "e3428b0f9e979d4422401080c0c11a38",
+      "scheme_name": "Skill India Digital Platform",
+      "benefits": "Digital skill training and certification",
+      "category": "Employment",
+      "eligibility": {
+        "age": "15-45",
+        "education": "Class 10+",
+        "device": "Smartphone/Computer"
+      },
+      "how_to_apply": "Apply through respective ministry portal",
+      "language": "en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://india.gov.in",
+      "required_documents": [
+        "Educational Certificate",
+        "Aadhaar Card",
+        "Mobile Number"
+      ],
+      "scraped_date": "2025-07-23T12:35:42.751000",
+      "source": "Government of India",
+      "state": "India",
+      "migration_date": "2025-07-23T14:17:48.378000",
+      "migrated_from": "Scheme_chatbot.central_government.employment"
+    },
+    {
+      "_id": "842356d0ca50dd3fd4184fa494abe7fe",
+      "scheme_name": "Jan Aushadhi Store Employment Scheme",
+      "benefits": "Employment in pharmaceutical retail",
+      "category": "Employment",
+      "eligibility": {
+        "age": "21-45",
+        "education": "Pharmacy graduate",
+        "investment": "₹2-5 lakh"
+      },
+      "how_to_apply": "Apply through respective ministry portal",
+      "language": "en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://india.gov.in",
+      "required_documents": [
+        "Pharmacy Degree",
+        "Investment Proof",
+        "Shop License"
+      ],
+      "scraped_date": "2025-07-23T12:35:42.874000",
+      "source": "Government of India",
+      "state": "India",
+      "migration_date": "2025-07-23T14:17:48.378000",
+      "migrated_from": "Scheme_chatbot.central_government.employment"
+    },
+    {
+      "_id": "7ba2d60a5ae2a1d7f9650735bd1023b7",
+      "scheme_name": "Pradhan Mantri Street Vendor AtmaNirbhar Nidhi",
+      "benefits": "Financial support for street vendors",
+      "category": "Employment",
+      "eligibility": {
+        "age": "18-65",
+        "profession": "Street vendor",
+        "income": "Below ₹50,000"
+      },
+      "how_to_apply": "Apply through respective ministry portal",
+      "language": "en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://india.gov.in",
+      "required_documents": [
+        "Vendor Certificate",
+        "Aadhaar Card",
+        "Income Proof"
+      ],
+      "scraped_date": "2025-07-23T12:35:43.003000",
+      "source": "Government of India",
+      "state": "India",
+      "migration_date": "2025-07-23T14:17:48.378000",
+      "migrated_from": "Scheme_chatbot.central_government.employment"
+    },
+    {
+      "_id": "e274ba531fbe4d7453b9486be1a2b028",
+      "scheme_name": "National Apprenticeship Training Scheme (NATS)",
+      "benefits": "Apprenticeship training in various trades",
+      "category": "Employment",
+      "eligibility": {
+        "age": "14-25",
+        "education": "ITI/Diploma",
+        "trade": "Designated trades"
+      },
+      "how_to_apply": "Apply through respective ministry portal",
+      "language": "en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://india.gov.in",
+      "required_documents": [
+        "ITI Certificate",
+        "Age Proof",
+        "Medical Certificate"
+      ],
+      "scraped_date": "2025-07-23T12:35:43.113000",
+      "source": "Government of India",
+      "state": "India",
+      "migration_date": "2025-07-23T14:17:48.378000",
+      "migrated_from": "Scheme_chatbot.central_government.employment"
+    },
+    {
+      "_id": "d90549570223aebe88d0976ada6f0167",
+      "scheme_name": "ROSHNI - Rural Women Employment",
+      "benefits": "Employment opportunities for rural women",
+      "category": "Employment",
+      "eligibility": {
+        "age": "18-50",
+        "gender": "Female",
+        "location": "Rural areas"
+      },
+      "how_to_apply": "Apply through respective ministry portal",
+      "language": "en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://india.gov.in",
+      "required_documents": [
+        "Aadhaar Card",
+        "Rural Certificate",
+        "Bank Account"
+      ],
+      "scraped_date": "2025-07-23T12:35:43.247000",
+      "source": "Government of India",
+      "state": "India",
+      "migration_date": "2025-07-23T14:17:48.378000",
+      "migrated_from": "Scheme_chatbot.central_government.employment"
+    },
+    {
+      "_id": "82f88d3dfa597b646d2f03cddc9c6a27",
+      "scheme_name": "Digital India Land Records Modernization Employment",
+      "benefits": "Employment in land records digitization",
+      "category": "Employment",
+      "eligibility": {
+        "age": "21-35",
+        "education": "Graduate",
+        "skills": "Computer literacy"
+      },
+      "how_to_apply": "Apply through respective ministry portal",
+      "language": "en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://india.gov.in",
+      "required_documents": [
+        "Degree Certificate",
+        "Computer Certificate",
+        "Aadhaar Card"
+      ],
+      "scraped_date": "2025-07-23T12:35:43.366000",
+      "source": "Government of India",
+      "state": "India",
+      "migration_date": "2025-07-23T14:17:48.378000",
+      "migrated_from": "Scheme_chatbot.central_government.employment"
+    },
+    {
+      "_id": "81683d5d50ff84ae82045b638d2e52ad",
+      "scheme_name": "Swachh Bharat Mission Employment Component",
+      "benefits": "Employment in sanitation and waste management",
+      "category": "Employment",
+      "eligibility": {
+        "age": "18-55",
+        "commitment": "Full-time",
+        "training": "Willing to train"
+      },
+      "how_to_apply": "Apply through respective ministry portal",
+      "language": "en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://india.gov.in",
+      "required_documents": [
+        "Aadhaar Card",
+        "Health Certificate",
+        "Training Completion"
+      ],
+      "scraped_date": "2025-07-23T12:35:43.475000",
+      "source": "Government of India",
+      "state": "India",
+      "migration_date": "2025-07-23T14:17:48.378000",
+      "migrated_from": "Scheme_chatbot.central_government.employment"
+    },
+    {
+      "_id": "837d9a75f97b18a36e051524f9ed7dfa",
+      "scheme_name": "National Health Mission Employment Program",
+      "benefits": "Employment in healthcare services",
+      "category": "Employment",
+      "eligibility": {
+        "age": "21-45",
+        "education": "Health-related qualification",
+        "service": "Community health"
+      },
+      "how_to_apply": "Apply through respective ministry portal",
+      "language": "en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://india.gov.in",
+      "required_documents": [
+        "Medical Qualification",
+        "Service Commitment",
+        "Background Verification"
+      ],
+      "scraped_date": "2025-07-23T12:35:43.590000",
+      "source": "Government of India",
+      "state": "India",
+      "migration_date": "2025-07-23T14:17:48.378000",
+      "migrated_from": "Scheme_chatbot.central_government.employment"
+    },
+    {
+      "_id": "1b9af97017402a84248549913a43e82a",
+      "scheme_name": "PM e-VIDYA Employment Initiative",
+      "benefits": "Employment in digital education sector",
+      "category": "Employment",
+      "eligibility": {
+        "age": "22-40",
+        "education": "B.Ed/Teaching qualification",
+        "tech": "Digital literacy"
+      },
+      "how_to_apply": "Apply through respective ministry portal",
+      "language": "en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://india.gov.in",
+      "required_documents": [
+        "Teaching Certificate",
+        "Digital Skills Proof",
+        "Experience Letter"
+      ],
+      "scraped_date": "2025-07-23T12:35:43.707000",
+      "source": "Government of India",
+      "state": "India",
+      "migration_date": "2025-07-23T14:17:48.378000",
+      "migrated_from": "Scheme_chatbot.central_government.employment"
+    },
+    {
+      "_id": "da72a73f5585e2d4ae21000c261beb28",
+      "scheme_name": "Ayurveda, Yoga and Naturopathy Employment Scheme",
+      "benefits": "Employment in traditional medicine sector",
+      "category": "Employment",
+      "eligibility": {
+        "age": "21-50",
+        "education": "AYUSH qualification",
+        "registration": "Valid license"
+      },
+      "how_to_apply": "Apply through respective ministry portal",
+      "language": "en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://india.gov.in",
+      "required_documents": [
+        "AYUSH Degree",
+        "Registration Certificate",
+        "Practice License"
+      ],
+      "scraped_date": "2025-07-23T12:35:43.939000",
+      "source": "Government of India",
+      "state": "India",
+      "migration_date": "2025-07-23T14:17:48.378000",
+      "migrated_from": "Scheme_chatbot.central_government.employment"
+    },
+    {
+      "_id": "21f92a2257fd86d5428f014748390a08",
+      "scheme_name": "National Bamboo Mission Employment Program",
+      "benefits": "Employment in bamboo cultivation and processing",
+      "category": "Employment",
+      "eligibility": {
+        "age": "18-55",
+        "location": "Bamboo growing areas",
+        "interest": "Agriculture/Processing"
+      },
+      "how_to_apply": "Apply through respective ministry portal",
+      "language": "en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://india.gov.in",
+      "required_documents": [
+        "Land Certificate",
+        "Training Certificate",
+        "Aadhaar Card"
+      ],
+      "scraped_date": "2025-07-23T12:35:44.104000",
+      "source": "Government of India",
+      "state": "India",
+      "migration_date": "2025-07-23T14:17:48.378000",
+      "migrated_from": "Scheme_chatbot.central_government.employment"
+    },
+    {
+      "_id": "66edf078f70829a0d9553746eb4e581a",
+      "scheme_name": "Coastal Aquaculture Authority Employment",
+      "benefits": "Employment in coastal aquaculture management",
+      "category": "Employment",
+      "eligibility": {
+        "age": "21-45",
+        "location": "Coastal areas",
+        "education": "Fisheries/Marine science"
+      },
+      "how_to_apply": "Apply through respective ministry portal",
+      "language": "en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://india.gov.in",
+      "required_documents": [
+        "Educational Certificate",
+        "Coastal Residence Proof",
+        "Experience"
+      ],
+      "scraped_date": "2025-07-23T12:35:44.217000",
+      "source": "Government of India",
+      "state": "India",
+      "migration_date": "2025-07-23T14:17:48.378000",
+      "migrated_from": "Scheme_chatbot.central_government.employment"
+    },
+    {
+      "_id": "5570564d202943f79fa507eda5da61cd",
+      "scheme_name": "National Mission for Clean Ganga Employment",
+      "benefits": "Employment in river cleaning and conservation",
+      "category": "Employment",
+      "eligibility": {
+        "age": "18-50",
+        "location": "Ganga basin states",
+        "commitment": "Environmental conservation"
+      },
+      "how_to_apply": "Apply through respective ministry portal",
+      "language": "en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://india.gov.in",
+      "required_documents": [
+        "Environmental Commitment",
+        "Local Residence",
+        "Training Certificate"
+      ],
+      "scraped_date": "2025-07-23T12:35:44.326000",
+      "source": "Government of India",
+      "state": "India",
+      "migration_date": "2025-07-23T14:17:48.378000",
+      "migrated_from": "Scheme_chatbot.central_government.employment"
+    },
+    {
+      "_id": "132352e7532c2558459f7359832e5e0f",
+      "scheme_name": "Pradhan Mantri Matsya Sampada Yojana Employment",
+      "benefits": "Employment in fisheries sector development",
+      "category": "Employment",
+      "eligibility": {
+        "age": "18-55",
+        "profession": "Fishermen/Aquaculture",
+        "training": "Fisheries training"
+      },
+      "how_to_apply": "Apply through respective ministry portal",
+      "language": "en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://india.gov.in",
+      "required_documents": [
+        "Fishermen Certificate",
+        "Training Completion",
+        "Community Certificate"
+      ],
+      "scraped_date": "2025-07-23T12:35:44.437000",
+      "source": "Government of India",
+      "state": "India",
+      "migration_date": "2025-07-23T14:17:48.378000",
+      "migrated_from": "Scheme_chatbot.central_government.employment"
+    },
+    {
+      "_id": "fcc04e2d63447cef41d2e91889171899",
+      "scheme_name": "National Beekeeping and Honey Mission Employment",
+      "benefits": "Employment in beekeeping and honey production",
+      "category": "Employment",
+      "eligibility": {
+        "age": "18-60",
+        "interest": "Beekeeping",
+        "training": "Apiculture training"
+      },
+      "how_to_apply": "Apply through respective ministry portal",
+      "language": "en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://india.gov.in",
+      "required_documents": [
+        "Training Certificate",
+        "Land Availability",
+        "Equipment Investment"
+      ],
+      "scraped_date": "2025-07-23T12:35:44.551000",
+      "source": "Government of India",
+      "state": "India",
+      "migration_date": "2025-07-23T14:17:48.378000",
+      "migrated_from": "Scheme_chatbot.central_government.employment"
+    },
+    {
+      "_id": "8bdc128610e47f1d28fc3ba8c42e92f6",
+      "scheme_name": "Pradhan Mantri Formalization of Micro Food Processing Enterprises",
+      "benefits": "Employment in food processing enterprises",
+      "category": "Employment",
+      "eligibility": {
+        "age": "21-50",
+        "investment": "₹10 lakh",
+        "food": "Food processing interest"
+      },
+      "how_to_apply": "Apply through respective ministry portal",
+      "language": "en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://india.gov.in",
+      "required_documents": [
+        "Investment Proof",
+        "Food Safety License",
+        "Business Plan"
+      ],
+      "scraped_date": "2025-07-23T12:35:44.679000",
+      "source": "Government of India",
+      "state": "India",
+      "migration_date": "2025-07-23T14:17:48.378000",
+      "migrated_from": "Scheme_chatbot.central_government.employment"
+    },
+    {
+      "_id": "f8f0477635e4cf512c2b4d7489914a93",
+      "scheme_name": "National Solar Mission Employment Program",
+      "benefits": "Employment in solar energy sector",
+      "category": "Employment",
+      "eligibility": {
+        "age": "21-45",
+        "education": "Technical qualification",
+        "renewable": "Solar energy interest"
+      },
+      "how_to_apply": "Apply through respective ministry portal",
+      "language": "en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://india.gov.in",
+      "required_documents": [
+        "Technical Certificate",
+        "Solar Training",
+        "Work Experience"
+      ],
+      "scraped_date": "2025-07-23T12:35:44.787000",
+      "source": "Government of India",
+      "state": "India",
+      "migration_date": "2025-07-23T14:17:48.378000",
+      "migrated_from": "Scheme_chatbot.central_government.employment"
+    },
+    {
+      "_id": "bc0d6e73156ad0842d1a059edcd0ecd2",
+      "scheme_name": "Digital Governance Employment Initiative",
+      "benefits": "Employment in digital governance and e-services",
+      "category": "Employment",
+      "eligibility": {
+        "age": "21-40",
+        "education": "IT Graduate",
+        "skills": "Digital literacy"
+      },
+      "how_to_apply": "Apply through respective ministry portal",
+      "language": "en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://india.gov.in",
+      "required_documents": [
+        "IT Degree",
+        "Digital Certificate",
+        "Government ID"
+      ],
+      "scraped_date": "2025-07-23T12:38:30.117000",
+      "source": "Government of India - Final Batch",
+      "state": "India",
+      "migration_date": "2025-07-23T14:17:48.378000",
+      "migrated_from": "Scheme_chatbot.central_government.employment"
+    },
+    {
+      "_id": "535e70e0bdb8d6e8f709dda3ad3c7383",
+      "scheme_name": "National Water Grid Employment Program",
+      "benefits": "Employment in water infrastructure development",
+      "category": "Employment",
+      "eligibility": {
+        "age": "21-50",
+        "education": "Civil Engineering",
+        "sector": "Water management"
+      },
+      "how_to_apply": "Apply through respective ministry portal",
+      "language": "en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://india.gov.in",
+      "required_documents": [
+        "Engineering Degree",
+        "Water Management Certificate",
+        "Project Experience"
+      ],
+      "scraped_date": "2025-07-23T12:38:30.246000",
+      "source": "Government of India - Final Batch",
+      "state": "India",
+      "migration_date": "2025-07-23T14:17:48.378000",
+      "migrated_from": "Scheme_chatbot.central_government.employment"
+    },
+    {
+      "_id": "a5085e5edc3c1d32bec1466aa6db5133",
+      "scheme_name": "Bharatiya Diaspora Employment Connect",
+      "benefits": "Employment for returning diaspora",
+      "category": "Employment",
+      "eligibility": {
+        "age": "25-55",
+        "experience": "International work",
+        "skills": "Global expertise"
+      },
+      "how_to_apply": "Apply through respective ministry portal",
+      "language": "en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://india.gov.in",
+      "required_documents": [
+        "International Experience",
+        "Skill Certificate",
+        "Return Intent"
+      ],
+      "scraped_date": "2025-07-23T12:38:30.401000",
+      "source": "Government of India - Final Batch",
+      "state": "India",
+      "migration_date": "2025-07-23T14:17:48.378000",
+      "migrated_from": "Scheme_chatbot.central_government.employment"
+    },
+    {
+      "_id": "abf9a871db5f5e8648ad841b421065df",
+      "scheme_name": "National Cybersecurity Employment Mission",
+      "benefits": "Employment in cybersecurity sector",
+      "category": "Employment",
+      "eligibility": {
+        "age": "22-45",
+        "education": "Cybersecurity",
+        "certification": "Security certification"
+      },
+      "how_to_apply": "Apply through respective ministry portal",
+      "language": "en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://india.gov.in",
+      "required_documents": [
+        "Security Degree",
+        "Certification",
+        "Background Check"
+      ],
+      "scraped_date": "2025-07-23T12:38:30.923000",
+      "source": "Government of India - Final Batch",
+      "state": "India",
+      "migration_date": "2025-07-23T14:17:48.378000",
+      "migrated_from": "Scheme_chatbot.central_government.employment"
+    },
+    {
+      "_id": "d6b165d5745236c2e3c7d34ac64d257d",
+      "scheme_name": "Artificial Intelligence Employment Program",
+      "benefits": "Employment in AI and machine learning",
+      "category": "Employment",
+      "eligibility": {
+        "age": "22-40",
+        "education": "AI/ML",
+        "programming": "Python/R"
+      },
+      "how_to_apply": "Apply through respective ministry portal",
+      "language": "en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://india.gov.in",
+      "required_documents": [
+        "AI Degree",
+        "Programming Certificate",
+        "Project Portfolio"
+      ],
+      "scraped_date": "2025-07-23T12:38:31.297000",
+      "source": "Government of India - Final Batch",
+      "state": "India",
+      "migration_date": "2025-07-23T14:17:48.379000",
+      "migrated_from": "Scheme_chatbot.central_government.employment"
+    },
+    {
+      "_id": "5772dde77ad3c3a3c520cab2c1befc51",
+      "scheme_name": "Blockchain Technology Employment Initiative",
+      "benefits": "Employment in blockchain and fintech",
+      "category": "Employment",
+      "eligibility": {
+        "age": "23-42",
+        "education": "Computer Science",
+        "blockchain": "Blockchain knowledge"
+      },
+      "how_to_apply": "Apply through respective ministry portal",
+      "language": "en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://india.gov.in",
+      "required_documents": [
+        "CS Degree",
+        "Blockchain Certificate",
+        "Technical Skills"
+      ],
+      "scraped_date": "2025-07-23T12:38:32.150000",
+      "source": "Government of India - Final Batch",
+      "state": "India",
+      "migration_date": "2025-07-23T14:17:48.379000",
+      "migrated_from": "Scheme_chatbot.central_government.employment"
+    },
+    {
+      "_id": "86f1391a361fdefa455876710cdf54b3",
+      "scheme_name": "Space Research Employment Program",
+      "benefits": "Employment in space research and satellite technology",
+      "category": "Employment",
+      "eligibility": {
+        "age": "25-45",
+        "education": "Aerospace/Physics",
+        "research": "Research aptitude"
+      },
+      "how_to_apply": "Apply through respective ministry portal",
+      "language": "en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://india.gov.in",
+      "required_documents": [
+        "Technical Degree",
+        "Research Papers",
+        "ISRO Eligibility"
+      ],
+      "scraped_date": "2025-07-23T12:38:33.265000",
+      "source": "Government of India - Final Batch",
+      "state": "India",
+      "migration_date": "2025-07-23T14:17:48.379000",
+      "migrated_from": "Scheme_chatbot.central_government.employment"
+    },
+    {
+      "_id": "0539acdeb5f3c52e43e53120b74f5a29",
+      "scheme_name": "National Archives Employment Scheme",
+      "benefits": "Employment in archives and documentation",
+      "category": "Employment",
+      "eligibility": {
+        "age": "22-50",
+        "education": "History/Library Science",
+        "documentation": "Record keeping"
+      },
+      "how_to_apply": "Apply through respective ministry portal",
+      "language": "en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://india.gov.in",
+      "required_documents": [
+        "Relevant Degree",
+        "Documentation Skills",
+        "Language Proficiency"
+      ],
+      "scraped_date": "2025-07-23T12:38:33.376000",
+      "source": "Government of India - Final Batch",
+      "state": "India",
+      "migration_date": "2025-07-23T14:17:48.379000",
+      "migrated_from": "Scheme_chatbot.central_government.employment"
+    },
+    {
+      "_id": "68b5d9148d0c795d13f01fcf595a0c4c",
+      "scheme_name": "Agricultural Drone Employment Initiative",
+      "benefits": "Employment in agricultural drone operations",
+      "category": "Employment",
+      "eligibility": {
+        "age": "20-45",
+        "training": "Drone operation",
+        "agriculture": "Farm knowledge"
+      },
+      "how_to_apply": "Apply through respective ministry portal",
+      "language": "en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://india.gov.in",
+      "required_documents": [
+        "Drone License",
+        "Agricultural Training",
+        "Technical Certificate"
+      ],
+      "scraped_date": "2025-07-23T12:38:33.617000",
+      "source": "Government of India - Final Batch",
+      "state": "India",
+      "migration_date": "2025-07-23T14:17:48.379000",
+      "migrated_from": "Scheme_chatbot.central_government.employment"
+    },
+    {
+      "_id": "85b6c86ae49c888ea75aa8d719c052db",
+      "scheme_name": "Renewable Energy Grid Employment",
+      "benefits": "Employment in renewable energy grid management",
+      "category": "Employment",
+      "eligibility": {
+        "age": "22-50",
+        "education": "Electrical Engineering",
+        "renewable": "Green energy"
+      },
+      "how_to_apply": "Apply through respective ministry portal",
+      "language": "en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://india.gov.in",
+      "required_documents": [
+        "EE Degree",
+        "Renewable Certificate",
+        "Grid Experience"
+      ],
+      "scraped_date": "2025-07-23T12:38:34.037000",
+      "source": "Government of India - Final Batch",
+      "state": "India",
+      "migration_date": "2025-07-23T14:17:48.379000",
+      "migrated_from": "Scheme_chatbot.central_government.employment"
+    },
+    {
+      "_id": "a05ad9c1c41215727116b188dcee5978",
+      "scheme_name": "National Pharmaceutical Employment Scheme",
+      "benefits": "Employment in pharmaceutical manufacturing",
+      "category": "Employment",
+      "eligibility": {
+        "age": "21-45",
+        "education": "Pharmacy/Chemistry",
+        "pharma": "Drug manufacturing"
+      },
+      "how_to_apply": "Apply through respective ministry portal",
+      "language": "en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://india.gov.in",
+      "required_documents": [
+        "Pharmacy Degree",
+        "Manufacturing Experience",
+        "Quality Certificate"
+      ],
+      "scraped_date": "2025-07-23T12:38:34.149000",
+      "source": "Government of India - Final Batch",
+      "state": "India",
+      "migration_date": "2025-07-23T14:17:48.379000",
+      "migrated_from": "Scheme_chatbot.central_government.employment"
+    },
+    {
+      "_id": "f954b23638a260ea0c576bcf36469837",
+      "scheme_name": "Digital Payment Employment Program",
+      "benefits": "Employment in digital payment systems",
+      "category": "Employment",
+      "eligibility": {
+        "age": "21-40",
+        "education": "Fintech/IT",
+        "finance": "Financial technology"
+      },
+      "how_to_apply": "Apply through respective ministry portal",
+      "language": "en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://india.gov.in",
+      "required_documents": [
+        "Technical Degree",
+        "Fintech Certificate",
+        "Payment Systems"
+      ],
+      "scraped_date": "2025-07-23T12:38:34.267000",
+      "source": "Government of India - Final Batch",
+      "state": "India",
+      "migration_date": "2025-07-23T14:17:48.379000",
+      "migrated_from": "Scheme_chatbot.central_government.employment"
+    },
+    {
+      "_id": "1c2f04b236a3e460cef33f88fe5cc28a",
+      "scheme_name": "National Museum Employment Initiative",
+      "benefits": "Employment in museums and cultural preservation",
+      "category": "Employment",
+      "eligibility": {
+        "age": "22-55",
+        "education": "Arts/History",
+        "cultural": "Cultural interest"
+      },
+      "how_to_apply": "Apply through respective ministry portal",
+      "language": "en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://india.gov.in",
+      "required_documents": [
+        "Arts Degree",
+        "Cultural Knowledge",
+        "Museum Training"
+      ],
+      "scraped_date": "2025-07-23T12:38:35.326000",
+      "source": "Government of India - Final Batch",
+      "state": "India",
+      "migration_date": "2025-07-23T14:17:48.379000",
+      "migrated_from": "Scheme_chatbot.central_government.employment"
+    },
+    {
+      "_id": "97dd669d4a52003744a4e9e258e81d17",
+      "scheme_name": "Smart Transportation Employment Scheme",
+      "benefits": "Employment in smart transportation systems",
+      "category": "Employment",
+      "eligibility": {
+        "age": "22-45",
+        "education": "Transport Engineering",
+        "smart": "Intelligent systems"
+      },
+      "how_to_apply": "Apply through respective ministry portal",
+      "language": "en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://india.gov.in",
+      "required_documents": [
+        "Engineering Degree",
+        "Transport Certificate",
+        "Smart Systems"
+      ],
+      "scraped_date": "2025-07-23T12:38:35.449000",
+      "source": "Government of India - Final Batch",
+      "state": "India",
+      "migration_date": "2025-07-23T14:17:48.379000",
+      "migrated_from": "Scheme_chatbot.central_government.employment"
+    },
+    {
+      "_id": "375b1936acb6d3fc7c59271393717579",
+      "scheme_name": "National Games Employment Program",
+      "benefits": "Employment in sports and games industry",
+      "category": "Employment",
+      "eligibility": {
+        "age": "18-45",
+        "sports": "Sports background",
+        "management": "Event management"
+      },
+      "how_to_apply": "Apply through respective ministry portal",
+      "language": "en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://india.gov.in",
+      "required_documents": [
+        "Sports Certificate",
+        "Management Skills",
+        "Event Experience"
+      ],
+      "scraped_date": "2025-07-23T12:38:35.589000",
+      "source": "Government of India - Final Batch",
+      "state": "India",
+      "migration_date": "2025-07-23T14:17:48.379000",
+      "migrated_from": "Scheme_chatbot.central_government.employment"
+    },
+    {
+      "_id": "668956f5010c772b841b07370df3acd9",
+      "scheme_name": "Biodiversity Conservation Employment",
+      "benefits": "Employment in biodiversity conservation",
+      "category": "Employment",
+      "eligibility": {
+        "age": "21-50",
+        "education": "Environmental Science",
+        "conservation": "Wildlife interest"
+      },
+      "how_to_apply": "Apply through respective ministry portal",
+      "language": "en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://india.gov.in",
+      "required_documents": [
+        "Environmental Degree",
+        "Conservation Certificate",
+        "Field Experience"
+      ],
+      "scraped_date": "2025-07-23T12:38:35.766000",
+      "source": "Government of India - Final Batch",
+      "state": "India",
+      "migration_date": "2025-07-23T14:17:48.379000",
+      "migrated_from": "Scheme_chatbot.central_government.employment"
+    },
+    {
+      "_id": "9d6b381d77c29cd98423de4200403d03",
+      "scheme_name": "National Film Industry Employment",
+      "benefits": "Employment in film and media production",
+      "category": "Employment",
+      "eligibility": {
+        "age": "18-50",
+        "creative": "Creative skills",
+        "media": "Media production"
+      },
+      "how_to_apply": "Apply through respective ministry portal",
+      "language": "en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://india.gov.in",
+      "required_documents": [
+        "Media Degree/Portfolio",
+        "Creative Work",
+        "Production Experience"
+      ],
+      "scraped_date": "2025-07-23T12:38:35.886000",
+      "source": "Government of India - Final Batch",
+      "state": "India",
+      "migration_date": "2025-07-23T14:17:48.379000",
+      "migrated_from": "Scheme_chatbot.central_government.employment"
+    },
+    {
+      "_id": "7d3528f90df5a244170ee3b43c4c2f32",
+      "scheme_name": "Smart City Infrastructure Employment",
+      "benefits": "Employment in smart city infrastructure",
+      "category": "Employment",
+      "eligibility": {
+        "age": "22-50",
+        "education": "Urban Planning",
+        "smart": "Smart city technology"
+      },
+      "how_to_apply": "Apply through respective ministry portal",
+      "language": "en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://india.gov.in",
+      "required_documents": [
+        "Planning Degree",
+        "Smart City Certificate",
+        "Infrastructure Experience"
+      ],
+      "scraped_date": "2025-07-23T12:38:35.996000",
+      "source": "Government of India - Final Batch",
+      "state": "India",
+      "migration_date": "2025-07-23T14:17:48.379000",
+      "migrated_from": "Scheme_chatbot.central_government.employment"
+    },
+    {
+      "_id": "08c0054fe9fcaa5ce213a7923a772d40",
+      "scheme_name": "National Library Employment Scheme",
+      "benefits": "Employment in digital libraries and information systems",
+      "category": "Employment",
+      "eligibility": {
+        "age": "22-50",
+        "education": "Library Science",
+        "digital": "Digital library systems"
+      },
+      "how_to_apply": "Apply through respective ministry portal",
+      "language": "en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://india.gov.in",
+      "required_documents": [
+        "Library Science Degree",
+        "Digital Certificate",
+        "Information Management"
+      ],
+      "scraped_date": "2025-07-23T12:38:36.109000",
+      "source": "Government of India - Final Batch",
+      "state": "India",
+      "migration_date": "2025-07-23T14:17:48.379000",
+      "migrated_from": "Scheme_chatbot.central_government.employment"
+    },
+    {
+      "_id": "741f567e2dda92cf14012bdcdd817130",
+      "scheme_name": "Waste-to-Energy Employment Program",
+      "benefits": "Employment in waste-to-energy projects",
+      "category": "Employment",
+      "eligibility": {
+        "age": "22-45",
+        "education": "Environmental Engineering",
+        "waste": "Waste management"
+      },
+      "how_to_apply": "Apply through respective ministry portal",
+      "language": "en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://india.gov.in",
+      "required_documents": [
+        "Environmental Degree",
+        "Waste Management Certificate",
+        "Energy Systems"
+      ],
+      "scraped_date": "2025-07-23T12:38:36.214000",
+      "source": "Government of India - Final Batch",
+      "state": "India",
+      "migration_date": "2025-07-23T14:17:48.379000",
+      "migrated_from": "Scheme_chatbot.central_government.employment"
+    },
+    {
+      "_id": "bd50ea76e230a01363fef7d0d46f4a37",
+      "scheme_name": "National Weather Forecasting Employment",
+      "benefits": "Employment in weather forecasting and climate monitoring",
+      "category": "Employment",
+      "eligibility": {
+        "age": "22-45",
+        "education": "Meteorology",
+        "weather": "Weather systems"
+      },
+      "how_to_apply": "Apply through respective ministry portal",
+      "language": "en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://india.gov.in",
+      "required_documents": [
+        "Meteorology Degree",
+        "Weather Certificate",
+        "Forecasting Skills"
+      ],
+      "scraped_date": "2025-07-23T12:38:36.321000",
+      "source": "Government of India - Final Batch",
+      "state": "India",
+      "migration_date": "2025-07-23T14:17:48.379000",
+      "migrated_from": "Scheme_chatbot.central_government.employment"
+    },
+    {
+      "_id": "8ad5b75265ff91b0a8848de92f8cb8c2",
+      "scheme_name": "Indigenous Knowledge Employment Initiative",
+      "benefits": "Employment in documenting and preserving indigenous knowledge",
+      "category": "Employment",
+      "eligibility": {
+        "age": "21-60",
+        "cultural": "Indigenous background",
+        "documentation": "Knowledge preservation"
+      },
+      "how_to_apply": "Apply through respective ministry portal",
+      "language": "en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://india.gov.in",
+      "required_documents": [
+        "Community Certificate",
+        "Cultural Knowledge",
+        "Documentation Skills"
+      ],
+      "scraped_date": "2025-07-23T12:38:36.441000",
+      "source": "Government of India - Final Batch",
+      "state": "India",
+      "migration_date": "2025-07-23T14:17:48.379000",
+      "migrated_from": "Scheme_chatbot.central_government.employment"
+    },
+    {
+      "_id": "f6e10f2bfe90090af98a8845124a0c98",
+      "scheme_name": "National Disaster Response Employment",
+      "benefits": "Employment in disaster response and emergency management",
+      "category": "Employment",
+      "eligibility": {
+        "age": "21-50",
+        "training": "Emergency response",
+        "physical": "Physical fitness"
+      },
+      "how_to_apply": "Apply through respective ministry portal",
+      "language": "en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://india.gov.in",
+      "required_documents": [
+        "Emergency Training",
+        "Physical Certificate",
+        "Response Skills"
+      ],
+      "scraped_date": "2025-07-23T12:38:36.551000",
+      "source": "Government of India - Final Batch",
+      "state": "India",
+      "migration_date": "2025-07-23T14:17:48.379000",
+      "migrated_from": "Scheme_chatbot.central_government.employment"
+    },
+    {
+      "_id": "54dec5bd1f2de7f90ab41cd863bb733d",
+      "scheme_name": "Digital Forensics Employment Program",
+      "benefits": "Employment in digital forensics and cybercrime investigation",
+      "category": "Employment",
+      "eligibility": {
+        "age": "23-45",
+        "education": "Computer Forensics",
+        "investigation": "Investigation skills"
+      },
+      "how_to_apply": "Apply through respective ministry portal",
+      "language": "en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://india.gov.in",
+      "required_documents": [
+        "Forensics Degree",
+        "Investigation Certificate",
+        "Security Clearance"
+      ],
+      "scraped_date": "2025-07-23T12:38:36.669000",
+      "source": "Government of India - Final Batch",
+      "state": "India",
+      "migration_date": "2025-07-23T14:17:48.379000",
+      "migrated_from": "Scheme_chatbot.central_government.employment"
+    },
+    {
+      "_id": "d7a16910808866d0ac2a4af723e566b3",
+      "scheme_name": "National Seed Bank Employment",
+      "benefits": "Employment in seed banking and genetic conservation",
+      "category": "Employment",
+      "eligibility": {
+        "age": "22-50",
+        "education": "Agriculture/Botany",
+        "genetics": "Plant genetics"
+      },
+      "how_to_apply": "Apply through respective ministry portal",
+      "language": "en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://india.gov.in",
+      "required_documents": [
+        "Agricultural Degree",
+        "Genetics Certificate",
+        "Conservation Experience"
+      ],
+      "scraped_date": "2025-07-23T12:38:36.776000",
+      "source": "Government of India - Final Batch",
+      "state": "India",
+      "migration_date": "2025-07-23T14:17:48.379000",
+      "migrated_from": "Scheme_chatbot.central_government.employment"
+    },
+    {
+      "_id": "aa67e64064cacee927ee18ab6fe81572",
+      "scheme_name": "Smart Grid Technology Employment",
+      "benefits": "Employment in smart grid technology and management",
+      "category": "Employment",
+      "eligibility": {
+        "age": "22-45",
+        "education": "Electrical Engineering",
+        "grid": "Smart grid systems"
+      },
+      "how_to_apply": "Apply through respective ministry portal",
+      "language": "en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://india.gov.in",
+      "required_documents": [
+        "EE Degree",
+        "Smart Grid Certificate",
+        "Technology Experience"
+      ],
+      "scraped_date": "2025-07-23T12:38:36.899000",
+      "source": "Government of India - Final Batch",
+      "state": "India",
+      "migration_date": "2025-07-23T14:17:48.379000",
+      "migrated_from": "Scheme_chatbot.central_government.employment"
+    },
+    {
+      "_id": "8dc0e3c910da9934212aa875e376fef2",
+      "scheme_name": "National Quality Assurance Employment",
+      "benefits": "Employment in quality assurance and standards",
+      "category": "Employment",
+      "eligibility": {
+        "age": "22-50",
+        "education": "Quality Management",
+        "standards": "Quality systems"
+      },
+      "how_to_apply": "Apply through respective ministry portal",
+      "language": "en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://india.gov.in",
+      "required_documents": [
+        "Quality Degree",
+        "ISO Certificate",
+        "QA Experience"
+      ],
+      "scraped_date": "2025-07-23T12:38:37.015000",
+      "source": "Government of India - Final Batch",
+      "state": "India",
+      "migration_date": "2025-07-23T14:17:48.379000",
+      "migrated_from": "Scheme_chatbot.central_government.employment"
+    },
+    {
+      "_id": "a67f472dfe39add2fc3be7b8ce8a11cd",
+      "scheme_name": "Traditional Medicine Research Employment",
+      "benefits": "Employment in traditional medicine research",
+      "category": "Employment",
+      "eligibility": {
+        "age": "23-50",
+        "education": "AYUSH/Research",
+        "traditional": "Traditional medicine"
+      },
+      "how_to_apply": "Apply through respective ministry portal",
+      "language": "en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://india.gov.in",
+      "required_documents": [
+        "AYUSH Degree",
+        "Research Experience",
+        "Traditional Knowledge"
+      ],
+      "scraped_date": "2025-07-23T12:38:37.157000",
+      "source": "Government of India - Final Batch",
+      "state": "India",
+      "migration_date": "2025-07-23T14:17:48.379000",
+      "migrated_from": "Scheme_chatbot.central_government.employment"
+    },
+    {
+      "_id": "d33b72124946dda8cc3a979f36977722",
+      "scheme_name": "National Logistics Employment Program",
+      "benefits": "Employment in logistics and supply chain management",
+      "category": "Employment",
+      "eligibility": {
+        "age": "21-45",
+        "education": "Logistics/Management",
+        "supply": "Supply chain"
+      },
+      "how_to_apply": "Apply through respective ministry portal",
+      "language": "en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://india.gov.in",
+      "required_documents": [
+        "Management Degree",
+        "Logistics Certificate",
+        "Supply Chain Experience"
+      ],
+      "scraped_date": "2025-07-23T12:38:37.265000",
+      "source": "Government of India - Final Batch",
+      "state": "India",
+      "migration_date": "2025-07-23T14:17:48.379000",
+      "migrated_from": "Scheme_chatbot.central_government.employment"
+    },
+    {
+      "_id": "55aaaf3988e33f8081a6553453e1f9c0",
+      "scheme_name": "Quantum Computing Employment Initiative",
+      "benefits": "Employment in quantum computing research",
+      "category": "Employment",
+      "eligibility": {
+        "age": "25-40",
+        "education": "Physics/Computer Science",
+        "quantum": "Quantum knowledge"
+      },
+      "how_to_apply": "Apply through respective ministry portal",
+      "language": "en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://india.gov.in",
+      "required_documents": [
+        "Advanced Degree",
+        "Quantum Certificate",
+        "Research Experience"
+      ],
+      "scraped_date": "2025-07-23T12:38:37.412000",
+      "source": "Government of India - Final Batch",
+      "state": "India",
+      "migration_date": "2025-07-23T14:17:48.379000",
+      "migrated_from": "Scheme_chatbot.central_government.employment"
+    }
+  ]
+}

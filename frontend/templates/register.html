@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SchemifyBot - Register</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/register.css') }}">
+    <style>
+        html, body {
+            height: 100%;
+            min-height: 100vh;
+            overflow-y: auto !important;
+        }
+        body {
+            min-height: 100vh;
+            height: 100%;
+            overflow-y: auto !important;
+        }
+        .input-underline {
+            border: none;
+            border-bottom: 2px solid #d1d5db;
+            background: transparent;
+            border-radius: 0;
+            transition: border-color 0.3s, box-shadow 0.3s;
+            box-shadow: none;
+        }
+        .input-underline:focus {
+            border-bottom: 2.5px solid #22c55e;
+            box-shadow: 0 2px 0 0 #22c55e33;
+            outline: none;
+        }
+        .form-label {
+            left: 0;
+            top: 1.1rem;
+            pointer-events: none;
+            position: absolute;
+            color: #6b7280;
+            font-size: 1rem;
+            font-weight: 500;
+            transition: all 0.2s cubic-bezier(.4,0,.2,1);
+        }
+        .input-underline:focus + .form-label,
+        .input-underline:not(:placeholder-shown) + .form-label {
+            top: -0.7rem;
+            left: 0;
+            font-size: 0.85rem;
+            color: #22c55e;
+            background: rgba(255,255,255,0.7);
+            padding: 0 0.25rem;
+            border-radius: 0.25rem;
+        }
+        .glass-card {
+            background: rgba(255,255,255,0.7);
+            backdrop-filter: blur(18px);
+            box-shadow: 0 8px 32px 0 rgba(34,197,94,0.10), 0 1.5px 8px 0 rgba(0,0,0,0.04);
+            border-radius: 2rem;
+            border: 1.5px solid rgba(34,197,94,0.13);
+            /* Remove max-height and overflow-y for full-page scroll */
+        }
+        @media (max-width: 768px) {
+            .glass-card {
+                min-height: 60vh;
+                padding: 1.5rem;
+            }
+            .grid-cols-2 {
+                grid-template-columns: 1fr !important;
+            }
+        }
+    </style>
+</head>
+<body class="min-h-screen bg-gradient-to-br from-green-50 to-green-100 relative overflow-y-auto">
+    <div class="min-h-screen flex items-center justify-center p-4 relative z-10">
+        <div class="w-full max-w-4xl">
+            <!-- Logo -->
+            <div class="flex flex-col items-center mb-6">
+                <img src="{{ url_for('static', filename='images/schemifybot-logo-color.png') }}" alt="SchemifyBot Logo" class="w-45 h-24 mb-2 drop-shadow-lg">
+                <p class="text-3xl font-bold text-green-800 tracking-tight mb-1">Create your account</p>
+            </div>
+            <div class="glass-card p-8 animate-slide-up">
+                {% with messages = get_flashed_messages(with_categories=true) %}
+                    {% if messages %}
+                        <div class="mb-6">
+                            {% for category, message in messages %}
+                                <div class="alert alert-{{ 'error' if category == 'error' else 'success' }} mb-2">
+                                    {{ message }}
+                                </div>
+                            {% endfor %}
+                        </div>
+                    {% endif %}
+                {% endwith %}
+                <form id="registerForm" class="space-y-7" method="POST" autocomplete="off">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div class="form-group relative">
+                            <input type="text" id="name" name="name" required class="input-underline w-full py-3 pl-0 pr-10 text-green-900 bg-transparent focus:outline-none" placeholder=" " value="{{ form_data.name if form_data else '' }}" autocomplete="off">
+                            <label for="name" class="form-label">Full Name</label>
+                        </div>
+                        <div class="form-group relative">
+                            <input type="email" id="email" name="email" required class="input-underline w-full py-3 pl-0 pr-10 text-green-900 bg-transparent focus:outline-none" placeholder=" " value="{{ form_data.email if form_data else '' }}" autocomplete="off">
+                            <label for="email" class="form-label">Email</label>
+                        </div>
+                        <div class="form-group relative">
+                            <input type="password" id="password" name="password" required class="input-underline w-full py-3 pl-0 pr-10 text-green-900 bg-transparent focus:outline-none" placeholder=" " autocomplete="new-password">
+                            <label for="password" class="form-label">Password</label>
+                            <button type="button" onclick="togglePassword('password')" class="absolute right-0 top-3 text-green-400 hover:text-green-700 transition-colors"><i id="password-icon" class="fas fa-eye"></i></button>
+                        </div>
+                        <div class="form-group relative">
+                            <input type="password" id="confirm_password" name="confirm_password" required class="input-underline w-full py-3 pl-0 pr-10 text-green-900 bg-transparent focus:outline-none" placeholder=" " autocomplete="new-password">
+                            <label for="confirm_password" class="form-label">Confirm Password</label>
+                            <button type="button" onclick="togglePassword('confirm_password')" class="absolute right-0 top-3 text-green-400 hover:text-green-700 transition-colors"><i id="confirm_password-icon" class="fas fa-eye"></i></button>
+                        </div>
+                         <div class="form-group relative">
+                            <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" maxlength="10" required class="input-underline w-full py-3 pl-0 pr-10 text-green-900 bg-transparent focus:outline-none" placeholder=" " value="{{ form_data.phone if form_data else '' }}" autocomplete="off">
+                            <label for="phone" class="form-label">Phone Number</label>
+                        </div>
+                        <div class="form-group relative">
+                            <select id="state" name="state" required class="input-underline w-full py-3 pl-0 pr-8 text-green-900 bg-transparent focus:outline-none" autocomplete="off">
+                                <option value="">Select State</option>
+                                <option value="andhra-pradesh" {{ 'selected' if form_data and form_data.state == 'andhra-pradesh' else '' }}>Andhra Pradesh</option>
+                                <option value="arunachal-pradesh" {{ 'selected' if form_data and form_data.state == 'arunachal-pradesh' else '' }}>Arunachal Pradesh</option>
+                                <option value="assam" {{ 'selected' if form_data and form_data.state == 'assam' else '' }}>Assam</option>
+                                <option value="bihar" {{ 'selected' if form_data and form_data.state == 'bihar' else '' }}>Bihar</option>
+                                <option value="chhattisgarh" {{ 'selected' if form_data and form_data.state == 'chhattisgarh' else '' }}>Chhattisgarh</option>
+                                <option value="goa" {{ 'selected' if form_data and form_data.state == 'goa' else '' }}>Goa</option>
+                                <option value="gujarat" {{ 'selected' if form_data and form_data.state == 'gujarat' else '' }}>Gujarat</option>
+                                <option value="haryana" {{ 'selected' if form_data and form_data.state == 'haryana' else '' }}>Haryana</option>
+                                <option value="himachal-pradesh" {{ 'selected' if form_data and form_data.state == 'himachal-pradesh' else '' }}>Himachal Pradesh</option>
+                                <option value="jharkhand" {{ 'selected' if form_data and form_data.state == 'jharkhand' else '' }}>Jharkhand</option>
+                                <option value="karnataka" {{ 'selected' if form_data and form_data.state == 'karnataka' else '' }}>Karnataka</option>
+                                <option value="kerala" {{ 'selected' if form_data and form_data.state == 'kerala' else '' }}>Kerala</option>
+                                <option value="madhya-pradesh" {{ 'selected' if form_data and form_data.state == 'madhya-pradesh' else '' }}>Madhya Pradesh</option>
+                                <option value="maharashtra" {{ 'selected' if form_data and form_data.state == 'maharashtra' else '' }}>Maharashtra</option>
+                                <option value="manipur" {{ 'selected' if form_data and form_data.state == 'manipur' else '' }}>Manipur</option>
+                                <option value="meghalaya" {{ 'selected' if form_data and form_data.state == 'meghalaya' else '' }}>Meghalaya</option>
+                                <option value="mizoram" {{ 'selected' if form_data and form_data.state == 'mizoram' else '' }}>Mizoram</option>
+                                <option value="nagaland" {{ 'selected' if form_data and form_data.state == 'nagaland' else '' }}>Nagaland</option>
+                                <option value="odisha" {{ 'selected' if form_data and form_data.state == 'odisha' else '' }}>Odisha</option>
+                                <option value="punjab" {{ 'selected' if form_data and form_data.state == 'punjab' else '' }}>Punjab</option>
+                                <option value="rajasthan" {{ 'selected' if form_data and form_data.state == 'rajasthan' else '' }}>Rajasthan</option>
+                                <option value="sikkim" {{ 'selected' if form_data and form_data.state == 'sikkim' else '' }}>Sikkim</option>
+                                <option value="tamil-nadu" {{ 'selected' if form_data and form_data.state == 'tamil-nadu' else '' }}>Tamil Nadu</option>
+                                <option value="telangana" {{ 'selected' if form_data and form_data.state == 'telangana' else '' }}>Telangana</option>
+                                <option value="tripura" {{ 'selected' if form_data and form_data.state == 'tripura' else '' }}>Tripura</option>
+                                <option value="uttar-pradesh" {{ 'selected' if form_data and form_data.state == 'uttar-pradesh' else '' }}>Uttar Pradesh</option>
+                                <option value="uttarakhand" {{ 'selected' if form_data and form_data.state == 'uttarakhand' else '' }}>Uttarakhand</option>
+                                <option value="west-bengal" {{ 'selected' if form_data and form_data.state == 'west-bengal' else '' }}>West Bengal</option>
+                            </select>
+                            <label for="state" class="form-label">State</label>
+                        </div>
+                        <div class="form-group relative">
+                            <select id="profession" name="profession" required class="input-underline w-full py-3 pl-0 pr-8 text-green-900 bg-transparent focus:outline-none" autocomplete="off">
+                                <option value="">Select Profession</option>
+                                <option value="student" {{ 'selected' if form_data and form_data.profession == 'student' else '' }}>Student</option>
+                                <option value="farmer" {{ 'selected' if form_data and form_data.profession == 'farmer' else '' }}>Farmer</option>
+                                <option value="entrepreneur" {{ 'selected' if form_data and form_data.profession == 'entrepreneur' else '' }}>Entrepreneur</option>
+                                <option value="teacher" {{ 'selected' if form_data and form_data.profession == 'teacher' else '' }}>Teacher</option>
+                                <option value="doctor" {{ 'selected' if form_data and form_data.profession == 'doctor' else '' }}>Doctor</option>
+                                <option value="engineer" {{ 'selected' if form_data and form_data.profession == 'engineer' else '' }}>Engineer</option>
+                                <option value="lawyer" {{ 'selected' if form_data and form_data.profession == 'lawyer' else '' }}>Lawyer</option>
+                                <option value="business-owner" {{ 'selected' if form_data and form_data.profession == 'business-owner' else '' }}>Business Owner</option>
+                                <option value="government-employee" {{ 'selected' if form_data and form_data.profession == 'government-employee' else '' }}>Government Employee</option>
+                                <option value="private-employee" {{ 'selected' if form_data and form_data.profession == 'private-employee' else '' }}>Private Employee</option>
+                                <option value="unemployed" {{ 'selected' if form_data and form_data.profession == 'unemployed' else '' }}>Unemployed</option>
+                                <option value="retired" {{ 'selected' if form_data and form_data.profession == 'retired' else '' }}>Retired</option>
+                                <option value="other" {{ 'selected' if form_data and form_data.profession == 'other' else '' }}>Other</option>
+                            </select>
+                            <label for="profession" class="form-label">Profession</label>
+                        </div>
+                        <div class="form-group relative">
+                            <input type="number" id="age" name="age" min="1" max="120" required class="input-underline w-full py-3 pl-0 pr-10 text-green-900 bg-transparent focus:outline-none" placeholder=" " value="{{ form_data.age if form_data else '' }}" autocomplete="off">
+                            <label for="age" class="form-label">Age</label>
+                        </div>
+                        <div class="form-group relative">
+                            <select id="category" name="category" required class="input-underline w-full py-3 pl-0 pr-8 text-green-900 bg-transparent focus:outline-none" autocomplete="off">
+                                <option value="">Select Category</option>
+                                <option value="sc" {{ 'selected' if form_data and form_data.category == 'sc' else '' }}>SC (Scheduled Caste)</option>
+                                <option value="st" {{ 'selected' if form_data and form_data.category == 'st' else '' }}>ST (Scheduled Tribe)</option>
+                                <option value="obc" {{ 'selected' if form_data and form_data.category == 'obc' else '' }}>OBC (Other Backward Class)</option>
+                                <option value="general" {{ 'selected' if form_data and form_data.category == 'general' else '' }}>General</option>
+                            </select>
+                            <label for="category" class="form-label">Category</label>
+                        </div>
+                    </div>
+                    <div class="space-y-3">
+                        <label class="block text-green-700 font-medium">Gender</label>
+                        <div class="flex flex-wrap gap-6">
+                            <label class="radio-group">
+                                <input type="radio" name="gender" value="male" {{ 'checked' if form_data and form_data.gender == 'male' else '' }} required class="accent-green-500" autocomplete="off">
+                                <span class="radio-label">Male</span>
+                            </label>
+                            <label class="radio-group">
+                                <input type="radio" name="gender" value="female" {{ 'checked' if form_data and form_data.gender == 'female' else '' }} required class="accent-green-500" autocomplete="off">
+                                <span class="radio-label">Female</span>
+                            </label>
+                            <label class="radio-group">
+                                <input type="radio" name="gender" value="other" {{ 'checked' if form_data and form_data.gender == 'other' else '' }} required class="accent-green-500" autocomplete="off">
+                                <span class="radio-label">Other</span>
+                            </label>
+                        </div>
+                    </div>
+                    <div class="flex items-start space-x-3">
+                        <input type="checkbox" id="terms" name="terms" {{ 'checked' if form_data and form_data.terms else '' }} required class="accent-green-500 mt-1" autocomplete="off">
+                        <label for="terms" class="text-green-700 text-sm leading-relaxed">I agree to the <a href="#" class="text-green-600 hover:text-green-500 underline">Terms and Conditions</a> and <a href="#" class="text-green-600 hover:text-green-500 underline">Privacy Policy</a> of SchemifyBot</label>
+                    </div>
+                    <button type="submit" class="w-full bg-green-500 hover:bg-green-600 text-white font-semibold py-3 rounded-xl shadow transition-all duration-300 focus:outline-none focus:ring-2 focus:ring-green-300">Create Account</button>
+                    <div class="text-center pt-2">
+                        <p class="text-green-600">Already have an account? <a href="{{ url_for('login') }}" class="text-green-700 hover:text-green-600 font-semibold underline">Login here</a></p>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+    <script src="{{ url_for('static', filename='js/login.js') }}"></script>
+    <!--
+      Note: Tailwind CDN is for development only. For production, use Tailwind CLI or PostCSS build.
+      See: https://tailwindcss.com/docs/installation
+    -->
+</body>
+</html> 

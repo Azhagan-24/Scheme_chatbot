@@ -1,0 +1,1602 @@
+{
+  "metadata": {
+    "database": "TN_government",
+    "collection": "medical",
+    "exported_at": "2025-07-26T22:40:38.653896",
+    "total_schemes": 73,
+    "export_source": "MongoDB Atlas"
+  },
+  "schemes": [
+    {
+      "_id": "687f1b8f9bc5208b4f643103",
+      "scheme_name": "Chief Minister's Comprehensive Health Insurance Scheme",
+      "benefits": "Free medical treatment up to ₹5 lakhs for families below poverty line.",
+      "category": "Medical",
+      "eligibility": {
+        "age": "18+",
+        "income_below": "₹1.2 lakh per annum",
+        "caste": "All",
+        "profession": "All"
+      },
+      "how_to_apply": "Visit https://www.tn.gov.in/scheme/data_view/46370 or approach nearby CSC center",
+      "language": "en/ta",
+      "last_updated": "2025-07-22",
+      "official_link": "https://www.tn.gov.in/scheme/data_view/46370",
+      "required_documents": [
+        "Aadhaar Card",
+        "Income Certificate",
+        "Bank Passbook",
+        "Caste Certificate (if applicable)"
+      ],
+      "scraped_date": "2025-07-22T10:49:19.975000",
+      "source": "government_portal",
+      "state": "Tamil Nadu"
+    },
+    {
+      "_id": "687f1b959bc5208b4f64310b",
+      "scheme_name": "Dr. Muthulakshmi Reddy Maternity Benefit Scheme",
+      "benefits": "₹18,000 financial assistance for pregnant women",
+      "category": "Medical",
+      "eligibility": {
+        "age": "18-45 years",
+        "income_below": "₹1.2 lakh per annum",
+        "caste": "All",
+        "profession": "All"
+      },
+      "how_to_apply": "Apply at Primary Health Centers or Anganwadi Centers",
+      "language": "en/ta",
+      "last_updated": "2025-07-22",
+      "official_link": "https://www.tn.gov.in/",
+      "required_documents": [
+        "Aadhaar Card",
+        "Pregnancy Certificate",
+        "Income Certificate"
+      ],
+      "scraped_date": "2025-07-22T10:49:41.850000",
+      "source": "verified_data",
+      "state": "Tamil Nadu"
+    },
+    {
+      "_id": "687f1f599bc5208b4f64312f",
+      "scheme_name": "Tamil Nadu Health Systems Project",
+      "benefits": "Strengthening primary and secondary healthcare infrastructure.",
+      "category": "Medical",
+      "eligibility": {
+        "age": "18+",
+        "income_below": "₹1.2 lakh per annum",
+        "caste": "All",
+        "profession": "All"
+      },
+      "how_to_apply": "Visit https://www.tn.gov.in/scheme/data_view/46371 or approach nearby CSC center",
+      "language": "en/ta",
+      "last_updated": "2025-07-22",
+      "official_link": "https://www.tn.gov.in/scheme/data_view/46371",
+      "required_documents": [
+        "Aadhaar Card",
+        "Income Certificate",
+        "Bank Passbook",
+        "Caste Certificate (if applicable)"
+      ],
+      "scraped_date": "2025-07-22T10:49:21.255000",
+      "source": "government_portal",
+      "state": "Tamil Nadu"
+    },
+    {
+      "_id": "687f1f5a9bc5208b4f643130",
+      "scheme_name": "Kalaignar Insurance Scheme",
+      "benefits": "Comprehensive health insurance for all families in Tamil Nadu.",
+      "category": "Medical",
+      "eligibility": {
+        "age": "18+",
+        "income_below": "₹1.2 lakh per annum",
+        "caste": "All",
+        "profession": "All"
+      },
+      "how_to_apply": "Visit https://www.tn.gov.in/scheme/data_view/46372 or approach nearby CSC center",
+      "language": "en/ta",
+      "last_updated": "2025-07-22",
+      "official_link": "https://www.tn.gov.in/scheme/data_view/46372",
+      "required_documents": [
+        "Aadhaar Card",
+        "Income Certificate",
+        "Bank Passbook",
+        "Caste Certificate (if applicable)"
+      ],
+      "scraped_date": "2025-07-22T10:49:22.612000",
+      "source": "government_portal",
+      "state": "Tamil Nadu"
+    },
+    {
+      "_id": "687f1f5c9bc5208b4f643131",
+      "scheme_name": "Emergency Medical Care Scheme",
+      "benefits": "Free emergency medical care within golden hour for accident victims.",
+      "category": "Medical",
+      "eligibility": {
+        "age": "18+",
+        "income_below": "₹1.2 lakh per annum",
+        "caste": "All",
+        "profession": "All"
+      },
+      "how_to_apply": "Visit https://www.tn.gov.in/scheme/data_view/46373 or approach nearby CSC center",
+      "language": "en/ta",
+      "last_updated": "2025-07-22",
+      "official_link": "https://www.tn.gov.in/scheme/data_view/46373",
+      "required_documents": [
+        "Aadhaar Card",
+        "Income Certificate",
+        "Bank Passbook",
+        "Caste Certificate (if applicable)"
+      ],
+      "scraped_date": "2025-07-22T10:49:24.016000",
+      "source": "government_portal",
+      "state": "Tamil Nadu"
+    },
+    {
+      "_id": "687f1f6d9bc5208b4f643143",
+      "scheme_name": "Amma Baby Care Kit Scheme",
+      "benefits": "Free baby care kit for newborns including clothes, medicines",
+      "category": "Medical",
+      "eligibility": {
+        "age": "Newborn",
+        "income_below": "All",
+        "caste": "All",
+        "profession": "All"
+      },
+      "how_to_apply": "Provided at government hospitals during delivery",
+      "language": "en/ta",
+      "last_updated": "2025-07-22",
+      "official_link": "https://www.tn.gov.in/",
+      "required_documents": [
+        "Mother's Aadhaar Card",
+        "Birth Certificate"
+      ],
+      "scraped_date": "2025-07-22T10:49:41.901000",
+      "source": "verified_data",
+      "state": "Tamil Nadu"
+    },
+    {
+      "_id": "6880667e27803a1399d22b93",
+      "scheme_name": "Chief Minister's Comprehensive Health Insurance Scheme (CMCHIS)",
+      "category": "Medical",
+      "govt_type": "TN",
+      "target_group": "All Tamil Nadu families",
+      "objective": "Provide comprehensive health insurance coverage to all families in Tamil Nadu",
+      "benefits": "Health insurance coverage up to Rs. 5 lakh per family per year, Cashless treatment",
+      "eligibility": "All families in Tamil Nadu",
+      "required_documents": "Aadhaar card, residence proof, income certificate (if applicable)",
+      "how_to_apply": "Apply through TN Government portal or district offices",
+      "department": "Government of Tamil Nadu - Health Department",
+      "official_website": "https://www.tn.gov.in",
+      "official_links": [
+        "https://www.tn.gov.in"
+      ],
+      "source_url": "https://www.tn.gov.in",
+      "scraped_date": "2025-07-23T10:05:10.269954",
+      "content_hash": "3743bf048f2a801d43b0de08e5f96bdb"
+    },
+    {
+      "_id": "6880667e27803a1399d22b94",
+      "scheme_name": "Kalaignar Health Insurance Scheme",
+      "category": "Medical",
+      "govt_type": "TN",
+      "target_group": "Low and middle-income families",
+      "objective": "Provide health insurance coverage for low-income families",
+      "benefits": "Health insurance coverage, cashless treatment facilities, specialist care",
+      "eligibility": "Families based on income criteria",
+      "required_documents": "Aadhaar card, residence proof, income certificate (if applicable)",
+      "how_to_apply": "Apply through TN Government portal or district offices",
+      "department": "Government of Tamil Nadu - Health Department",
+      "official_website": "https://www.tn.gov.in",
+      "official_links": [
+        "https://www.tn.gov.in"
+      ],
+      "source_url": "https://www.tn.gov.in",
+      "scraped_date": "2025-07-23T10:05:10.362417",
+      "content_hash": "b033f73f36fd9f1ecafd6ef1ce7077e6"
+    },
+    {
+      "_id": "6880667e27803a1399d22b95",
+      "scheme_name": "Makkalai Thedi Maruthuvam Scheme",
+      "category": "Medical",
+      "govt_type": "TN",
+      "target_group": "Rural population",
+      "objective": "Provide door-to-door healthcare services for rural areas",
+      "benefits": "Mobile medical units, free health checkups, medicine distribution",
+      "eligibility": "Residents of rural and remote areas",
+      "required_documents": "Aadhaar card, residence proof, income certificate (if applicable)",
+      "how_to_apply": "Apply through TN Government portal or district offices",
+      "department": "Government of Tamil Nadu - Health Department",
+      "official_website": "https://www.tn.gov.in",
+      "official_links": [
+        "https://www.tn.gov.in"
+      ],
+      "source_url": "https://www.tn.gov.in",
+      "scraped_date": "2025-07-23T10:05:10.563039",
+      "content_hash": "1025cea5b41be19f290aa83362cde7c5"
+    },
+    {
+      "_id": "6880667e27803a1399d22b96",
+      "scheme_name": "Innuyir Kappom - Nammai Kakkum 48",
+      "category": "Medical",
+      "govt_type": "TN",
+      "target_group": "Emergency medical cases",
+      "objective": "Provide emergency medical services within 48 hours",
+      "benefits": "Emergency medical care, ambulance services, critical care",
+      "eligibility": "All residents during medical emergencies",
+      "required_documents": "Aadhaar card, residence proof, income certificate (if applicable)",
+      "how_to_apply": "Apply through TN Government portal or district offices",
+      "department": "Government of Tamil Nadu - Health Department",
+      "official_website": "https://www.tn.gov.in",
+      "official_links": [
+        "https://www.tn.gov.in"
+      ],
+      "source_url": "https://www.tn.gov.in",
+      "scraped_date": "2025-07-23T10:05:10.641927",
+      "content_hash": "153d4d470f1cca0161e8023a52869abe"
+    },
+    {
+      "_id": "6880667e27803a1399d22b97",
+      "scheme_name": "Varumun Kappom Scheme",
+      "category": "Medical",
+      "govt_type": "TN",
+      "target_group": "General public for prevention",
+      "objective": "Preventive healthcare and early disease detection",
+      "benefits": "Regular health screenings, preventive care, health education",
+      "eligibility": "All residents for preventive care",
+      "required_documents": "Aadhaar card, residence proof, income certificate (if applicable)",
+      "how_to_apply": "Apply through TN Government portal or district offices",
+      "department": "Government of Tamil Nadu - Health Department",
+      "official_website": "https://www.tn.gov.in",
+      "official_links": [
+        "https://www.tn.gov.in"
+      ],
+      "source_url": "https://www.tn.gov.in",
+      "scraped_date": "2025-07-23T10:05:10.729202",
+      "content_hash": "9983526003a491da006e899abdd78dc8"
+    },
+    {
+      "_id": "6880667e27803a1399d22b98",
+      "scheme_name": "Tamil Nadu Emergency Medical Services (108)",
+      "category": "Medical",
+      "govt_type": "TN",
+      "target_group": "Emergency patients",
+      "objective": "Provide 24/7 emergency medical services across Tamil Nadu",
+      "benefits": "Free ambulance services, emergency medical care, trauma care",
+      "eligibility": "All residents during medical emergencies",
+      "required_documents": "Aadhaar card, residence proof, income certificate (if applicable)",
+      "how_to_apply": "Apply through TN Government portal or district offices",
+      "department": "Government of Tamil Nadu - Health Department",
+      "official_website": "https://www.tn.gov.in",
+      "official_links": [
+        "https://www.tn.gov.in"
+      ],
+      "source_url": "https://www.tn.gov.in",
+      "scraped_date": "2025-07-23T10:05:10.810170",
+      "content_hash": "703467399f2dd4b132263a85ef179555"
+    },
+    {
+      "_id": "6880667e27803a1399d22b99",
+      "scheme_name": "Kalaignar Kapitu Thittam",
+      "category": "Medical",
+      "govt_type": "TN",
+      "target_group": "Family heads",
+      "objective": "Provide life insurance coverage to family heads",
+      "benefits": "Life insurance coverage of Rs. 2 lakh, family financial protection",
+      "eligibility": "Family heads aged 18-75 years in Tamil Nadu",
+      "required_documents": "Aadhaar card, residence proof, income certificate (if applicable)",
+      "how_to_apply": "Apply through TN Government portal or district offices",
+      "department": "Government of Tamil Nadu - Health Department",
+      "official_website": "https://www.tn.gov.in",
+      "official_links": [
+        "https://www.tn.gov.in"
+      ],
+      "source_url": "https://www.tn.gov.in",
+      "scraped_date": "2025-07-23T10:05:10.894289",
+      "content_hash": "26f9a8a683751b31beeab02c5783a5b9"
+    },
+    {
+      "_id": "6880667e27803a1399d22b9a",
+      "scheme_name": "Chief Minister's Nutrition Programme",
+      "category": "Medical",
+      "govt_type": "TN",
+      "target_group": "Children and mothers",
+      "objective": "Improve nutritional status of children and pregnant women",
+      "benefits": "Nutritious food, health checkups, growth monitoring",
+      "eligibility": "Children under 6 years, pregnant and lactating mothers",
+      "required_documents": "Aadhaar card, residence proof, income certificate (if applicable)",
+      "how_to_apply": "Apply through TN Government portal or district offices",
+      "department": "Government of Tamil Nadu - Health Department",
+      "official_website": "https://www.tn.gov.in",
+      "official_links": [
+        "https://www.tn.gov.in"
+      ],
+      "source_url": "https://www.tn.gov.in",
+      "scraped_date": "2025-07-23T10:05:10.973785",
+      "content_hash": "c3c453a48990e1431bd961f0247bf8d1"
+    },
+    {
+      "_id": "6880667f27803a1399d22b9b",
+      "scheme_name": "Tamil Nadu Accident and Emergency Care Initiative",
+      "category": "Medical",
+      "govt_type": "TN",
+      "target_group": "Trauma patients",
+      "objective": "Improve trauma and emergency care services",
+      "benefits": "Advanced trauma care, emergency treatment, specialized equipment",
+      "eligibility": "Accident and emergency patients",
+      "required_documents": "Aadhaar card, residence proof, income certificate (if applicable)",
+      "how_to_apply": "Apply through TN Government portal or district offices",
+      "department": "Government of Tamil Nadu - Health Department",
+      "official_website": "https://www.tn.gov.in",
+      "official_links": [
+        "https://www.tn.gov.in"
+      ],
+      "source_url": "https://www.tn.gov.in",
+      "scraped_date": "2025-07-23T10:05:11.054350",
+      "content_hash": "10369dab6bcecbc620c67d4ca9a3efb0"
+    },
+    {
+      "_id": "6880667f27803a1399d22b9c",
+      "scheme_name": "Amma Free Medicine Scheme",
+      "category": "Medical",
+      "govt_type": "TN",
+      "target_group": "Government hospital patients",
+      "objective": "Provide free medicines in government hospitals",
+      "benefits": "Free medicines for 415 essential drugs, quality generic medicines",
+      "eligibility": "Patients visiting government hospitals",
+      "required_documents": "Aadhaar card, residence proof, income certificate (if applicable)",
+      "how_to_apply": "Apply through TN Government portal or district offices",
+      "department": "Government of Tamil Nadu - Health Department",
+      "official_website": "https://www.tn.gov.in",
+      "official_links": [
+        "https://www.tn.gov.in"
+      ],
+      "source_url": "https://www.tn.gov.in",
+      "scraped_date": "2025-07-23T10:05:11.150790",
+      "content_hash": "51bcb91c0a5ec7c1cf0b3f2218e5be16"
+    },
+    {
+      "_id": "6880667f27803a1399d22b9d",
+      "scheme_name": "Tamil Nadu Vision 2023",
+      "category": "Medical",
+      "govt_type": "TN",
+      "target_group": "Visually impaired persons",
+      "objective": "Eliminate avoidable blindness in Tamil Nadu",
+      "benefits": "Free eye care services, cataract surgeries, eye screenings",
+      "eligibility": "All residents with eye problems",
+      "required_documents": "Aadhaar card, residence proof, income certificate (if applicable)",
+      "how_to_apply": "Apply through TN Government portal or district offices",
+      "department": "Government of Tamil Nadu - Health Department",
+      "official_website": "https://www.tn.gov.in",
+      "official_links": [
+        "https://www.tn.gov.in"
+      ],
+      "source_url": "https://www.tn.gov.in",
+      "scraped_date": "2025-07-23T10:05:11.228087",
+      "content_hash": "ca2dd49ca7c243bc46958de435466cd6"
+    },
+    {
+      "_id": "6880667f27803a1399d22b9e",
+      "scheme_name": "Chief Minister's Mental Health Programme",
+      "category": "Medical",
+      "govt_type": "TN",
+      "target_group": "Mental health patients",
+      "objective": "Provide mental health services across Tamil Nadu",
+      "benefits": "Mental health counseling, treatment, rehabilitation services",
+      "eligibility": "Persons with mental health issues",
+      "required_documents": "Aadhaar card, residence proof, income certificate (if applicable)",
+      "how_to_apply": "Apply through TN Government portal or district offices",
+      "department": "Government of Tamil Nadu - Health Department",
+      "official_website": "https://www.tn.gov.in",
+      "official_links": [
+        "https://www.tn.gov.in"
+      ],
+      "source_url": "https://www.tn.gov.in",
+      "scraped_date": "2025-07-23T10:05:11.306402",
+      "content_hash": "e5ac8bee983d667dff0218a4fa081359"
+    },
+    {
+      "_id": "6880667f27803a1399d22b9f",
+      "scheme_name": "Tamil Nadu Cancer Control Programme",
+      "category": "Medical",
+      "govt_type": "TN",
+      "target_group": "Cancer patients",
+      "objective": "Early detection and treatment of cancer",
+      "benefits": "Cancer screening, treatment, palliative care, subsidized medicines",
+      "eligibility": "Cancer patients and high-risk individuals",
+      "required_documents": "Aadhaar card, residence proof, income certificate (if applicable)",
+      "how_to_apply": "Apply through TN Government portal or district offices",
+      "department": "Government of Tamil Nadu - Health Department",
+      "official_website": "https://www.tn.gov.in",
+      "official_links": [
+        "https://www.tn.gov.in"
+      ],
+      "source_url": "https://www.tn.gov.in",
+      "scraped_date": "2025-07-23T10:05:11.385845",
+      "content_hash": "47fdbe4cc0f51d71814eae6265db4c87"
+    },
+    {
+      "_id": "6880667f27803a1399d22ba0",
+      "scheme_name": "Amma Dialysis Scheme",
+      "category": "Medical",
+      "govt_type": "TN",
+      "target_group": "Kidney patients",
+      "objective": "Provide affordable dialysis services",
+      "benefits": "Subsidized dialysis treatment, quality care, transport allowance",
+      "eligibility": "Kidney patients requiring dialysis",
+      "required_documents": "Aadhaar card, residence proof, income certificate (if applicable)",
+      "how_to_apply": "Apply through TN Government portal or district offices",
+      "department": "Government of Tamil Nadu - Health Department",
+      "official_website": "https://www.tn.gov.in",
+      "official_links": [
+        "https://www.tn.gov.in"
+      ],
+      "source_url": "https://www.tn.gov.in",
+      "scraped_date": "2025-07-23T10:05:11.468227",
+      "content_hash": "7399dc05154de60413e50da4b7869d6e"
+    },
+    {
+      "_id": "6880667f27803a1399d22ba1",
+      "scheme_name": "Tamil Nadu School Health Programme",
+      "category": "Medical",
+      "govt_type": "TN",
+      "target_group": "School children",
+      "objective": "Improve health status of school children",
+      "benefits": "Health screenings, immunizations, health education, treatment",
+      "eligibility": "School children in government schools",
+      "required_documents": "Aadhaar card, residence proof, income certificate (if applicable)",
+      "how_to_apply": "Apply through TN Government portal or district offices",
+      "department": "Government of Tamil Nadu - Health Department",
+      "official_website": "https://www.tn.gov.in",
+      "official_links": [
+        "https://www.tn.gov.in"
+      ],
+      "source_url": "https://www.tn.gov.in",
+      "scraped_date": "2025-07-23T10:05:11.550632",
+      "content_hash": "6529a098330e5687da21b554bc1da326"
+    },
+    {
+      "_id": "6880667f27803a1399d22ba2",
+      "scheme_name": "Chief Minister's Comprehensive Insurance Scheme for Journalists",
+      "category": "Medical",
+      "govt_type": "TN",
+      "target_group": "Journalists",
+      "objective": "Provide health insurance for journalists",
+      "benefits": "Health insurance coverage, accident coverage, family protection",
+      "eligibility": "Accredited journalists in Tamil Nadu",
+      "required_documents": "Aadhaar card, residence proof, income certificate (if applicable)",
+      "how_to_apply": "Apply through TN Government portal or district offices",
+      "department": "Government of Tamil Nadu - Health Department",
+      "official_website": "https://www.tn.gov.in",
+      "official_links": [
+        "https://www.tn.gov.in"
+      ],
+      "source_url": "https://www.tn.gov.in",
+      "scraped_date": "2025-07-23T10:05:11.640493",
+      "content_hash": "eb780e5e6707d67e89c73071d8479f79"
+    },
+    {
+      "_id": "6880667f27803a1399d22ba3",
+      "scheme_name": "Tamil Nadu Diabetic Retinopathy Programme",
+      "category": "Medical",
+      "govt_type": "TN",
+      "target_group": "Diabetic patients",
+      "objective": "Prevent blindness due to diabetes complications",
+      "benefits": "Eye screening for diabetics, treatment, laser therapy",
+      "eligibility": "Diabetic patients",
+      "required_documents": "Aadhaar card, residence proof, income certificate (if applicable)",
+      "how_to_apply": "Apply through TN Government portal or district offices",
+      "department": "Government of Tamil Nadu - Health Department",
+      "official_website": "https://www.tn.gov.in",
+      "official_links": [
+        "https://www.tn.gov.in"
+      ],
+      "source_url": "https://www.tn.gov.in",
+      "scraped_date": "2025-07-23T10:05:11.722515",
+      "content_hash": "dd903b99a514cc786a5a3dbe0a1eb263"
+    },
+    {
+      "_id": "6880667f27803a1399d22ba4",
+      "scheme_name": "Amma Unavagam Health Initiative",
+      "category": "Medical",
+      "govt_type": "TN",
+      "target_group": "General public",
+      "objective": "Provide nutritious meals to improve public health",
+      "benefits": "Subsidized healthy meals, nutrition counseling, health monitoring",
+      "eligibility": "All citizens accessing Amma Unavagam",
+      "required_documents": "Aadhaar card, residence proof, income certificate (if applicable)",
+      "how_to_apply": "Apply through TN Government portal or district offices",
+      "department": "Government of Tamil Nadu - Health Department",
+      "official_website": "https://www.tn.gov.in",
+      "official_links": [
+        "https://www.tn.gov.in"
+      ],
+      "source_url": "https://www.tn.gov.in",
+      "scraped_date": "2025-07-23T10:05:11.802109",
+      "content_hash": "7287cfd3410d9c8cff5e65ce24f6a62e"
+    },
+    {
+      "_id": "6880667f27803a1399d22ba5",
+      "scheme_name": "Tamil Nadu AIDS Control Society Programme",
+      "category": "Medical",
+      "govt_type": "TN",
+      "target_group": "HIV patients and high-risk groups",
+      "objective": "Control HIV/AIDS spread in Tamil Nadu",
+      "benefits": "HIV testing, counseling, antiretroviral therapy, prevention programs",
+      "eligibility": "High-risk groups and general population",
+      "required_documents": "Aadhaar card, residence proof, income certificate (if applicable)",
+      "how_to_apply": "Apply through TN Government portal or district offices",
+      "department": "Government of Tamil Nadu - Health Department",
+      "official_website": "https://www.tn.gov.in",
+      "official_links": [
+        "https://www.tn.gov.in"
+      ],
+      "source_url": "https://www.tn.gov.in",
+      "scraped_date": "2025-07-23T10:05:11.886372",
+      "content_hash": "d79fdfce21202cebe23e8c001c0291e6"
+    },
+    {
+      "_id": "6880667f27803a1399d22ba6",
+      "scheme_name": "Chief Minister's Kidney Treatment Scheme",
+      "category": "Medical",
+      "govt_type": "TN",
+      "target_group": "Kidney patients",
+      "objective": "Provide comprehensive kidney treatment support",
+      "benefits": "Free kidney treatment, dialysis support, transplant assistance",
+      "eligibility": "Kidney disease patients in Tamil Nadu",
+      "required_documents": "Aadhaar card, residence proof, income certificate (if applicable)",
+      "how_to_apply": "Apply through TN Government portal or district offices",
+      "department": "Government of Tamil Nadu - Health Department",
+      "official_website": "https://www.tn.gov.in",
+      "official_links": [
+        "https://www.tn.gov.in"
+      ],
+      "source_url": "https://www.tn.gov.in",
+      "scraped_date": "2025-07-23T10:05:11.968910",
+      "content_hash": "07514583af1e20c6f86ec4d701f44f1a"
+    },
+    {
+      "_id": "6880668027803a1399d22ba7",
+      "scheme_name": "Tamil Nadu Stroke Care Initiative",
+      "category": "Medical",
+      "govt_type": "TN",
+      "target_group": "Stroke patients",
+      "objective": "Provide emergency stroke care and rehabilitation",
+      "benefits": "Emergency stroke treatment, rehabilitation, physiotherapy",
+      "eligibility": "Stroke patients in Tamil Nadu",
+      "required_documents": "Aadhaar card, residence proof, income certificate (if applicable)",
+      "how_to_apply": "Apply through TN Government portal or district offices",
+      "department": "Government of Tamil Nadu - Health Department",
+      "official_website": "https://www.tn.gov.in",
+      "official_links": [
+        "https://www.tn.gov.in"
+      ],
+      "source_url": "https://www.tn.gov.in",
+      "scraped_date": "2025-07-23T10:05:12.048900",
+      "content_hash": "26a69720734c38313ebe1c84a1efe5e4"
+    },
+    {
+      "_id": "6880668027803a1399d22ba8",
+      "scheme_name": "Amma Heart Disease Treatment Scheme",
+      "category": "Medical",
+      "govt_type": "TN",
+      "target_group": "Cardiac patients",
+      "objective": "Provide cardiac care for heart patients",
+      "benefits": "Cardiac surgeries, treatment, pacemaker support, medicines",
+      "eligibility": "Heart disease patients",
+      "required_documents": "Aadhaar card, residence proof, income certificate (if applicable)",
+      "how_to_apply": "Apply through TN Government portal or district offices",
+      "department": "Government of Tamil Nadu - Health Department",
+      "official_website": "https://www.tn.gov.in",
+      "official_links": [
+        "https://www.tn.gov.in"
+      ],
+      "source_url": "https://www.tn.gov.in",
+      "scraped_date": "2025-07-23T10:05:12.130901",
+      "content_hash": "8e58e95e8c4a996c234dc06270c40a71"
+    },
+    {
+      "_id": "6880668027803a1399d22ba9",
+      "scheme_name": "Tamil Nadu Elderly Care Programme",
+      "category": "Medical",
+      "govt_type": "TN",
+      "target_group": "Elderly population",
+      "objective": "Provide healthcare services to elderly citizens",
+      "benefits": "Geriatric care, home nursing, medicines, health checkups",
+      "eligibility": "Senior citizens above 60 years",
+      "required_documents": "Aadhaar card, residence proof, income certificate (if applicable)",
+      "how_to_apply": "Apply through TN Government portal or district offices",
+      "department": "Government of Tamil Nadu - Health Department",
+      "official_website": "https://www.tn.gov.in",
+      "official_links": [
+        "https://www.tn.gov.in"
+      ],
+      "source_url": "https://www.tn.gov.in",
+      "scraped_date": "2025-07-23T10:05:12.212530",
+      "content_hash": "eedc90323ce1ee226840f613273b55fc"
+    },
+    {
+      "_id": "6880668027803a1399d22baa",
+      "scheme_name": "Chief Minister's Differently Abled Medical Scheme",
+      "category": "Medical",
+      "govt_type": "TN",
+      "target_group": "Differently abled persons",
+      "objective": "Provide medical care for differently abled persons",
+      "benefits": "Specialized treatment, assistive devices, rehabilitation",
+      "eligibility": "Differently abled persons in Tamil Nadu",
+      "required_documents": "Aadhaar card, residence proof, income certificate (if applicable)",
+      "how_to_apply": "Apply through TN Government portal or district offices",
+      "department": "Government of Tamil Nadu - Health Department",
+      "official_website": "https://www.tn.gov.in",
+      "official_links": [
+        "https://www.tn.gov.in"
+      ],
+      "source_url": "https://www.tn.gov.in",
+      "scraped_date": "2025-07-23T10:05:12.294816",
+      "content_hash": "e6c65ba556e5f7f77f1eaf10ee18854c"
+    },
+    {
+      "_id": "6880668027803a1399d22bab",
+      "scheme_name": "Tamil Nadu Women's Health Initiative",
+      "category": "Medical",
+      "govt_type": "TN",
+      "target_group": "Women",
+      "objective": "Comprehensive women's health and wellness program",
+      "benefits": "Women's health screening, reproductive health, cancer screening",
+      "eligibility": "Women of all ages in Tamil Nadu",
+      "required_documents": "Aadhaar card, residence proof, income certificate (if applicable)",
+      "how_to_apply": "Apply through TN Government portal or district offices",
+      "department": "Government of Tamil Nadu - Health Department",
+      "official_website": "https://www.tn.gov.in",
+      "official_links": [
+        "https://www.tn.gov.in"
+      ],
+      "source_url": "https://www.tn.gov.in",
+      "scraped_date": "2025-07-23T10:05:12.372175",
+      "content_hash": "e2aa99a7b2bf26b6919b6fbf0eeb3c67"
+    },
+    {
+      "_id": "6880668027803a1399d22bac",
+      "scheme_name": "Amma Dental Care Scheme",
+      "category": "Medical",
+      "govt_type": "TN",
+      "target_group": "General public",
+      "objective": "Provide dental care services to rural and urban population",
+      "benefits": "Free dental checkups, treatment, oral health education",
+      "eligibility": "All residents of Tamil Nadu",
+      "required_documents": "Aadhaar card, residence proof, income certificate (if applicable)",
+      "how_to_apply": "Apply through TN Government portal or district offices",
+      "department": "Government of Tamil Nadu - Health Department",
+      "official_website": "https://www.tn.gov.in",
+      "official_links": [
+        "https://www.tn.gov.in"
+      ],
+      "source_url": "https://www.tn.gov.in",
+      "scraped_date": "2025-07-23T10:05:12.466610",
+      "content_hash": "f358e8d53dd092ec6a2c94c1454c2cc3"
+    },
+    {
+      "_id": "6880668027803a1399d22bad",
+      "scheme_name": "Tamil Nadu Trauma Care Network",
+      "category": "Medical",
+      "govt_type": "TN",
+      "target_group": "Trauma patients",
+      "objective": "Establish comprehensive trauma care system",
+      "benefits": "Advanced trauma care, emergency surgery, critical care",
+      "eligibility": "Accident and trauma victims",
+      "required_documents": "Aadhaar card, residence proof, income certificate (if applicable)",
+      "how_to_apply": "Apply through TN Government portal or district offices",
+      "department": "Government of Tamil Nadu - Health Department",
+      "official_website": "https://www.tn.gov.in",
+      "official_links": [
+        "https://www.tn.gov.in"
+      ],
+      "source_url": "https://www.tn.gov.in",
+      "scraped_date": "2025-07-23T10:05:12.549556",
+      "content_hash": "08419ad832def5bb8fad273368ccef47"
+    },
+    {
+      "_id": "6880668027803a1399d22bae",
+      "scheme_name": "Chief Minister's Medical Assistance Scheme",
+      "category": "Medical",
+      "govt_type": "TN",
+      "target_group": "Patients with complex medical conditions",
+      "objective": "Provide financial assistance for complex medical treatments",
+      "benefits": "Financial support for expensive treatments, surgery assistance",
+      "eligibility": "Patients requiring expensive medical treatment",
+      "required_documents": "Aadhaar card, residence proof, income certificate (if applicable)",
+      "how_to_apply": "Apply through TN Government portal or district offices",
+      "department": "Government of Tamil Nadu - Health Department",
+      "official_website": "https://www.tn.gov.in",
+      "official_links": [
+        "https://www.tn.gov.in"
+      ],
+      "source_url": "https://www.tn.gov.in",
+      "scraped_date": "2025-07-23T10:05:12.635252",
+      "content_hash": "15b9472517c89ff06aacdd268621f750"
+    },
+    {
+      "_id": "6880668027803a1399d22baf",
+      "scheme_name": "Tamil Nadu Blood Bank Network",
+      "category": "Medical",
+      "govt_type": "TN",
+      "target_group": "Blood transfusion patients",
+      "objective": "Ensure adequate blood supply for medical emergencies",
+      "benefits": "Blood donation drives, blood banking, emergency blood supply",
+      "eligibility": "Patients requiring blood transfusion",
+      "required_documents": "Aadhaar card, residence proof, income certificate (if applicable)",
+      "how_to_apply": "Apply through TN Government portal or district offices",
+      "department": "Government of Tamil Nadu - Health Department",
+      "official_website": "https://www.tn.gov.in",
+      "official_links": [
+        "https://www.tn.gov.in"
+      ],
+      "source_url": "https://www.tn.gov.in",
+      "scraped_date": "2025-07-23T10:05:12.720545",
+      "content_hash": "ecac8b55e7e6e067089b4091b54ce12a"
+    },
+    {
+      "_id": "6880668027803a1399d22bb0",
+      "scheme_name": "Amma Immunization Plus Programme",
+      "category": "Medical",
+      "govt_type": "TN",
+      "target_group": "All age groups for immunization",
+      "objective": "Comprehensive immunization program for children and adults",
+      "benefits": "Free vaccinations, immunization drives, health education",
+      "eligibility": "Children, pregnant women, elderly",
+      "required_documents": "Aadhaar card, residence proof, income certificate (if applicable)",
+      "how_to_apply": "Apply through TN Government portal or district offices",
+      "department": "Government of Tamil Nadu - Health Department",
+      "official_website": "https://www.tn.gov.in",
+      "official_links": [
+        "https://www.tn.gov.in"
+      ],
+      "source_url": "https://www.tn.gov.in",
+      "scraped_date": "2025-07-23T10:05:12.821970",
+      "content_hash": "579520f94408fd3e9537c6af1d258c1f"
+    },
+    {
+      "_id": "6880668027803a1399d22bb1",
+      "scheme_name": "Tamil Nadu Organ Donation Programme",
+      "category": "Medical",
+      "govt_type": "TN",
+      "target_group": "Organ failure patients",
+      "objective": "Promote organ donation and transplantation in TN",
+      "benefits": "Organ transplant facilities, donor registration, financial support",
+      "eligibility": "Patients requiring organ transplant",
+      "required_documents": "Aadhaar card, residence proof, income certificate (if applicable)",
+      "how_to_apply": "Apply through TN Government portal or district offices",
+      "department": "Government of Tamil Nadu - Health Department",
+      "official_website": "https://www.tn.gov.in",
+      "official_links": [
+        "https://www.tn.gov.in"
+      ],
+      "source_url": "https://www.tn.gov.in",
+      "scraped_date": "2025-07-23T10:05:12.908199",
+      "content_hash": "2d47476737ea90aac803c118ff56dcf7"
+    },
+    {
+      "_id": "6880668027803a1399d22bb2",
+      "scheme_name": "Chief Minister's Rare Disease Treatment Scheme",
+      "category": "Medical",
+      "govt_type": "TN",
+      "target_group": "Rare disease patients",
+      "objective": "Provide treatment for rare and genetic diseases",
+      "benefits": "Specialized treatment, expensive medicines, genetic counseling",
+      "eligibility": "Patients with rare diseases",
+      "required_documents": "Aadhaar card, residence proof, income certificate (if applicable)",
+      "how_to_apply": "Apply through TN Government portal or district offices",
+      "department": "Government of Tamil Nadu - Health Department",
+      "official_website": "https://www.tn.gov.in",
+      "official_links": [
+        "https://www.tn.gov.in"
+      ],
+      "source_url": "https://www.tn.gov.in",
+      "scraped_date": "2025-07-23T10:05:12.993925",
+      "content_hash": "f4bff4a0080d8c90a12718615e4f668f"
+    },
+    {
+      "_id": "6880669227803a1399d22bb3",
+      "scheme_name": "Tamil Nadu Emergency Medical Services",
+      "category": "Medical",
+      "govt_type": "TN",
+      "target_group": "General public in emergency situations",
+      "objective": "Provide emergency medical services across Tamil Nadu",
+      "benefits": "24/7 emergency ambulance services, emergency medical care",
+      "eligibility": "All residents during medical emergencies",
+      "required_documents": "Aadhaar card, residence proof, income certificate (if applicable)",
+      "how_to_apply": "Apply through TN Health Department or online portal",
+      "department": "Department of Health and Family Welfare, Tamil Nadu",
+      "official_website": "https://tnhealth.tn.gov.in",
+      "official_links": [
+        "https://tnhealth.tn.gov.in"
+      ],
+      "source_url": "https://tnhealth.tn.gov.in",
+      "scraped_date": "2025-07-23T10:05:30.280403",
+      "content_hash": "e688e29132f20a29f2a444a88dfda4b5"
+    },
+    {
+      "_id": "6880669227803a1399d22bb4",
+      "scheme_name": "Health Directorate Officials",
+      "category": "Medical",
+      "govt_type": "TN",
+      "target_group": "",
+      "objective": "www.dvac.tn.gov.in Phone No. 044-246159892461592924615949. Disclaimer Copyright Health & Family Welfare Department, Government of Tamil Nadu, 2009. All Rights Reserved. Maintaining by TNMSC Ltd. Visitors Count (w.e.f 30.07.2014).",
+      "benefits": "",
+      "eligibility": "",
+      "required_documents": ".tickerh-move { display: inline-block; display: inline-flex; white-space: nowrap; padding-left: 100%; animation-iteration-count: infinite; animation-timing-function: linear; animation-name: tickerh; animation-duration: 16s;}",
+      "how_to_apply": ".tickerh-move { display: inline-block; display: inline-flex; white-space: nowrap; padding-left: 100%; animation-iteration-count: infinite; animation-timing-function: linear; animation-name: tickerh; animation-duration: 16s;}",
+      "department": "Tamil Nadu Health Department",
+      "official_website": "https://tnhealth.tn.gov.in/tngovin/healthdirectorateofficials.php",
+      "official_links": [
+        "https://www.dvac.tn.gov.in",
+        "https://www.tnmsc.com",
+        "https://smallseotools.com/visitor-hit-counter/"
+      ],
+      "source_url": "https://tnhealth.tn.gov.in/tngovin/healthdirectorateofficials.php",
+      "scraped_date": "2025-07-23T10:05:30.361063",
+      "content_hash": "164c2fffc32edc27466fb728a54db07d"
+    },
+    {
+      "_id": "6880669227803a1399d22bb5",
+      "scheme_name": "Health Directorates",
+      "category": "Medical",
+      "govt_type": "TN",
+      "target_group": "",
+      "objective": "www.dvac.tn.gov.in Phone No. 044-246159892461592924615949. Disclaimer Copyright Health & Family Welfare Department, Government of Tamil Nadu, 2009. All Rights Reserved. Maintaining by TNMSC Ltd. Visitors Count (w.e.f 30.07.2014).",
+      "benefits": "",
+      "eligibility": "",
+      "required_documents": ".tickerh-move { display: inline-block; display: inline-flex; white-space: nowrap; padding-left: 100%; animation-iteration-count: infinite; animation-timing-function: linear; animation-name: tickerh; animation-duration: 16s;}",
+      "how_to_apply": ".tickerh-move { display: inline-block; display: inline-flex; white-space: nowrap; padding-left: 100%; animation-iteration-count: infinite; animation-timing-function: linear; animation-name: tickerh; animation-duration: 16s;}",
+      "department": "Tamil Nadu Health Department",
+      "official_website": "https://tnhealth.tn.gov.in/tngovin/healthdirectorates.php",
+      "official_links": [
+        "http://www.nrhmtn.gov.in",
+        "http://www.mrb.tn.gov.in",
+        "http://www.tnos.org",
+        "http://www.tnmsc.tn.gov.in",
+        "http://www.tnhsp.org",
+        "https://www.dvac.tn.gov.in",
+        "http://www.dmrhs.org",
+        "https://www.tndphpm.com/",
+        "http://www.tnsacs.in",
+        "http://www.drugscontrol.tn.gov.in"
+      ],
+      "source_url": "https://tnhealth.tn.gov.in/tngovin/healthdirectorates.php",
+      "scraped_date": "2025-07-23T10:05:30.440257",
+      "content_hash": "e12128b0ad324d6cabe9ca54ad15867a"
+    },
+    {
+      "_id": "6880669227803a1399d22bb6",
+      "scheme_name": "Health Services",
+      "category": "Medical",
+      "govt_type": "TN",
+      "target_group": "",
+      "objective": "www.dvac.tn.gov.in Phone No. 044-246159892461592924615949. Disclaimer Copyright Health & Family Welfare Department, Government of Tamil Nadu, 2009. All Rights Reserved. Maintaining by TNMSC Ltd. Visitors Count (w.e.f 30.07.2014).",
+      "benefits": "",
+      "eligibility": "",
+      "required_documents": ".tickerh-move { display: inline-block; display: inline-flex; white-space: nowrap; padding-left: 100%; animation-iteration-count: infinite; animation-timing-function: linear; animation-name: tickerh; animation-duration: 16s;}",
+      "how_to_apply": ".tickerh-move { display: inline-block; display: inline-flex; white-space: nowrap; padding-left: 100%; animation-iteration-count: infinite; animation-timing-function: linear; animation-name: tickerh; animation-duration: 16s;}",
+      "department": "Tamil Nadu Health Department",
+      "official_website": "https://tnhealth.tn.gov.in/tngovin/healthservices.php",
+      "official_links": [
+        "https://www.dvac.tn.gov.in",
+        "https://www.tnmsc.com",
+        "https://www.tnmsc.tn.gov.in/html/services.php#cts",
+        "https://smallseotools.com/visitor-hit-counter/"
+      ],
+      "source_url": "https://tnhealth.tn.gov.in/tngovin/healthservices.php",
+      "scraped_date": "2025-07-23T10:05:30.524514",
+      "content_hash": "e62d9bcbe72abd897df6fd0e9e93c4a1"
+    },
+    {
+      "_id": "688066a127803a1399d22bb7",
+      "scheme_name": "Chief Minister's Comprehensive Health Insurance Scheme Plus",
+      "category": "Medical",
+      "govt_type": "TN",
+      "target_group": "All Tamil Nadu families",
+      "objective": "Enhanced health insurance coverage for all families in Tamil Nadu",
+      "benefits": "Comprehensive health coverage up to Rs. 5 lakh per family per year",
+      "eligibility": "All families in Tamil Nadu",
+      "required_documents": "Government ID, residence proof, family income certificate",
+      "how_to_apply": "Apply through TN Government portal or district offices",
+      "department": "Government of Tamil Nadu",
+      "official_website": "https://www.tn.gov.in",
+      "official_links": [
+        "https://www.tn.gov.in"
+      ],
+      "source_url": "https://www.tn.gov.in",
+      "scraped_date": "2025-07-23T10:05:45.427081",
+      "content_hash": "d57a74968ac09ddf463eeca4ec9a7dd6"
+    },
+    {
+      "_id": "ea712264e82abae3b5013576d7810498",
+      "scheme_name": "Tamil Nadu Chief Minister's Comprehensive Health Insurance Scheme Plus",
+      "benefits": "Enhanced health insurance coverage up to Rs. 5 lakh per family",
+      "category": "Medical",
+      "eligibility": {
+        "income": "All income groups",
+        "coverage": "Comprehensive medical care",
+        "family": "All family members"
+      },
+      "how_to_apply": "Apply through Tamil Nadu health department or healthcare facility",
+      "language": "ta/en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://tn.gov.in/health",
+      "required_documents": [
+        "Aadhaar Card",
+        "Family Card",
+        "Income Certificate"
+      ],
+      "scraped_date": "2025-07-23T14:21:54.295000",
+      "source": "Government of Tamil Nadu - Health Department",
+      "state": "Tamil Nadu"
+    },
+    {
+      "_id": "1acf09f34250de6ff2fd6afb2f82ec3a",
+      "scheme_name": "TN Amma Unavagam Medical Support",
+      "benefits": "Nutritional support and medical care through Amma centers",
+      "category": "Medical",
+      "eligibility": {
+        "nutrition": "Malnutrition",
+        "age": "All ages",
+        "support": "Nutritional rehabilitation"
+      },
+      "how_to_apply": "Apply through Tamil Nadu health department or healthcare facility",
+      "language": "ta/en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://tn.gov.in/health",
+      "required_documents": [
+        "Medical Certificate",
+        "Nutrition Assessment",
+        "Amma Card"
+      ],
+      "scraped_date": "2025-07-23T14:21:54.423000",
+      "source": "Government of Tamil Nadu - Health Department",
+      "state": "Tamil Nadu"
+    },
+    {
+      "_id": "31be83904bff9bffc7157fce744a8167",
+      "scheme_name": "Tamil Nadu Tribal Health Initiative",
+      "benefits": "Specialized healthcare for tribal communities",
+      "category": "Medical",
+      "eligibility": {
+        "community": "Tribal population",
+        "healthcare": "Specialized services",
+        "location": "Tribal areas"
+      },
+      "how_to_apply": "Apply through Tamil Nadu health department or healthcare facility",
+      "language": "ta/en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://tn.gov.in/health",
+      "required_documents": [
+        "Tribal Certificate",
+        "Community ID",
+        "Medical Records"
+      ],
+      "scraped_date": "2025-07-23T14:21:54.543000",
+      "source": "Government of Tamil Nadu - Health Department",
+      "state": "Tamil Nadu"
+    },
+    {
+      "_id": "3a37beea877575379bf92e6b52c32112",
+      "scheme_name": "TN Women's Health and Hygiene Program",
+      "benefits": "Free sanitary pads, reproductive health, and women-specific healthcare",
+      "category": "Medical",
+      "eligibility": {
+        "gender": "Women",
+        "age": "10-45 years",
+        "health": "Reproductive health"
+      },
+      "how_to_apply": "Apply through Tamil Nadu health department or healthcare facility",
+      "language": "ta/en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://tn.gov.in/health",
+      "required_documents": [
+        "Age Proof",
+        "Women ID",
+        "Health Records"
+      ],
+      "scraped_date": "2025-07-23T14:21:54.694000",
+      "source": "Government of Tamil Nadu - Health Department",
+      "state": "Tamil Nadu"
+    },
+    {
+      "_id": "ed3411e1a524063c129eee9e6286f322",
+      "scheme_name": "Tamil Nadu Senior Citizen Health Card",
+      "benefits": "Free medical care, medicines, and specialized geriatric services",
+      "category": "Medical",
+      "eligibility": {
+        "age": "60+ years",
+        "care": "Geriatric healthcare",
+        "medicines": "Free medications"
+      },
+      "how_to_apply": "Apply through Tamil Nadu health department or healthcare facility",
+      "language": "ta/en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://tn.gov.in/health",
+      "required_documents": [
+        "Age Proof",
+        "Medical History",
+        "Senior Citizen ID"
+      ],
+      "scraped_date": "2025-07-23T14:21:54.815000",
+      "source": "Government of Tamil Nadu - Health Department",
+      "state": "Tamil Nadu"
+    },
+    {
+      "_id": "5ff2625951abee148f2c9ceedcb79ded",
+      "scheme_name": "TN School Children Health Program",
+      "benefits": "Health screening, vaccination, and medical care for school children",
+      "category": "Medical",
+      "eligibility": {
+        "age": "5-18 years",
+        "education": "School enrollment",
+        "health": "Preventive care"
+      },
+      "how_to_apply": "Apply through Tamil Nadu health department or healthcare facility",
+      "language": "ta/en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://tn.gov.in/health",
+      "required_documents": [
+        "School Certificate",
+        "Health Card",
+        "Vaccination Records"
+      ],
+      "scraped_date": "2025-07-23T14:21:54.927000",
+      "source": "Government of Tamil Nadu - Health Department",
+      "state": "Tamil Nadu"
+    },
+    {
+      "_id": "c54cd80c806af572bf0b00e607b48fb1",
+      "scheme_name": "Tamil Nadu Mental Health Awareness Campaign",
+      "benefits": "Mental health counseling, awareness, and psychiatric care",
+      "category": "Medical",
+      "eligibility": {
+        "condition": "Mental health issues",
+        "counseling": "Free services",
+        "age": "All ages"
+      },
+      "how_to_apply": "Apply through Tamil Nadu health department or healthcare facility",
+      "language": "ta/en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://tn.gov.in/health",
+      "required_documents": [
+        "Medical Assessment",
+        "Counseling Records",
+        "Family History"
+      ],
+      "scraped_date": "2025-07-23T14:21:55.037000",
+      "source": "Government of Tamil Nadu - Health Department",
+      "state": "Tamil Nadu"
+    },
+    {
+      "_id": "dd0bf9fc9bd76b04e811094f2fe68d8d",
+      "scheme_name": "TN Traditional Medicine Integration Program",
+      "benefits": "AYUSH integration with modern medicine, traditional healing",
+      "category": "Medical",
+      "eligibility": {
+        "preference": "Traditional medicine",
+        "integration": "Holistic care",
+        "access": "AYUSH centers"
+      },
+      "how_to_apply": "Apply through Tamil Nadu health department or healthcare facility",
+      "language": "ta/en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://tn.gov.in/health",
+      "required_documents": [
+        "Medical Preference",
+        "AYUSH Records",
+        "Integration Plan"
+      ],
+      "scraped_date": "2025-07-23T14:21:55.158000",
+      "source": "Government of Tamil Nadu - Health Department",
+      "state": "Tamil Nadu"
+    },
+    {
+      "_id": "e5cbb4197e05d896a0432edf05a36c37",
+      "scheme_name": "Tamil Nadu Coastal Health Initiative",
+      "benefits": "Healthcare for coastal communities, fishermen's health insurance",
+      "category": "Medical",
+      "eligibility": {
+        "location": "Coastal areas",
+        "occupation": "Fishing community",
+        "health": "Maritime health"
+      },
+      "how_to_apply": "Apply through Tamil Nadu health department or healthcare facility",
+      "language": "ta/en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://tn.gov.in/health",
+      "required_documents": [
+        "Coastal Residence Proof",
+        "Fishermen ID",
+        "Community Certificate"
+      ],
+      "scraped_date": "2025-07-23T14:21:55.268000",
+      "source": "Government of Tamil Nadu - Health Department",
+      "state": "Tamil Nadu"
+    },
+    {
+      "_id": "8708af711cd5dccfc9f959c7e041b0b1",
+      "scheme_name": "TN Agricultural Workers Health Scheme",
+      "benefits": "Healthcare for agricultural workers, pesticide poisoning treatment",
+      "category": "Medical",
+      "eligibility": {
+        "occupation": "Agricultural work",
+        "health": "Occupational hazards",
+        "insurance": "Health coverage"
+      },
+      "how_to_apply": "Apply through Tamil Nadu health department or healthcare facility",
+      "language": "ta/en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://tn.gov.in/health",
+      "required_documents": [
+        "Agricultural Worker ID",
+        "Occupation Certificate",
+        "Health Assessment"
+      ],
+      "scraped_date": "2025-07-23T14:21:55.397000",
+      "source": "Government of Tamil Nadu - Health Department",
+      "state": "Tamil Nadu"
+    },
+    {
+      "_id": "f0cc0264962bbddf7ef79c39a8ec4d6f",
+      "scheme_name": "Tamil Nadu Cancer Care Network",
+      "benefits": "Comprehensive cancer treatment, chemotherapy, and palliative care",
+      "category": "Medical",
+      "eligibility": {
+        "condition": "Cancer",
+        "treatment": "Comprehensive care",
+        "support": "Palliative services"
+      },
+      "how_to_apply": "Apply through Tamil Nadu health department or healthcare facility",
+      "language": "ta/en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://tn.gov.in/health",
+      "required_documents": [
+        "Cancer Diagnosis",
+        "Medical Records",
+        "Treatment Plan"
+      ],
+      "scraped_date": "2025-07-23T14:21:55.527000",
+      "source": "Government of Tamil Nadu - Health Department",
+      "state": "Tamil Nadu"
+    },
+    {
+      "_id": "da88ee908e6dbf8201e8ef39fa33b9b9",
+      "scheme_name": "TN Kidney Care and Dialysis Program",
+      "benefits": "Free dialysis, kidney transplant support, and chronic kidney care",
+      "category": "Medical",
+      "eligibility": {
+        "condition": "Kidney disease",
+        "dialysis": "Free treatment",
+        "transplant": "Organ support"
+      },
+      "how_to_apply": "Apply through Tamil Nadu health department or healthcare facility",
+      "language": "ta/en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://tn.gov.in/health",
+      "required_documents": [
+        "Kidney Function Tests",
+        "Medical History",
+        "Specialist Consultation"
+      ],
+      "scraped_date": "2025-07-23T14:21:55.638000",
+      "source": "Government of Tamil Nadu - Health Department",
+      "state": "Tamil Nadu"
+    },
+    {
+      "_id": "2fdae76cb9096fd86020d0257582c451",
+      "scheme_name": "Tamil Nadu Heart Disease Prevention Program",
+      "benefits": "Cardiac surgery, heart disease prevention, and rehabilitation",
+      "category": "Medical",
+      "eligibility": {
+        "condition": "Heart disease",
+        "surgery": "Cardiac procedures",
+        "prevention": "Risk reduction"
+      },
+      "how_to_apply": "Apply through Tamil Nadu health department or healthcare facility",
+      "language": "ta/en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://tn.gov.in/health",
+      "required_documents": [
+        "Cardiac Tests",
+        "Medical History",
+        "Risk Assessment"
+      ],
+      "scraped_date": "2025-07-23T14:21:55.746000",
+      "source": "Government of Tamil Nadu - Health Department",
+      "state": "Tamil Nadu"
+    },
+    {
+      "_id": "e39354a0e2e6441f76dbc0df7f64c6f5",
+      "scheme_name": "TN Diabetes Management Initiative",
+      "benefits": "Diabetes care, blood sugar monitoring, and lifestyle management",
+      "category": "Medical",
+      "eligibility": {
+        "condition": "Diabetes",
+        "management": "Comprehensive care",
+        "education": "Lifestyle modification"
+      },
+      "how_to_apply": "Apply through Tamil Nadu health department or healthcare facility",
+      "language": "ta/en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://tn.gov.in/health",
+      "required_documents": [
+        "Blood Sugar Reports",
+        "Medical Prescription",
+        "Diabetes Education"
+      ],
+      "scraped_date": "2025-07-23T14:21:55.878000",
+      "source": "Government of Tamil Nadu - Health Department",
+      "state": "Tamil Nadu"
+    },
+    {
+      "_id": "92b115221eb20339804b644032b053d1",
+      "scheme_name": "Tamil Nadu Eye Care Mission",
+      "benefits": "Eye surgery, vision restoration, and blindness prevention",
+      "category": "Medical",
+      "eligibility": {
+        "condition": "Vision problems",
+        "surgery": "Eye operations",
+        "prevention": "Blindness control"
+      },
+      "how_to_apply": "Apply through Tamil Nadu health department or healthcare facility",
+      "language": "ta/en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://tn.gov.in/health",
+      "required_documents": [
+        "Eye Test Reports",
+        "Vision Assessment",
+        "Medical Certificate"
+      ],
+      "scraped_date": "2025-07-23T14:21:56.038000",
+      "source": "Government of Tamil Nadu - Health Department",
+      "state": "Tamil Nadu"
+    },
+    {
+      "_id": "959b5d44e37fe7bfb6490bd6c3640d88",
+      "scheme_name": "TN Maternal and Child Health Plus",
+      "benefits": "Enhanced maternal care, safe delivery, and child health services",
+      "category": "Medical",
+      "eligibility": {
+        "stage": "Pregnancy and childbirth",
+        "care": "Comprehensive maternal health",
+        "child": "Pediatric care"
+      },
+      "how_to_apply": "Apply through Tamil Nadu health department or healthcare facility",
+      "language": "ta/en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://tn.gov.in/health",
+      "required_documents": [
+        "Pregnancy Records",
+        "Medical History",
+        "Child Health Card"
+      ],
+      "scraped_date": "2025-07-23T14:21:56.142000",
+      "source": "Government of Tamil Nadu - Health Department",
+      "state": "Tamil Nadu"
+    },
+    {
+      "_id": "0cf9296112d81c1bfef5dbe0ce24aea1",
+      "scheme_name": "Tamil Nadu Occupational Health and Safety",
+      "benefits": "Workplace health, industrial disease treatment, and safety measures",
+      "category": "Medical",
+      "eligibility": {
+        "occupation": "Industrial workers",
+        "health": "Occupational hazards",
+        "safety": "Workplace protection"
+      },
+      "how_to_apply": "Apply through Tamil Nadu health department or healthcare facility",
+      "language": "ta/en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://tn.gov.in/health",
+      "required_documents": [
+        "Employment Certificate",
+        "Health Assessment",
+        "Safety Training"
+      ],
+      "scraped_date": "2025-07-23T14:21:56.258000",
+      "source": "Government of Tamil Nadu - Health Department",
+      "state": "Tamil Nadu"
+    },
+    {
+      "_id": "2ac4900e944ddf640ef1a3d84dd98f8d",
+      "scheme_name": "TN Rare Disease Support Program",
+      "benefits": "Treatment for rare diseases, genetic counseling, and specialized care",
+      "category": "Medical",
+      "eligibility": {
+        "condition": "Rare diseases",
+        "treatment": "Specialized therapy",
+        "counseling": "Genetic guidance"
+      },
+      "how_to_apply": "Apply through Tamil Nadu health department or healthcare facility",
+      "language": "ta/en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://tn.gov.in/health",
+      "required_documents": [
+        "Rare Disease Diagnosis",
+        "Genetic Tests",
+        "Specialist Consultation"
+      ],
+      "scraped_date": "2025-07-23T14:21:56.388000",
+      "source": "Government of Tamil Nadu - Health Department",
+      "state": "Tamil Nadu"
+    },
+    {
+      "_id": "774cc7bcaa1c301d62758ba71063e035",
+      "scheme_name": "Tamil Nadu Palliative Care Network",
+      "benefits": "End-of-life care, pain management, and family support services",
+      "category": "Medical",
+      "eligibility": {
+        "condition": "Terminal illness",
+        "care": "Palliative support",
+        "family": "Caregiver assistance"
+      },
+      "how_to_apply": "Apply through Tamil Nadu health department or healthcare facility",
+      "language": "ta/en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://tn.gov.in/health",
+      "required_documents": [
+        "Medical Prognosis",
+        "Pain Assessment",
+        "Family Consent"
+      ],
+      "scraped_date": "2025-07-23T14:21:56.498000",
+      "source": "Government of Tamil Nadu - Health Department",
+      "state": "Tamil Nadu"
+    },
+    {
+      "_id": "7509c3d02e6a7093ebc56502c2566580",
+      "scheme_name": "TN Adolescent Health and Wellness Program",
+      "benefits": "Adolescent healthcare, counseling, and reproductive health education",
+      "category": "Medical",
+      "eligibility": {
+        "age": "10-19 years",
+        "health": "Adolescent care",
+        "education": "Health awareness"
+      },
+      "how_to_apply": "Apply through Tamil Nadu health department or healthcare facility",
+      "language": "ta/en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://tn.gov.in/health",
+      "required_documents": [
+        "Age Proof",
+        "School Records",
+        "Health Assessment"
+      ],
+      "scraped_date": "2025-07-23T14:21:56.601000",
+      "source": "Government of Tamil Nadu - Health Department",
+      "state": "Tamil Nadu"
+    },
+    {
+      "_id": "672d1356071405b91ed21116b8ee84d7",
+      "scheme_name": "Tamil Nadu Community Health Worker Program",
+      "benefits": "Community health services, health education, and primary care",
+      "category": "Medical",
+      "eligibility": {
+        "community": "Village level",
+        "workers": "Trained health workers",
+        "care": "Primary healthcare"
+      },
+      "how_to_apply": "Apply through Tamil Nadu health department or healthcare facility",
+      "language": "ta/en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://tn.gov.in/health",
+      "required_documents": [
+        "Community ID",
+        "Training Certificate",
+        "Health Worker Credentials"
+      ],
+      "scraped_date": "2025-07-23T14:21:56.707000",
+      "source": "Government of Tamil Nadu - Health Department",
+      "state": "Tamil Nadu"
+    },
+    {
+      "_id": "78faec1436819250286a004fe17610bd",
+      "scheme_name": "TN Blood Bank and Transfusion Services",
+      "benefits": "Blood donation, safe transfusion, and blood bank management",
+      "category": "Medical",
+      "eligibility": {
+        "donation": "Voluntary blood donation",
+        "transfusion": "Safe blood supply",
+        "emergency": "Emergency needs"
+      },
+      "how_to_apply": "Apply through Tamil Nadu health department or healthcare facility",
+      "language": "ta/en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://tn.gov.in/health",
+      "required_documents": [
+        "Health Certificate",
+        "Blood Group Card",
+        "Donation Records"
+      ],
+      "scraped_date": "2025-07-23T14:21:56.813000",
+      "source": "Government of Tamil Nadu - Health Department",
+      "state": "Tamil Nadu"
+    },
+    {
+      "_id": "7b8b3b349694b6fb8f8e082a2dc782d2",
+      "scheme_name": "Tamil Nadu Physiotherapy and Rehabilitation",
+      "benefits": "Physical therapy, rehabilitation services, and mobility assistance",
+      "category": "Medical",
+      "eligibility": {
+        "condition": "Physical disability",
+        "therapy": "Rehabilitation",
+        "mobility": "Assistive devices"
+      },
+      "how_to_apply": "Apply through Tamil Nadu health department or healthcare facility",
+      "language": "ta/en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://tn.gov.in/health",
+      "required_documents": [
+        "Medical Assessment",
+        "Disability Certificate",
+        "Therapy Plan"
+      ],
+      "scraped_date": "2025-07-23T14:21:56.948000",
+      "source": "Government of Tamil Nadu - Health Department",
+      "state": "Tamil Nadu"
+    },
+    {
+      "_id": "32572f438224590349bd14c0b35b99be",
+      "scheme_name": "TN Health Insurance for Informal Workers",
+      "benefits": "Health insurance for unorganized sector workers",
+      "category": "Medical",
+      "eligibility": {
+        "sector": "Informal workers",
+        "insurance": "Health coverage",
+        "occupation": "Unorganized sector"
+      },
+      "how_to_apply": "Apply through Tamil Nadu health department or healthcare facility",
+      "language": "ta/en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://tn.gov.in/health",
+      "required_documents": [
+        "Work Certificate",
+        "Income Proof",
+        "Sector Identification"
+      ],
+      "scraped_date": "2025-07-23T14:21:57.063000",
+      "source": "Government of Tamil Nadu - Health Department",
+      "state": "Tamil Nadu"
+    },
+    {
+      "_id": "817156566dd8c8378b0066f66343ef66",
+      "scheme_name": "Tamil Nadu Mobile Health Units Program",
+      "benefits": "Mobile medical services, rural healthcare, and health camps",
+      "category": "Medical",
+      "eligibility": {
+        "location": "Remote areas",
+        "access": "Mobile health services",
+        "camps": "Health screening"
+      },
+      "how_to_apply": "Apply through Tamil Nadu health department or healthcare facility",
+      "language": "ta/en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://tn.gov.in/health",
+      "required_documents": [
+        "Location Certificate",
+        "Health Needs",
+        "Community Request"
+      ],
+      "scraped_date": "2025-07-23T14:21:57.172000",
+      "source": "Government of Tamil Nadu - Health Department",
+      "state": "Tamil Nadu"
+    },
+    {
+      "_id": "cdbd79fb0acb4ef0c7d8464a209d5db5",
+      "scheme_name": "TN Alternative Medicine Integration",
+      "benefits": "Siddha, Ayurveda, Unani, and Homeopathy integration with modern medicine",
+      "category": "Medical",
+      "eligibility": {
+        "preference": "Alternative medicine",
+        "integration": "Holistic treatment",
+        "traditional": "Indigenous healing"
+      },
+      "how_to_apply": "Apply through Tamil Nadu health department or healthcare facility",
+      "language": "ta/en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://tn.gov.in/health",
+      "required_documents": [
+        "Medical Preference",
+        "Traditional Medicine History",
+        "Integration Consent"
+      ],
+      "scraped_date": "2025-07-23T14:21:57.304000",
+      "source": "Government of Tamil Nadu - Health Department",
+      "state": "Tamil Nadu"
+    },
+    {
+      "_id": "7e48216cbeffdd0a3cba55042e47c73f",
+      "scheme_name": "Tamil Nadu Health Technology Mission",
+      "benefits": "Telemedicine, health apps, and digital health services",
+      "category": "Medical",
+      "eligibility": {
+        "technology": "Digital health",
+        "access": "Telemedicine",
+        "innovation": "Health tech"
+      },
+      "how_to_apply": "Apply through Tamil Nadu health department or healthcare facility",
+      "language": "ta/en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://tn.gov.in/health",
+      "required_documents": [
+        "Digital ID",
+        "Technology Access",
+        "Health App Registration"
+      ],
+      "scraped_date": "2025-07-23T14:21:57.406000",
+      "source": "Government of Tamil Nadu - Health Department",
+      "state": "Tamil Nadu"
+    },
+    {
+      "_id": "0845d3665ba1da557e5005276eb42b24",
+      "scheme_name": "TN Environmental Health Protection",
+      "benefits": "Air pollution health, water quality health, and environmental disease prevention",
+      "category": "Medical",
+      "eligibility": {
+        "environment": "Pollution exposure",
+        "health": "Environmental diseases",
+        "protection": "Prevention measures"
+      },
+      "how_to_apply": "Apply through Tamil Nadu health department or healthcare facility",
+      "language": "ta/en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://tn.gov.in/health",
+      "required_documents": [
+        "Environmental Exposure",
+        "Health Assessment",
+        "Pollution Certificate"
+      ],
+      "scraped_date": "2025-07-23T14:21:57.517000",
+      "source": "Government of Tamil Nadu - Health Department",
+      "state": "Tamil Nadu"
+    },
+    {
+      "_id": "09180b3070f3544bad6fdeba3264339c",
+      "scheme_name": "Tamil Nadu Sports Medicine and Fitness",
+      "benefits": "Sports injury treatment, fitness assessment, and athlete healthcare",
+      "category": "Medical",
+      "eligibility": {
+        "sports": "Athletes and sports persons",
+        "fitness": "Physical fitness",
+        "injury": "Sports medicine"
+      },
+      "how_to_apply": "Apply through Tamil Nadu health department or healthcare facility",
+      "language": "ta/en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://tn.gov.in/health",
+      "required_documents": [
+        "Sports Certificate",
+        "Fitness Assessment",
+        "Injury Records"
+      ],
+      "scraped_date": "2025-07-23T14:21:57.625000",
+      "source": "Government of Tamil Nadu - Health Department",
+      "state": "Tamil Nadu"
+    },
+    {
+      "_id": "89c423c4b58a9cbef047119d2c8c611f",
+      "scheme_name": "TN Nutrition and Food Security Health",
+      "benefits": "Nutrition counseling, food security, and dietary health programs",
+      "category": "Medical",
+      "eligibility": {
+        "nutrition": "Malnutrition",
+        "food": "Food security",
+        "diet": "Dietary counseling"
+      },
+      "how_to_apply": "Apply through Tamil Nadu health department or healthcare facility",
+      "language": "ta/en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://tn.gov.in/health",
+      "required_documents": [
+        "Nutrition Assessment",
+        "Food Security Status",
+        "Dietary Plan"
+      ],
+      "scraped_date": "2025-07-23T14:21:57.732000",
+      "source": "Government of Tamil Nadu - Health Department",
+      "state": "Tamil Nadu"
+    }
+  ]
+}

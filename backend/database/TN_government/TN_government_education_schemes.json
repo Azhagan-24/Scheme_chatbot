@@ -1,0 +1,1352 @@
+{
+  "metadata": {
+    "database": "TN_government",
+    "collection": "education",
+    "exported_at": "2025-07-26T22:40:38.516335",
+    "total_schemes": 57,
+    "export_source": "MongoDB Atlas"
+  },
+  "schemes": [
+    {
+      "_id": "687f1b919bc5208b4f643104",
+      "scheme_name": "Free Laptop Distribution Scheme",
+      "benefits": "Free laptops for higher secondary students to promote digital literacy.",
+      "category": "Education",
+      "eligibility": {
+        "age": "18+",
+        "income_below": "₹1.2 lakh per annum",
+        "caste": "All",
+        "profession": "All"
+      },
+      "how_to_apply": "Visit https://www.tn.gov.in/scheme/data_view/46478 or approach nearby CSC center",
+      "language": "en/ta",
+      "last_updated": "2025-07-22",
+      "official_link": "https://www.tn.gov.in/scheme/data_view/46478",
+      "required_documents": [
+        "Aadhaar Card",
+        "Income Certificate",
+        "Bank Passbook",
+        "Caste Certificate (if applicable)"
+      ],
+      "scraped_date": "2025-07-22T10:49:25.282000",
+      "source": "government_portal",
+      "state": "Tamil Nadu"
+    },
+    {
+      "_id": "687f1f5e9bc5208b4f643132",
+      "scheme_name": "Scholarship for Higher Education",
+      "benefits": "Financial assistance for higher education including professional courses.",
+      "category": "Education",
+      "eligibility": {
+        "age": "18+",
+        "income_below": "₹1.2 lakh per annum",
+        "caste": "All",
+        "profession": "All"
+      },
+      "how_to_apply": "Visit https://www.tn.gov.in/scheme/data_view/46479 or approach nearby CSC center",
+      "language": "en/ta",
+      "last_updated": "2025-07-22",
+      "official_link": "https://www.tn.gov.in/scheme/data_view/46479",
+      "required_documents": [
+        "Aadhaar Card",
+        "Income Certificate",
+        "Bank Passbook",
+        "Caste Certificate (if applicable)"
+      ],
+      "scraped_date": "2025-07-22T10:49:26.618000",
+      "source": "government_portal",
+      "state": "Tamil Nadu"
+    },
+    {
+      "_id": "687f1f5f9bc5208b4f643133",
+      "scheme_name": "Tamil Nadu Educational Development",
+      "benefits": "Infrastructure development and quality improvement in schools.",
+      "category": "Education",
+      "eligibility": {
+        "age": "18+",
+        "income_below": "₹1.2 lakh per annum",
+        "caste": "All",
+        "profession": "All"
+      },
+      "how_to_apply": "Visit https://www.tn.gov.in/scheme/data_view/46480 or approach nearby CSC center",
+      "language": "en/ta",
+      "last_updated": "2025-07-22",
+      "official_link": "https://www.tn.gov.in/scheme/data_view/46480",
+      "required_documents": [
+        "Aadhaar Card",
+        "Income Certificate",
+        "Bank Passbook",
+        "Caste Certificate (if applicable)"
+      ],
+      "scraped_date": "2025-07-22T10:49:27.901000",
+      "source": "government_portal",
+      "state": "Tamil Nadu"
+    },
+    {
+      "_id": "687f1f619bc5208b4f643134",
+      "scheme_name": "Free Textbook Distribution Scheme",
+      "benefits": "Free textbooks for all government school students up to class 12.",
+      "category": "Education",
+      "eligibility": {
+        "age": "18+",
+        "income_below": "₹1.2 lakh per annum",
+        "caste": "All",
+        "profession": "All"
+      },
+      "how_to_apply": "Visit https://www.tn.gov.in/scheme/data_view/46481 or approach nearby CSC center",
+      "language": "en/ta",
+      "last_updated": "2025-07-22",
+      "official_link": "https://www.tn.gov.in/scheme/data_view/46481",
+      "required_documents": [
+        "Aadhaar Card",
+        "Income Certificate",
+        "Bank Passbook",
+        "Caste Certificate (if applicable)"
+      ],
+      "scraped_date": "2025-07-22T10:49:29.239000",
+      "source": "government_portal",
+      "state": "Tamil Nadu"
+    },
+    {
+      "_id": "687f1f6d9bc5208b4f643144",
+      "scheme_name": "Amma Two Wheeler Scheme",
+      "benefits": "Free mopeds for girl students completing higher secondary",
+      "category": "Education",
+      "eligibility": {
+        "age": "17-19 years",
+        "income_below": "All",
+        "caste": "All",
+        "profession": "Female student"
+      },
+      "how_to_apply": "Apply through schools after completing +2",
+      "language": "en/ta",
+      "last_updated": "2025-07-22",
+      "official_link": "https://www.tn.gov.in/",
+      "required_documents": [
+        "Aadhaar Card",
+        "HSC Certificate",
+        "Domicile Certificate"
+      ],
+      "scraped_date": "2025-07-22T10:49:41.940000",
+      "source": "verified_data",
+      "state": "Tamil Nadu"
+    },
+    {
+      "_id": "687f1f6d9bc5208b4f643145",
+      "scheme_name": "Chief Minister's Breakfast Scheme",
+      "benefits": "Free nutritious breakfast for primary school children",
+      "category": "Education",
+      "eligibility": {
+        "age": "6-10 years",
+        "income_below": "All",
+        "caste": "All",
+        "profession": "Student"
+      },
+      "how_to_apply": "Automatic enrollment in government schools",
+      "language": "en/ta",
+      "last_updated": "2025-07-22",
+      "official_link": "https://www.tn.gov.in/",
+      "required_documents": [
+        "School Enrollment"
+      ],
+      "scraped_date": "2025-07-22T10:49:41.978000",
+      "source": "verified_data",
+      "state": "Tamil Nadu"
+    },
+    {
+      "_id": "687f33c43d850ef4c3f66089",
+      "scheme_name": "Tamil Nadu Educational Loan Interest Subsidy Scheme",
+      "benefits": "Complete interest subsidy on educational loans up to ₹7.5 lakhs for higher studies in professional courses within India and abroad",
+      "category": "Education",
+      "eligibility": {
+        "age": "18-35 years",
+        "income_below": "₹4,50,000",
+        "caste": "All categories with preference to BC/MBC/SC/ST",
+        "profession": "Tamil Nadu student pursuing higher education"
+      },
+      "how_to_apply": "Apply through Tamil Nadu Educational Finance Corporation (TNEF) or designated banks with loan sanction letter and TN domicile proof",
+      "language": "ta",
+      "last_updated": "2025-07-22",
+      "official_link": "https://www.tn.gov.in/scheme/data_view/8477",
+      "required_documents": [
+        "TN Domicile Certificate",
+        "Income Certificate",
+        "Caste Certificate",
+        "Educational Loan Sanction Letter",
+        "Aadhaar Card",
+        "Bank Details"
+      ],
+      "scraped_date": "2025-07-22T12:16:11.520497",
+      "source": "comprehensive_database",
+      "state": "Tamil Nadu"
+    },
+    {
+      "_id": "687f33c43d850ef4c3f6608a",
+      "scheme_name": "Chief Minister's Fellowship Programme for Doctoral Research",
+      "benefits": "Fellowship for doctoral research in Tamil Nadu universities with monthly stipend of ₹31,000 and research contingency of ₹30,000 annually",
+      "category": "Education",
+      "eligibility": {
+        "age": "22-35 years",
+        "income_below": "₹6,00,000",
+        "caste": "All categories",
+        "profession": "Ph.D research scholar in TN universities"
+      },
+      "how_to_apply": "Apply through Anna University or respective TN universities with research proposal and university recommendation",
+      "language": "ta",
+      "last_updated": "2025-07-22",
+      "official_link": "https://www.annauniv.edu/research/cm_fellowship.html",
+      "required_documents": [
+        "Ph.D Admission Letter",
+        "Research Proposal",
+        "University Recommendation",
+        "TN Domicile Certificate",
+        "Academic Records",
+        "Aadhaar Card"
+      ],
+      "scraped_date": "2025-07-22T12:16:11.520504",
+      "source": "comprehensive_database",
+      "state": "Tamil Nadu"
+    },
+    {
+      "_id": "687f33c53d850ef4c3f6608b",
+      "scheme_name": "Tamil Nadu Merit Scholarship for Professional Courses",
+      "benefits": "Merit-based scholarship of ₹1,00,000 per year for students in engineering, medical, and other professional courses based on entrance exam ranks",
+      "category": "Education",
+      "eligibility": {
+        "age": "17-22 years",
+        "income_below": "₹2,00,000",
+        "caste": "All categories",
+        "profession": "TN student in professional courses"
+      },
+      "how_to_apply": "Apply through Tamil Nadu e-Services portal with entrance exam scorecard and admission confirmation",
+      "language": "ta",
+      "last_updated": "2025-07-22",
+      "official_link": "https://eservices.tn.gov.in/eservicesnew/land/scholarshipLogin.html",
+      "required_documents": [
+        "Entrance Exam Scorecard",
+        "Admission Confirmation Letter",
+        "Income Certificate",
+        "Community Certificate",
+        "TN Domicile Certificate",
+        "Bank Details"
+      ],
+      "scraped_date": "2025-07-22T12:16:11.520510",
+      "source": "comprehensive_database",
+      "state": "Tamil Nadu"
+    },
+    {
+      "_id": "ba09a112cd414c87a371954c",
+      "scheme_name": "Dr. APJ Abdul Kalam Scholarship Scheme",
+      "category": "Education",
+      "benefits": "Scholarship for meritorious students from rural areas pursuing higher education with annual assistance of ₹50,000 for professional courses",
+      "eligibility": {
+        "age": "18-25 years",
+        "income_below": "₹2,50,000",
+        "caste": "All categories",
+        "profession": "Rural student in higher education"
+      },
+      "how_to_apply": "Apply through official portal or visit designated office. Check official website: https://www.tn.gov.in/education",
+      "language": "ta",
+      "last_updated": "2025-07-22",
+      "official_link": "https://www.tn.gov.in/education",
+      "required_documents": [
+        "Rural Residence Certificate",
+        "Academic Records",
+        "Income Certificate",
+        "Aadhaar Card",
+        "Bank Details"
+      ],
+      "scraped_date": "2025-07-22T12:32:16.788991",
+      "source": "comprehensive_database",
+      "state": "Tamil Nadu"
+    },
+    {
+      "_id": "b0f22558878d4c3c843fb90f",
+      "scheme_name": "Free Laptop Distribution Scheme for Higher Secondary Students",
+      "category": "Education",
+      "benefits": "Free laptops worth ₹30,000 for all students completing higher secondary education to promote digital literacy and access to online education",
+      "eligibility": {
+        "age": "16-19 years",
+        "income_below": "All income groups",
+        "caste": "All categories",
+        "profession": "Higher secondary student in TN"
+      },
+      "how_to_apply": "Apply through official portal or visit designated office. Check official website: https://www.tn.gov.in/laptop-scheme",
+      "language": "ta",
+      "last_updated": "2025-07-22",
+      "official_link": "https://www.tn.gov.in/laptop-scheme",
+      "required_documents": [
+        "HSC Certificate",
+        "School Transfer Certificate",
+        "Aadhaar Card",
+        "Address Proof",
+        "TN Domicile Certificate"
+      ],
+      "scraped_date": "2025-07-22T12:32:16.789008",
+      "source": "comprehensive_database",
+      "state": "Tamil Nadu"
+    },
+    {
+      "_id": "33ad56e8f6e541dd90ca9134",
+      "scheme_name": "Amma Two Wheeler Scheme for Girl Students",
+      "category": "Education",
+      "benefits": "Free mopeds worth ₹35,000 for girl students who complete higher secondary education with 60% marks to encourage female education",
+      "eligibility": {
+        "age": "17-19 years",
+        "income_below": "All income groups",
+        "caste": "All categories",
+        "profession": "Girl student completing HSC"
+      },
+      "how_to_apply": "Apply through official portal or visit designated office. Check official website: https://www.tn.gov.in/amma-scheme",
+      "language": "ta",
+      "last_updated": "2025-07-22",
+      "official_link": "https://www.tn.gov.in/amma-scheme",
+      "required_documents": [
+        "HSC Marksheet (60%+)",
+        "Driving License",
+        "Aadhaar Card",
+        "TN Domicile Certificate",
+        "Bank Details"
+      ],
+      "scraped_date": "2025-07-22T12:32:16.789023",
+      "source": "comprehensive_database",
+      "state": "Tamil Nadu"
+    },
+    {
+      "_id": "a292e7e6b23c43a4b12abcdb",
+      "scheme_name": "Tamil Nadu State Board Free Textbook Scheme",
+      "category": "Education",
+      "benefits": "Free textbooks for all students from classes 1-12 in government and government-aided schools to ensure access to quality educational materials",
+      "eligibility": {
+        "age": "5-18 years",
+        "income_below": "All income groups",
+        "caste": "All categories",
+        "profession": "Student in government/aided schools"
+      },
+      "how_to_apply": "Apply through official portal or visit designated office. Check official website: https://www.tn.gov.in/textbook-scheme",
+      "language": "ta",
+      "last_updated": "2025-07-22",
+      "official_link": "https://www.tn.gov.in/textbook-scheme",
+      "required_documents": [
+        "School Enrollment Certificate",
+        "Class Promotion Certificate",
+        "Aadhaar Card",
+        "Parent ID"
+      ],
+      "scraped_date": "2025-07-22T12:32:16.789106",
+      "source": "comprehensive_database",
+      "state": "Tamil Nadu"
+    },
+    {
+      "_id": "83f31405a2ff4ab3804e751b",
+      "scheme_name": "Tamil Nadu Professional Coaching Assistance Scheme",
+      "category": "Education",
+      "benefits": "Financial assistance up to ₹1,00,000 for coaching fees for competitive examinations like NEET, JEE, UPSC for economically weaker students",
+      "eligibility": {
+        "age": "17-30 years",
+        "income_below": "₹2,50,000",
+        "caste": "BC/MBC/SC/ST preferred",
+        "profession": "Student preparing for competitive exams"
+      },
+      "how_to_apply": "Apply through official portal or visit designated office. Check official website: https://www.tn.gov.in/coaching-scheme",
+      "language": "ta",
+      "last_updated": "2025-07-22",
+      "official_link": "https://www.tn.gov.in/coaching-scheme",
+      "required_documents": [
+        "Income Certificate",
+        "Caste Certificate",
+        "Coaching Institute Admission",
+        "Academic Records",
+        "Aadhaar Card"
+      ],
+      "scraped_date": "2025-07-22T12:32:16.789116",
+      "source": "comprehensive_database",
+      "state": "Tamil Nadu"
+    },
+    {
+      "_id": "3a87bbb87520454785178b45",
+      "scheme_name": "Kalpana Chawla Scholarship for Girl Students",
+      "category": "Education",
+      "benefits": "Special scholarship for girl students pursuing engineering and technology courses with annual assistance of ₹75,000 to promote women in STEM",
+      "eligibility": {
+        "age": "17-22 years",
+        "income_below": "₹6,00,000",
+        "caste": "All categories",
+        "profession": "Girl student in engineering/technology"
+      },
+      "how_to_apply": "Apply through official portal or visit designated office. Check official website: https://www.tn.gov.in/kalpana-scholarship",
+      "language": "ta",
+      "last_updated": "2025-07-22",
+      "official_link": "https://www.tn.gov.in/kalpana-scholarship",
+      "required_documents": [
+        "Engineering Admission Letter",
+        "Academic Records",
+        "Income Certificate",
+        "Aadhaar Card",
+        "Bank Details"
+      ],
+      "scraped_date": "2025-07-22T12:32:16.789127",
+      "source": "comprehensive_database",
+      "state": "Tamil Nadu"
+    },
+    {
+      "_id": "3f0b8cad792642ac87011ce7",
+      "scheme_name": "Tamil Nadu Backward Classes Educational Loan Scheme",
+      "category": "Education",
+      "benefits": "Educational loans at subsidized interest rates for backward class students with loan amounts up to ₹20 lakhs for higher education abroad",
+      "eligibility": {
+        "age": "18-35 years",
+        "income_below": "₹3,00,000",
+        "caste": "BC/MBC",
+        "profession": "BC/MBC student seeking education loan"
+      },
+      "how_to_apply": "Apply through official portal or visit designated office. Check official website: https://bcwelfare.tn.gov.in/",
+      "language": "ta",
+      "last_updated": "2025-07-22",
+      "official_link": "https://bcwelfare.tn.gov.in/",
+      "required_documents": [
+        "BC/MBC Certificate",
+        "Income Certificate",
+        "Admission Letter",
+        "Academic Records",
+        "Loan Application"
+      ],
+      "scraped_date": "2025-07-22T12:32:16.789144",
+      "source": "comprehensive_database",
+      "state": "Tamil Nadu"
+    },
+    {
+      "_id": "849b663474ad45f4ab29f0e2",
+      "scheme_name": "Moovalur Ramamirtham Ammaiyar Memorial Scholarship",
+      "category": "Education",
+      "benefits": "Scholarship for girl students from economically weaker sections pursuing higher education with annual assistance ranging from ₹5,000 to ₹25,000",
+      "eligibility": {
+        "age": "18-25 years",
+        "income_below": "₹1,00,000",
+        "caste": "All categories",
+        "profession": "Girl student from economically weaker section"
+      },
+      "how_to_apply": "Apply through official portal or visit designated office. Check official website: https://www.tn.gov.in/moovalur-scholarship",
+      "language": "ta",
+      "last_updated": "2025-07-22",
+      "official_link": "https://www.tn.gov.in/moovalur-scholarship",
+      "required_documents": [
+        "Income Certificate",
+        "Academic Records",
+        "Aadhaar Card",
+        "Bank Passbook",
+        "TN Domicile Certificate"
+      ],
+      "scraped_date": "2025-07-22T12:32:16.789157",
+      "source": "comprehensive_database",
+      "state": "Tamil Nadu"
+    },
+    {
+      "_id": "688074f35bde70c1814d61ec",
+      "scheme_name": "Tamil Nadu Chief Minister's Educational Assistance Scheme",
+      "sector": "education",
+      "scheme_type": "state",
+      "description": "Comprehensive educational assistance for students from economically weaker sections",
+      "benefits": "Free education, books, uniforms, scholarships, nutrition support",
+      "eligibility_criteria": "Students from economically disadvantaged families in Tamil Nadu",
+      "documents_required": "Income certificate, school enrollment, residence proof, family details",
+      "application_process": "Apply through school administration and education department",
+      "website_source": "https://www.tn.gov.in/scheme/educational-assistance",
+      "department_ministry": "School Education Department, Tamil Nadu",
+      "languages_available": [
+        "English",
+        "Tamil"
+      ],
+      "tags": [
+        "meal",
+        "uniform",
+        "scholarship",
+        "book"
+      ],
+      "last_updated": "2025-07-23T05:36:51.679000",
+      "official_scheme_url": "https://www.tn.gov.in/scheme/educational-assistance"
+    },
+    {
+      "_id": "688074f35bde70c1814d61ed",
+      "scheme_name": "Tamil Nadu Free Laptop Scheme",
+      "sector": "education",
+      "scheme_type": "state",
+      "description": "Free laptops for students to promote digital learning",
+      "benefits": "Free laptops with educational software, digital learning resources",
+      "eligibility_criteria": "Students passing class 11th in government and aided schools",
+      "documents_required": "Class 11th pass certificate, school enrollment certificate, residence proof",
+      "application_process": "Automatic distribution through schools for eligible students",
+      "website_source": "https://www.tn.gov.in/scheme/laptop",
+      "department_ministry": "Higher Education Department, Tamil Nadu",
+      "languages_available": [
+        "English",
+        "Tamil"
+      ],
+      "tags": [
+        "digital"
+      ],
+      "last_updated": "2025-07-23T05:36:51.761000",
+      "official_scheme_url": "https://www.tn.gov.in/scheme/laptop"
+    },
+    {
+      "_id": "688074f35bde70c1814d61ee",
+      "scheme_name": "Tamil Nadu Free Bicycle Scheme",
+      "sector": "education",
+      "scheme_type": "state",
+      "description": "Free bicycles to reduce dropout rates and improve school attendance",
+      "benefits": "Free bicycles for better access to schools, reduced transportation costs",
+      "eligibility_criteria": "Students studying in classes VI to XII in government schools",
+      "documents_required": "School enrollment certificate, attendance records, residence proof",
+      "application_process": "Distribution through schools based on enrollment and attendance",
+      "website_source": "https://www.tn.gov.in/scheme/bicycle",
+      "department_ministry": "School Education Department, Tamil Nadu",
+      "languages_available": [
+        "English",
+        "Tamil"
+      ],
+      "tags": [
+        "school"
+      ],
+      "last_updated": "2025-07-23T05:36:51.848000",
+      "official_scheme_url": "https://www.tn.gov.in/scheme/bicycle"
+    },
+    {
+      "_id": "688074f35bde70c1814d61ef",
+      "scheme_name": "Pudhumai Penn Scheme",
+      "sector": "education",
+      "scheme_type": "state",
+      "description": "Monthly assistance for girl students pursuing higher education",
+      "benefits": "Monthly financial assistance of Rs. 1000 for girl students",
+      "eligibility_criteria": "Girl students from government schools pursuing higher education",
+      "documents_required": "Higher education admission proof, government school study certificate",
+      "application_process": "Apply online through Tamil Nadu government education portal",
+      "website_source": "https://www.tn.gov.in/scheme/pudhumai-penn",
+      "department_ministry": "Higher Education Department, Tamil Nadu",
+      "languages_available": [
+        "English",
+        "Tamil"
+      ],
+      "tags": [
+        "higher_education",
+        "girl_education"
+      ],
+      "last_updated": "2025-07-23T05:36:51.941000",
+      "official_scheme_url": "https://www.tn.gov.in/scheme/pudhumai-penn"
+    },
+    {
+      "_id": "688074f45bde70c1814d61f0",
+      "scheme_name": "Tamil Nadu Nutritious Meal Scheme",
+      "sector": "education",
+      "scheme_type": "state",
+      "description": "Comprehensive nutrition program for school children",
+      "benefits": "Nutritious meals, improved health, enhanced learning capacity",
+      "eligibility_criteria": "All students in government and aided schools from LKG to class XII",
+      "documents_required": "School enrollment certificate, attendance records",
+      "application_process": "Automatic provision through school enrollment",
+      "website_source": "https://www.tnschools.gov.in/nutrition",
+      "department_ministry": "School Education Department, Tamil Nadu",
+      "languages_available": [
+        "English",
+        "Tamil"
+      ],
+      "tags": [
+        "medical",
+        "meal",
+        "school"
+      ],
+      "last_updated": "2025-07-23T05:36:52.028000",
+      "official_scheme_url": "https://www.tnschools.gov.in/nutrition"
+    },
+    {
+      "_id": "688074f45bde70c1814d61f1",
+      "scheme_name": "Tamil Nadu Scholarship for Professional Courses",
+      "sector": "education",
+      "scheme_type": "state",
+      "description": "Scholarships for students pursuing professional courses like engineering, medicine",
+      "benefits": "Fee reimbursement, maintenance allowance, special coaching support",
+      "eligibility_criteria": "Students from SC/ST/BC/MBC communities pursuing professional courses",
+      "documents_required": "Caste certificate, income certificate, admission proof, academic records",
+      "application_process": "Apply through Tamil Nadu scholarship portal",
+      "website_source": "https://tnbcwelfare.tn.gov.in",
+      "department_ministry": "Backward Classes Welfare Department, Tamil Nadu",
+      "languages_available": [
+        "English",
+        "Tamil"
+      ],
+      "tags": [
+        "technical",
+        "scholarship"
+      ],
+      "last_updated": "2025-07-23T05:36:52.117000",
+      "official_scheme_url": "https://tnbcwelfare.tn.gov.in"
+    },
+    {
+      "_id": "688074f45bde70c1814d61f2",
+      "scheme_name": "Tamil Nadu Coaching and Allied Scheme",
+      "sector": "education",
+      "scheme_type": "state",
+      "description": "Coaching assistance for competitive examinations and professional entrance tests",
+      "benefits": "Free coaching for competitive exams, study materials, guidance",
+      "eligibility_criteria": "Students from backward communities preparing for competitive exams",
+      "documents_required": "Community certificate, academic qualifications, income certificate",
+      "application_process": "Apply through backward classes welfare department",
+      "website_source": "https://tnbcwelfare.tn.gov.in",
+      "department_ministry": "Backward Classes Welfare Department, Tamil Nadu",
+      "languages_available": [
+        "English",
+        "Tamil"
+      ],
+      "tags": [
+        "book"
+      ],
+      "last_updated": "2025-07-23T05:36:52.207000",
+      "official_scheme_url": "https://tnbcwelfare.tn.gov.in"
+    },
+    {
+      "_id": "688074f45bde70c1814d61f3",
+      "scheme_name": "Tamil Nadu Free Uniform Scheme",
+      "sector": "education",
+      "scheme_type": "state",
+      "description": "Free school uniforms to ensure dignity and equality in education",
+      "benefits": "Free school uniforms, reduced financial burden on families",
+      "eligibility_criteria": "All students in government and aided schools",
+      "documents_required": "School enrollment certificate, class admission proof",
+      "application_process": "Distributed through schools during academic year",
+      "website_source": "https://www.tnschools.gov.in",
+      "department_ministry": "School Education Department, Tamil Nadu",
+      "languages_available": [
+        "English",
+        "Tamil"
+      ],
+      "tags": [
+        "uniform",
+        "school"
+      ],
+      "last_updated": "2025-07-23T05:36:52.294000",
+      "official_scheme_url": "https://www.tnschools.gov.in"
+    },
+    {
+      "_id": "688074f45bde70c1814d61f4",
+      "scheme_name": "Tamil Nadu Free Textbook Scheme",
+      "sector": "education",
+      "scheme_type": "state",
+      "description": "Free textbooks for all students to ensure access to quality education materials",
+      "benefits": "Free textbooks, quality educational content, curriculum-aligned materials",
+      "eligibility_criteria": "All students in government and aided schools from classes I to XII",
+      "documents_required": "School enrollment certificate, class promotion certificate",
+      "application_process": "Automatic distribution through schools at beginning of academic year",
+      "website_source": "https://www.textbooksonline.tn.nic.in",
+      "department_ministry": "School Education Department, Tamil Nadu",
+      "languages_available": [
+        "English",
+        "Tamil"
+      ],
+      "tags": [
+        "book"
+      ],
+      "last_updated": "2025-07-23T05:36:52.388000",
+      "official_scheme_url": "https://www.textbooksonline.tn.nic.in"
+    },
+    {
+      "_id": "688074f45bde70c1814d61f5",
+      "scheme_name": "Tamil Nadu Girl Child Protection Scheme - Educational Component",
+      "sector": "education",
+      "scheme_type": "state",
+      "description": "Educational support and protection for girl children",
+      "benefits": "Educational expenses, hostel facility, safety measures, career guidance",
+      "eligibility_criteria": "Girl children from vulnerable families and situations",
+      "documents_required": "Birth certificate, family background verification, vulnerability assessment",
+      "application_process": "Apply through social welfare department and child protection units",
+      "website_source": "https://www.tnsocialwelfare.tn.gov.in",
+      "department_ministry": "Social Welfare Department, Tamil Nadu",
+      "languages_available": [
+        "English",
+        "Tamil"
+      ],
+      "tags": [
+        "infrastructure",
+        "girl_education"
+      ],
+      "last_updated": "2025-07-23T05:36:52.473000",
+      "official_scheme_url": "https://www.tnsocialwelfare.tn.gov.in"
+    },
+    {
+      "_id": "688074f45bde70c1814d61f6",
+      "scheme_name": "Tamil Nadu Teacher Education and Training Scheme",
+      "sector": "education",
+      "scheme_type": "state",
+      "description": "Comprehensive teacher training and professional development programs",
+      "benefits": "Teacher training, professional development, certification, salary support",
+      "eligibility_criteria": "Teachers in government schools and teacher education candidates",
+      "documents_required": "Teaching qualification, employment certificate, training records",
+      "application_process": "Enroll through teacher education institutions and education department",
+      "website_source": "https://www.dge.tn.gov.in",
+      "department_ministry": "Teacher Education Department, Tamil Nadu",
+      "languages_available": [
+        "English",
+        "Tamil"
+      ],
+      "tags": [
+        "teacher",
+        "vocational"
+      ],
+      "last_updated": "2025-07-23T05:36:52.561000",
+      "official_scheme_url": "https://www.dge.tn.gov.in"
+    },
+    {
+      "_id": "688074f45bde70c1814d61f7",
+      "scheme_name": "Tamil Nadu Digital Classroom Initiative",
+      "sector": "education",
+      "scheme_type": "state",
+      "description": "Digital infrastructure and technology integration in classrooms",
+      "benefits": "Smart classrooms, digital content, interactive learning, technology access",
+      "eligibility_criteria": "Government and aided schools across Tamil Nadu",
+      "documents_required": "School infrastructure assessment, technology readiness evaluation",
+      "application_process": "Implementation through education department and schools",
+      "website_source": "https://www.tnschools.gov.in",
+      "department_ministry": "School Education Department, Tamil Nadu",
+      "languages_available": [
+        "English",
+        "Tamil"
+      ],
+      "tags": [
+        "digital",
+        "technical",
+        "infrastructure"
+      ],
+      "last_updated": "2025-07-23T05:36:52.662000",
+      "official_scheme_url": "https://www.tnschools.gov.in"
+    },
+    {
+      "_id": "688074f45bde70c1814d61f8",
+      "scheme_name": "Tamil Nadu Special Coaching for Scheduled Castes",
+      "sector": "education",
+      "scheme_type": "state",
+      "description": "Special coaching and mentoring programs for SC students",
+      "benefits": "Free coaching, mentoring, career guidance, competitive exam preparation",
+      "eligibility_criteria": "Students from Scheduled Caste communities",
+      "documents_required": "SC certificate, academic records, coaching enrollment",
+      "application_process": "Apply through Adi Dravidar Welfare Department",
+      "website_source": "https://www.adwelfare.tn.gov.in",
+      "department_ministry": "Adi Dravidar and Tribal Welfare Department",
+      "languages_available": [
+        "English",
+        "Tamil"
+      ],
+      "tags": [],
+      "last_updated": "2025-07-23T05:36:52.757000",
+      "official_scheme_url": "https://www.adwelfare.tn.gov.in"
+    },
+    {
+      "_id": "688074f45bde70c1814d61f9",
+      "scheme_name": "Tamil Nadu Tribal Education Development Scheme",
+      "sector": "education",
+      "scheme_type": "state",
+      "description": "Comprehensive educational development for tribal students",
+      "benefits": "Residential schools, scholarships, special coaching, cultural preservation",
+      "eligibility_criteria": "Students from Scheduled Tribe communities in Tamil Nadu",
+      "documents_required": "ST certificate, tribal area residence proof, educational records",
+      "application_process": "Apply through tribal welfare department and residential schools",
+      "website_source": "https://www.adwelfare.tn.gov.in",
+      "department_ministry": "Adi Dravidar and Tribal Welfare Department",
+      "languages_available": [
+        "English",
+        "Tamil"
+      ],
+      "tags": [
+        "scholarship",
+        "school"
+      ],
+      "last_updated": "2025-07-23T05:36:52.848000",
+      "official_scheme_url": "https://www.adwelfare.tn.gov.in"
+    },
+    {
+      "_id": "688074f45bde70c1814d61fa",
+      "scheme_name": "Tamil Nadu Educational Infrastructure Development",
+      "sector": "education",
+      "scheme_type": "state",
+      "description": "Development and modernization of educational infrastructure",
+      "benefits": "Modern school buildings, laboratories, libraries, sports facilities",
+      "eligibility_criteria": "Government and aided schools requiring infrastructure development",
+      "documents_required": "Infrastructure assessment report, development proposal, land documents",
+      "application_process": "Proposals submitted by schools through education department",
+      "website_source": "https://www.tn.gov.in",
+      "department_ministry": "School Education Department, Tamil Nadu",
+      "languages_available": [
+        "English",
+        "Tamil"
+      ],
+      "tags": [
+        "infrastructure",
+        "school"
+      ],
+      "last_updated": "2025-07-23T05:36:52.931000",
+      "official_scheme_url": "https://www.tn.gov.in"
+    },
+    {
+      "_id": "688074f55bde70c1814d61fb",
+      "scheme_name": "Tamil Nadu Kalvi Thogai Scheme",
+      "sector": "education",
+      "scheme_type": "state",
+      "description": "Educational television programs for distance learning",
+      "benefits": "Curriculum-based TV programs, expert lectures, exam preparation",
+      "eligibility_criteria": "All students, particularly those in remote areas",
+      "documents_required": "Student registration, class enrollment details",
+      "application_process": "Access through television broadcast and online platforms",
+      "website_source": "https://kalvithogai.tn.gov.in",
+      "department_ministry": "School Education Department, Tamil Nadu",
+      "languages_available": [
+        "English",
+        "Tamil"
+      ],
+      "tags": [],
+      "last_updated": "2025-07-23T05:36:53.013000",
+      "official_scheme_url": "https://kalvithogai.tn.gov.in"
+    },
+    {
+      "_id": "688074f55bde70c1814d61fc",
+      "scheme_name": "Tamil Nadu Integrated Child Development Services - Education Component",
+      "sector": "education",
+      "scheme_type": "state",
+      "description": "Early childhood education and development programs",
+      "benefits": "Pre-school education, nutrition, health care, developmental support",
+      "eligibility_criteria": "Children aged 3-6 years, particularly from disadvantaged backgrounds",
+      "documents_required": "Birth certificate, family income proof, health records",
+      "application_process": "Enroll through Anganwadi centers and ICDS projects",
+      "website_source": "https://icds.tn.gov.in",
+      "department_ministry": "Social Welfare Department, Tamil Nadu",
+      "languages_available": [
+        "English",
+        "Tamil"
+      ],
+      "tags": [
+        "medical",
+        "meal",
+        "school"
+      ],
+      "last_updated": "2025-07-23T05:36:53.095000",
+      "official_scheme_url": "https://icds.tn.gov.in"
+    },
+    {
+      "_id": "688074f55bde70c1814d61fd",
+      "scheme_name": "Tamil Nadu Higher Education Quality Enhancement",
+      "sector": "education",
+      "scheme_type": "state",
+      "description": "Quality improvement in higher education institutions",
+      "benefits": "Faculty development, research support, infrastructure enhancement, accreditation support",
+      "eligibility_criteria": "Colleges and universities in Tamil Nadu",
+      "documents_required": "Institutional accreditation status, quality assessment reports",
+      "application_process": "Institutions apply through higher education department",
+      "website_source": "https://www.tnhedn.org",
+      "department_ministry": "Higher Education Department, Tamil Nadu",
+      "languages_available": [
+        "English",
+        "Tamil"
+      ],
+      "tags": [
+        "research",
+        "higher_education",
+        "teacher",
+        "infrastructure"
+      ],
+      "last_updated": "2025-07-23T05:36:53.186000",
+      "official_scheme_url": "https://www.tnhedn.org"
+    },
+    {
+      "_id": "688074f55bde70c1814d61fe",
+      "scheme_name": "Tamil Nadu Skill Development through Education",
+      "sector": "education",
+      "scheme_type": "state",
+      "description": "Integration of skill development with formal education",
+      "benefits": "Vocational training, skill certification, employment linkages, entrepreneurship support",
+      "eligibility_criteria": "Students and youth seeking skill development opportunities",
+      "documents_required": "Educational qualification, skill interest assessment, training enrollment",
+      "application_process": "Enroll through skill development centers and ITIs",
+      "website_source": "https://www.skilltngovt.com",
+      "department_ministry": "Employment and Training Department",
+      "languages_available": [
+        "English",
+        "Tamil"
+      ],
+      "tags": [
+        "vocational"
+      ],
+      "last_updated": "2025-07-23T05:36:53.291000",
+      "official_scheme_url": "https://www.skilltngovt.com"
+    },
+    {
+      "_id": "688074f55bde70c1814d61ff",
+      "scheme_name": "Tamil Nadu Educational Technology Innovation",
+      "sector": "education",
+      "scheme_type": "state",
+      "description": "Innovation in educational technology and digital learning platforms",
+      "benefits": "EdTech solutions, online learning platforms, digital assessment tools",
+      "eligibility_criteria": "Educational institutions and students across Tamil Nadu",
+      "documents_required": "Institutional technology requirements, innovation proposals",
+      "application_process": "Collaborate with ELCOT and education technology initiatives",
+      "website_source": "https://www.elcot.in",
+      "department_ministry": "Electronics Corporation of Tamil Nadu",
+      "languages_available": [
+        "English",
+        "Tamil"
+      ],
+      "tags": [
+        "digital",
+        "technical"
+      ],
+      "last_updated": "2025-07-23T05:36:53.379000",
+      "official_scheme_url": "https://www.elcot.in"
+    },
+    {
+      "_id": "688076204fcbec9a444b3a8b",
+      "scheme_name": "Tamil Nadu Dr. A.P.J. Abdul Kalam Technical University Schemes",
+      "sector": "education",
+      "scheme_type": "state",
+      "description": "Technical education excellence and innovation programs",
+      "benefits": "Research funding, innovation labs, industry collaboration, skill development",
+      "eligibility_criteria": "Students and faculty in affiliated technical institutions",
+      "documents_required": "University enrollment, research proposals, innovation ideas",
+      "application_process": "Apply through Anna University portals",
+      "website_source": "https://www.annauniv.edu",
+      "department_ministry": "Higher Education Department, Tamil Nadu",
+      "languages_available": [
+        "English",
+        "Tamil"
+      ],
+      "tags": [
+        "higher_education",
+        "technical",
+        "vocational",
+        "research"
+      ],
+      "last_updated": "2025-07-23T05:41:52.094000",
+      "official_scheme_url": "https://www.annauniv.edu"
+    },
+    {
+      "_id": "688076204fcbec9a444b3a8c",
+      "scheme_name": "Tamil Nadu State Scholarship for Higher Secondary Students",
+      "sector": "education",
+      "scheme_type": "state",
+      "description": "Merit-based scholarships for higher secondary education",
+      "benefits": "Monthly scholarships, book allowances, examination fee waiver",
+      "eligibility_criteria": "Meritorious students in classes XI and XII",
+      "documents_required": "Academic records, school enrollment, merit ranking",
+      "application_process": "Apply through school administration",
+      "website_source": "https://www.tnschools.gov.in",
+      "department_ministry": "School Education Department, Tamil Nadu",
+      "languages_available": [
+        "English",
+        "Tamil"
+      ],
+      "tags": [
+        "book",
+        "scholarship",
+        "school",
+        "merit_based"
+      ],
+      "last_updated": "2025-07-23T05:41:52.171000",
+      "official_scheme_url": "https://www.tnschools.gov.in"
+    },
+    {
+      "_id": "688076204fcbec9a444b3a8d",
+      "scheme_name": "Tamil Nadu Chief Minister's Fellowship Programme",
+      "sector": "education",
+      "scheme_type": "state",
+      "description": "Research fellowships for outstanding students in Tamil Nadu universities",
+      "benefits": "Monthly fellowship, research grants, conference participation support",
+      "eligibility_criteria": "PhD scholars and post-doctoral researchers in state universities",
+      "documents_required": "Research registration, supervisor recommendation, academic excellence proof",
+      "application_process": "Apply through university research departments",
+      "website_source": "https://www.tnhedn.org",
+      "department_ministry": "Higher Education Department, Tamil Nadu",
+      "languages_available": [
+        "English",
+        "Tamil"
+      ],
+      "tags": [
+        "research"
+      ],
+      "last_updated": "2025-07-23T05:41:52.245000",
+      "official_scheme_url": "https://www.tnhedn.org"
+    },
+    {
+      "_id": "688076204fcbec9a444b3a8e",
+      "scheme_name": "Tamil Nadu Student Safety and Security Scheme",
+      "sector": "education",
+      "scheme_type": "state",
+      "description": "Comprehensive safety and security measures for students",
+      "benefits": "Safety infrastructure, emergency response, counseling services, insurance coverage",
+      "eligibility_criteria": "All students in Tamil Nadu schools and colleges",
+      "documents_required": "Student enrollment, emergency contact details",
+      "application_process": "Automatic coverage through educational institutions",
+      "website_source": "https://www.tn.gov.in",
+      "department_ministry": "School Education Department, Tamil Nadu",
+      "languages_available": [
+        "English",
+        "Tamil"
+      ],
+      "tags": [
+        "infrastructure"
+      ],
+      "last_updated": "2025-07-23T05:41:52.320000",
+      "official_scheme_url": "https://www.tn.gov.in"
+    },
+    {
+      "_id": "688076204fcbec9a444b3a8f",
+      "scheme_name": "Tamil Nadu Transgender Students Education Support Scheme",
+      "sector": "education",
+      "scheme_type": "state",
+      "description": "Special educational support for transgender students",
+      "benefits": "Free education, scholarships, hostel facilities, counseling support",
+      "eligibility_criteria": "Transgender students in Tamil Nadu educational institutions",
+      "documents_required": "Transgender identity certificate, educational enrollment",
+      "application_process": "Apply through social welfare department",
+      "website_source": "https://www.tnsocialwelfare.tn.gov.in",
+      "department_ministry": "Social Welfare Department, Tamil Nadu",
+      "languages_available": [
+        "English",
+        "Tamil"
+      ],
+      "tags": [
+        "infrastructure",
+        "scholarship",
+        "girl_education"
+      ],
+      "last_updated": "2025-07-23T05:41:52.430000",
+      "official_scheme_url": "https://www.tnsocialwelfare.tn.gov.in"
+    },
+    {
+      "_id": "688076204fcbec9a444b3a90",
+      "scheme_name": "Tamil Nadu Rural Education Development Programme",
+      "sector": "education",
+      "scheme_type": "state",
+      "description": "Special focus on education development in rural areas",
+      "benefits": "Infrastructure development, teacher training, digital connectivity, transportation",
+      "eligibility_criteria": "Rural schools and students in Tamil Nadu",
+      "documents_required": "Rural area certificate, school infrastructure assessment",
+      "application_process": "Implementation through rural development officers",
+      "website_source": "https://www.tnrd.gov.in",
+      "department_ministry": "Rural Development Department, Tamil Nadu",
+      "languages_available": [
+        "English",
+        "Tamil"
+      ],
+      "tags": [
+        "infrastructure",
+        "teacher",
+        "digital",
+        "vocational"
+      ],
+      "last_updated": "2025-07-23T05:41:52.503000",
+      "official_scheme_url": "https://www.tnrd.gov.in"
+    },
+    {
+      "_id": "688076204fcbec9a444b3a91",
+      "scheme_name": "Tamil Nadu Sports and Education Integration Scheme",
+      "sector": "education",
+      "scheme_type": "state",
+      "description": "Integration of sports with education for holistic development",
+      "benefits": "Sports facilities, coaching, equipment, competition opportunities",
+      "eligibility_criteria": "Students with sports aptitude in educational institutions",
+      "documents_required": "Sports performance records, educational enrollment",
+      "application_process": "Apply through sports departments in schools/colleges",
+      "website_source": "https://www.tnsports.gov.in",
+      "department_ministry": "Youth Welfare and Sports Development Department",
+      "languages_available": [
+        "English",
+        "Tamil"
+      ],
+      "tags": [],
+      "last_updated": "2025-07-23T05:41:52.574000",
+      "official_scheme_url": "https://www.tnsports.gov.in"
+    },
+    {
+      "_id": "688076204fcbec9a444b3a92",
+      "scheme_name": "Tamil Nadu Arts and Culture Education Programme",
+      "sector": "education",
+      "scheme_type": "state",
+      "description": "Promotion of arts and culture through educational institutions",
+      "benefits": "Cultural programs, artist training, traditional art preservation, scholarships",
+      "eligibility_criteria": "Students interested in arts and cultural activities",
+      "documents_required": "Artistic talent assessment, educational background",
+      "application_process": "Apply through art and culture department",
+      "website_source": "https://www.tnartculture.gov.in",
+      "department_ministry": "Art and Culture Department, Tamil Nadu",
+      "languages_available": [
+        "English",
+        "Tamil"
+      ],
+      "tags": [
+        "scholarship",
+        "vocational"
+      ],
+      "last_updated": "2025-07-23T05:41:52.655000",
+      "official_scheme_url": "https://www.tnartculture.gov.in"
+    },
+    {
+      "_id": "688076204fcbec9a444b3a93",
+      "scheme_name": "Tamil Nadu Mother Tongue Education Promotion Scheme",
+      "sector": "education",
+      "scheme_type": "state",
+      "description": "Promotion of Tamil language education and literature",
+      "benefits": "Tamil language courses, literature programs, cultural preservation",
+      "eligibility_criteria": "Students and teachers interested in Tamil language development",
+      "documents_required": "Interest in Tamil language, educational background",
+      "application_process": "Enroll through Tamil development programs",
+      "website_source": "https://www.tamil.tn.gov.in",
+      "department_ministry": "Tamil Development Department",
+      "languages_available": [
+        "English",
+        "Tamil"
+      ],
+      "tags": [],
+      "last_updated": "2025-07-23T05:41:52.737000",
+      "official_scheme_url": "https://www.tamil.tn.gov.in"
+    },
+    {
+      "_id": "688076204fcbec9a444b3a94",
+      "scheme_name": "Tamil Nadu Special Education for Differently Abled",
+      "sector": "education",
+      "scheme_type": "state",
+      "description": "Specialized education programs for differently-abled students",
+      "benefits": "Special schools, trained teachers, assistive technology, rehabilitation",
+      "eligibility_criteria": "Students with various types of disabilities",
+      "documents_required": "Disability certificate, medical assessment, educational needs evaluation",
+      "application_process": "Apply through special education centers",
+      "website_source": "https://www.tnsocialwelfare.tn.gov.in",
+      "department_ministry": "Social Welfare Department, Tamil Nadu",
+      "languages_available": [
+        "English",
+        "Tamil"
+      ],
+      "tags": [
+        "digital",
+        "technical",
+        "teacher",
+        "school"
+      ],
+      "last_updated": "2025-07-23T05:41:52.891000",
+      "official_scheme_url": "https://www.tnsocialwelfare.tn.gov.in"
+    },
+    {
+      "_id": "688076214fcbec9a444b3a95",
+      "scheme_name": "Tamil Nadu Education Quality Assurance Programme",
+      "sector": "education",
+      "scheme_type": "state",
+      "description": "Comprehensive quality assurance in education delivery",
+      "benefits": "Quality monitoring, teacher evaluation, curriculum enhancement, student assessment",
+      "eligibility_criteria": "All educational institutions in Tamil Nadu",
+      "documents_required": "Institutional accreditation, quality compliance reports",
+      "application_process": "Mandatory participation for all recognized institutions",
+      "website_source": "https://www.tnschools.gov.in",
+      "department_ministry": "School Education Department, Tamil Nadu",
+      "languages_available": [
+        "English",
+        "Tamil"
+      ],
+      "tags": [
+        "teacher"
+      ],
+      "last_updated": "2025-07-23T05:41:52.969000",
+      "official_scheme_url": "https://www.tnschools.gov.in"
+    },
+    {
+      "_id": "688076214fcbec9a444b3a96",
+      "scheme_name": "Tamil Nadu Student Health and Wellness Programme",
+      "sector": "education",
+      "scheme_type": "state",
+      "description": "Comprehensive health and wellness programs for students",
+      "benefits": "Health checkups, vaccination, nutrition support, mental health counseling",
+      "eligibility_criteria": "All students in Tamil Nadu educational institutions",
+      "documents_required": "Student enrollment, health records, consent forms",
+      "application_process": "Implemented through schools and health departments",
+      "website_source": "https://www.tnhealth.org",
+      "department_ministry": "Health and Family Welfare Department",
+      "languages_available": [
+        "English",
+        "Tamil"
+      ],
+      "tags": [
+        "meal",
+        "medical"
+      ],
+      "last_updated": "2025-07-23T05:41:53.040000",
+      "official_scheme_url": "https://www.tnhealth.org"
+    },
+    {
+      "_id": "688076214fcbec9a444b3a97",
+      "scheme_name": "Tamil Nadu Educational Emergency Response Scheme",
+      "sector": "education",
+      "scheme_type": "state",
+      "description": "Educational continuity during emergencies and disasters",
+      "benefits": "Emergency education protocols, alternative learning methods, student safety",
+      "eligibility_criteria": "Students and educational institutions during emergency situations",
+      "documents_required": "Emergency situation assessment, institutional preparedness plans",
+      "application_process": "Activated automatically during declared emergencies",
+      "website_source": "https://www.tnsdma.gov.in",
+      "department_ministry": "Disaster Management Department, Tamil Nadu",
+      "languages_available": [
+        "English",
+        "Tamil"
+      ],
+      "tags": [],
+      "last_updated": "2025-07-23T05:41:53.114000",
+      "official_scheme_url": "https://www.tnsdma.gov.in"
+    },
+    {
+      "_id": "688076214fcbec9a444b3a98",
+      "scheme_name": "Tamil Nadu Community Education and Literacy Programme",
+      "sector": "education",
+      "scheme_type": "state",
+      "description": "Adult education and literacy programs for community development",
+      "benefits": "Adult literacy classes, skill development, continuing education",
+      "eligibility_criteria": "Adults who missed formal education opportunities",
+      "documents_required": "Age proof, literacy assessment, community participation",
+      "application_process": "Enroll through community education centers",
+      "website_source": "https://www.tnsocialwelfare.tn.gov.in",
+      "department_ministry": "Social Welfare Department, Tamil Nadu",
+      "languages_available": [
+        "English",
+        "Tamil"
+      ],
+      "tags": [
+        "vocational"
+      ],
+      "last_updated": "2025-07-23T05:41:53.188000",
+      "official_scheme_url": "https://www.tnsocialwelfare.tn.gov.in"
+    },
+    {
+      "_id": "688076214fcbec9a444b3a99",
+      "scheme_name": "Tamil Nadu Green Schools Initiative",
+      "sector": "education",
+      "scheme_type": "state",
+      "description": "Environmental education and eco-friendly school practices",
+      "benefits": "Environmental education, green infrastructure, sustainability projects",
+      "eligibility_criteria": "Schools committed to environmental education and practices",
+      "documents_required": "Environmental commitment agreement, green practices plan",
+      "application_process": "Apply through environment department",
+      "website_source": "https://www.forests.tn.gov.in",
+      "department_ministry": "Environment and Forests Department",
+      "languages_available": [
+        "English",
+        "Tamil"
+      ],
+      "tags": [
+        "infrastructure",
+        "school"
+      ],
+      "last_updated": "2025-07-23T05:41:53.271000",
+      "official_scheme_url": "https://www.forests.tn.gov.in"
+    },
+    {
+      "_id": "688076214fcbec9a444b3a9a",
+      "scheme_name": "Tamil Nadu International Student Exchange Programme",
+      "sector": "education",
+      "scheme_type": "state",
+      "description": "International student exchange and collaboration programs",
+      "benefits": "Study abroad opportunities, international exposure, cultural exchange",
+      "eligibility_criteria": "Meritorious students in Tamil Nadu higher education institutions",
+      "documents_required": "Academic excellence proof, passport, exchange program selection",
+      "application_process": "Apply through international relations offices of universities",
+      "website_source": "https://www.tnhedn.org",
+      "department_ministry": "Higher Education Department, Tamil Nadu",
+      "languages_available": [
+        "English",
+        "Tamil"
+      ],
+      "tags": [],
+      "last_updated": "2025-07-23T05:41:53.353000",
+      "official_scheme_url": "https://www.tnhedn.org"
+    },
+    {
+      "_id": "688076214fcbec9a444b3a9b",
+      "scheme_name": "Tamil Nadu Women in STEM Education Programme",
+      "sector": "education",
+      "scheme_type": "state",
+      "description": "Special programs to encourage women in science, technology, engineering, and mathematics",
+      "benefits": "STEM scholarships, mentorship, research opportunities, career guidance",
+      "eligibility_criteria": "Female students pursuing STEM education",
+      "documents_required": "STEM course enrollment, academic records, gender certificate",
+      "application_process": "Apply through science and technology department",
+      "website_source": "https://www.tnscst.gov.in",
+      "department_ministry": "Science and Technology Department",
+      "languages_available": [
+        "English",
+        "Tamil"
+      ],
+      "tags": [
+        "scholarship",
+        "research",
+        "digital",
+        "technical",
+        "girl_education"
+      ],
+      "last_updated": "2025-07-23T05:41:53.437000",
+      "official_scheme_url": "https://www.tnscst.gov.in"
+    },
+    {
+      "_id": "688076214fcbec9a444b3a9c",
+      "scheme_name": "Tamil Nadu Educational Innovation and Entrepreneurship Programme",
+      "sector": "education",
+      "scheme_type": "state",
+      "description": "Promoting innovation and entrepreneurship in educational institutions",
+      "benefits": "Innovation labs, startup incubation, funding support, mentorship",
+      "eligibility_criteria": "Students and faculty with innovative ideas and entrepreneurial spirit",
+      "documents_required": "Innovation proposal, business plan, institutional support",
+      "application_process": "Apply through startup mission and industries department",
+      "website_source": "https://www.tnsim.tn.gov.in",
+      "department_ministry": "Industries Department, Tamil Nadu",
+      "languages_available": [
+        "English",
+        "Tamil"
+      ],
+      "tags": [],
+      "last_updated": "2025-07-23T05:41:53.527000",
+      "official_scheme_url": "https://www.tnsim.tn.gov.in"
+    },
+    {
+      "_id": "688076214fcbec9a444b3a9d",
+      "scheme_name": "Tamil Nadu Coastal Area Education Development",
+      "sector": "education",
+      "scheme_type": "state",
+      "description": "Special educational programs for coastal fishing communities",
+      "benefits": "Marine education, livelihood training, traditional knowledge preservation",
+      "eligibility_criteria": "Students from coastal fishing communities",
+      "documents_required": "Coastal community certificate, fishing family background",
+      "application_process": "Apply through fisheries department and coastal development offices",
+      "website_source": "https://www.tnfisheries.gov.in",
+      "department_ministry": "Fisheries Department, Tamil Nadu",
+      "languages_available": [
+        "English",
+        "Tamil"
+      ],
+      "tags": [
+        "vocational"
+      ],
+      "last_updated": "2025-07-23T05:41:53.606000",
+      "official_scheme_url": "https://www.tnfisheries.gov.in"
+    },
+    {
+      "_id": "688076214fcbec9a444b3a9e",
+      "scheme_name": "Tamil Nadu Border Area Education Enhancement",
+      "sector": "education",
+      "scheme_type": "state",
+      "description": "Enhanced educational facilities for border area students",
+      "benefits": "Special schools, transportation, residential facilities, language support",
+      "eligibility_criteria": "Students in border areas with educational disadvantages",
+      "documents_required": "Border area residence proof, educational needs assessment",
+      "application_process": "Implementation through border area development programs",
+      "website_source": "https://www.tnrevenue.gov.in",
+      "department_ministry": "Revenue Department, Tamil Nadu",
+      "languages_available": [
+        "English",
+        "Tamil"
+      ],
+      "tags": [
+        "school"
+      ],
+      "last_updated": "2025-07-23T05:41:53.704000",
+      "official_scheme_url": "https://www.tnrevenue.gov.in"
+    }
+  ]
+}

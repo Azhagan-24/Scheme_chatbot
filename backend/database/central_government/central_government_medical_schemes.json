@@ -1,0 +1,1704 @@
+{
+  "metadata": {
+    "database": "central_government",
+    "collection": "medical",
+    "exported_at": "2025-07-26T22:40:39.593448",
+    "total_schemes": 77,
+    "export_source": "MongoDB Atlas"
+  },
+  "schemes": [
+    {
+      "_id": "687f1b8b9bc5208b4f643101",
+      "scheme_name": "Ayushman Bharat Yojana",
+      "benefits": "This Portal is a Mission Mode Project under the National E-Governance Plan, and is owned, designed and developed by National Informatics Centre (NIC), Ministry of Electronics & Information Technology, Government of India. The content linked through NPI is owned and maintained by the respective Ministries/Departments.",
+      "category": "Medical",
+      "eligibility": {
+        "age": "18+",
+        "income_below": "₹3 lakhs per annum",
+        "caste": "All",
+        "profession": "All"
+      },
+      "how_to_apply": "Visit https://www.india.gov.in/spotlight/ayushman-bharat-yojana or approach nearby CSC center",
+      "language": "en",
+      "last_updated": "2025-07-22",
+      "official_link": "https://www.india.gov.in/spotlight/ayushman-bharat-yojana",
+      "required_documents": [
+        "Aadhaar Card",
+        "Income Certificate",
+        "Bank Passbook",
+        "Caste Certificate (if applicable)"
+      ],
+      "scraped_date": "2025-07-22T10:49:03.751000",
+      "source": "government_portal",
+      "state": "All India"
+    },
+    {
+      "_id": "687f1b959bc5208b4f643107",
+      "scheme_name": "Pradhan Mantri Jan Arogya Yojana (PM-JAY)",
+      "benefits": "Free treatment up to ₹5 lakh per family per year for hospitalization",
+      "category": "Medical",
+      "eligibility": {
+        "age": "All ages",
+        "income_below": "₹5 lakh family coverage",
+        "caste": "All",
+        "profession": "All"
+      },
+      "how_to_apply": "Apply through empaneled hospitals or Common Service Centers",
+      "language": "en",
+      "last_updated": "2025-07-22",
+      "official_link": "https://pmjay.gov.in/",
+      "required_documents": [
+        "Aadhaar Card",
+        "Ration Card",
+        "Income Certificate"
+      ],
+      "scraped_date": "2025-07-22T10:49:41.104000",
+      "source": "verified_data",
+      "state": "All India"
+    },
+    {
+      "_id": "687f1f4a9bc5208b4f643128",
+      "scheme_name": "Janani Suraksha Yojana",
+      "benefits": "This Portal is a Mission Mode Project under the National E-Governance Plan, and is owned, designed and developed by National Informatics Centre (NIC), Ministry of Electronics & Information Technology, Government of India. The content linked through NPI is owned and maintained by the respective Ministries/Departments.",
+      "category": "Medical",
+      "eligibility": {
+        "age": "18+",
+        "income_below": "₹3 lakhs per annum",
+        "caste": "All",
+        "profession": "All"
+      },
+      "how_to_apply": "Visit https://www.india.gov.in/spotlight/janani-suraksha-yojana or approach nearby CSC center",
+      "language": "en",
+      "last_updated": "2025-07-22",
+      "official_link": "https://www.india.gov.in/spotlight/janani-suraksha-yojana",
+      "required_documents": [
+        "Aadhaar Card",
+        "Income Certificate",
+        "Bank Passbook",
+        "Caste Certificate (if applicable)"
+      ],
+      "scraped_date": "2025-07-22T10:49:06.446000",
+      "source": "government_portal",
+      "state": "All India"
+    },
+    {
+      "_id": "687f1f4c9bc5208b4f643129",
+      "scheme_name": "Mission Indradhanush",
+      "benefits": "This Portal is a Mission Mode Project under the National E-Governance Plan, and is owned, designed and developed by National Informatics Centre (NIC), Ministry of Electronics & Information Technology, Government of India. The content linked through NPI is owned and maintained by the respective Ministries/Departments.",
+      "category": "Medical",
+      "eligibility": {
+        "age": "18+",
+        "income_below": "₹3 lakhs per annum",
+        "caste": "All",
+        "profession": "All"
+      },
+      "how_to_apply": "Visit https://www.india.gov.in/spotlight/mission-indradhanush or approach nearby CSC center",
+      "language": "en",
+      "last_updated": "2025-07-22",
+      "official_link": "https://www.india.gov.in/spotlight/mission-indradhanush",
+      "required_documents": [
+        "Aadhaar Card",
+        "Income Certificate",
+        "Bank Passbook",
+        "Caste Certificate (if applicable)"
+      ],
+      "scraped_date": "2025-07-22T10:49:08.662000",
+      "source": "government_portal",
+      "state": "All India"
+    },
+    {
+      "_id": "687f1f4e9bc5208b4f64312a",
+      "scheme_name": "National Health Mission",
+      "benefits": "This Portal is a Mission Mode Project under the National E-Governance Plan, and is owned, designed and developed by National Informatics Centre (NIC), Ministry of Electronics & Information Technology, Government of India. The content linked through NPI is owned and maintained by the respective Ministries/Departments.",
+      "category": "Medical",
+      "eligibility": {
+        "age": "18+",
+        "income_below": "₹3 lakhs per annum",
+        "caste": "All",
+        "profession": "All"
+      },
+      "how_to_apply": "Visit https://www.india.gov.in/spotlight/national-health-mission or approach nearby CSC center",
+      "language": "en",
+      "last_updated": "2025-07-22",
+      "official_link": "https://www.india.gov.in/spotlight/national-health-mission",
+      "required_documents": [
+        "Aadhaar Card",
+        "Income Certificate",
+        "Bank Passbook",
+        "Caste Certificate (if applicable)"
+      ],
+      "scraped_date": "2025-07-22T10:49:10.802000",
+      "source": "government_portal",
+      "state": "All India"
+    },
+    {
+      "_id": "687f1f509bc5208b4f64312b",
+      "scheme_name": "Rashtriya Swasthya Bima Yojana",
+      "benefits": " The workers in the unorganized sector constitute about 93% of the total work force in the country. The Government has been implementing some social security measures for certain occupational groups but the coverage is miniscule. Majority of the workers are still without any social security coverage. One of the major insecurities for workers in the unorganized sector is the frequent incidences of illness and need for medical care and hospitalization of such workers and their family members. Despite the expansion in the health facilities, illness remains one of the most prevalent causes of human deprivation in India. It has been clearly recognized that health insurance is one way of providing protection to poor households against the risk of health spending leading to poverty. The poor are ",
+      "category": "Medical",
+      "eligibility": {
+        "age": "18+",
+        "income_below": "₹3 lakhs per annum",
+        "caste": "All",
+        "profession": "All"
+      },
+      "how_to_apply": "Visit https://www.india.gov.in/spotlight/rashtriya-swasthya-bima-yojana or approach nearby CSC center",
+      "language": "en",
+      "last_updated": "2025-07-22",
+      "official_link": "https://www.india.gov.in/spotlight/rashtriya-swasthya-bima-yojana",
+      "required_documents": [
+        "Aadhaar Card",
+        "Income Certificate",
+        "Bank Passbook",
+        "Caste Certificate (if applicable)"
+      ],
+      "scraped_date": "2025-07-22T10:49:12.565000",
+      "source": "government_portal",
+      "state": "All India"
+    },
+    {
+      "_id": "687f1f6d9bc5208b4f64313b",
+      "scheme_name": "Pradhan Mantri Surakshit Matritva Abhiyan",
+      "benefits": "Free antenatal checkups and care for pregnant women",
+      "category": "Medical",
+      "eligibility": {
+        "age": "18-45 years",
+        "income_below": "All",
+        "caste": "All",
+        "profession": "Pregnant women"
+      },
+      "how_to_apply": "Visit nearest health center on 9th of every month",
+      "language": "en",
+      "last_updated": "2025-07-22",
+      "official_link": "https://pmsma.nhp.gov.in/",
+      "required_documents": [
+        "Aadhaar Card",
+        "Pregnancy Card"
+      ],
+      "scraped_date": "2025-07-22T10:49:41.175000",
+      "source": "verified_data",
+      "state": "All India"
+    },
+    {
+      "_id": "6880665d27803a1399d22b72",
+      "scheme_name": "National Health Mission (NHM)",
+      "category": "Medical",
+      "govt_type": "Central",
+      "target_group": "Rural and urban population",
+      "objective": "Provide accessible, affordable and quality healthcare to rural and urban population",
+      "benefits": "Improved healthcare infrastructure, Skilled birth attendants, Immunization programs",
+      "eligibility": "All citizens, especially in rural and high-focus states",
+      "required_documents": "Aadhaar card, identity proof, income certificate (if applicable)",
+      "how_to_apply": "Apply through respective government portals or healthcare centers",
+      "department": "Ministry of Health and Family Welfare",
+      "official_website": "https://mohfw.gov.in",
+      "official_links": [
+        "https://mohfw.gov.in"
+      ],
+      "source_url": "https://mohfw.gov.in",
+      "scraped_date": "2025-07-23T10:04:37.709955",
+      "content_hash": "e0c6db6a73ece67d72a9b234782cdb58"
+    },
+    {
+      "_id": "6880665d27803a1399d22b73",
+      "scheme_name": "Pradhan Mantri Swasthya Suraksha Yojana (PMSSY)",
+      "category": "Medical",
+      "govt_type": "Central",
+      "target_group": "Students and patients",
+      "objective": "Correct regional imbalances in availability of affordable tertiary healthcare services",
+      "benefits": "New AIIMS institutions, Upgradation of medical colleges, Specialized healthcare",
+      "eligibility": "General public accessing government medical institutions",
+      "required_documents": "Aadhaar card, identity proof, income certificate (if applicable)",
+      "how_to_apply": "Apply through respective government portals or healthcare centers",
+      "department": "Ministry of Health and Family Welfare",
+      "official_website": "https://mohfw.gov.in",
+      "official_links": [
+        "https://mohfw.gov.in"
+      ],
+      "source_url": "https://mohfw.gov.in",
+      "scraped_date": "2025-07-23T10:04:37.800283",
+      "content_hash": "8b5e65fd0ba70820a829be5575552e94"
+    },
+    {
+      "_id": "6880665d27803a1399d22b74",
+      "scheme_name": "Pradhan Mantri Bharatiya Janaushadhi Pariyojana",
+      "category": "Medical",
+      "govt_type": "Central",
+      "target_group": "General public",
+      "objective": "Provide quality medicines at affordable prices through Jan Aushadhi stores",
+      "benefits": "50-90% cost reduction on medicines, Quality assured generic drugs",
+      "eligibility": "All citizens",
+      "required_documents": "Aadhaar card, identity proof, income certificate (if applicable)",
+      "how_to_apply": "Apply through respective government portals or healthcare centers",
+      "department": "Ministry of Health and Family Welfare",
+      "official_website": "https://mohfw.gov.in",
+      "official_links": [
+        "https://mohfw.gov.in"
+      ],
+      "source_url": "https://mohfw.gov.in",
+      "scraped_date": "2025-07-23T10:04:37.882986",
+      "content_hash": "2285eaffcbf5d85a71ec90370f8bce44"
+    },
+    {
+      "_id": "6880665d27803a1399d22b75",
+      "scheme_name": "Ayushman Bharat Digital Mission (ABDM)",
+      "category": "Medical",
+      "govt_type": "Central",
+      "target_group": "All citizens",
+      "objective": "Develop backbone for integrated digital health infrastructure",
+      "benefits": "Digital health records, Telemedicine, Health ID for citizens",
+      "eligibility": "All citizens of India",
+      "required_documents": "Aadhaar card, identity proof, income certificate (if applicable)",
+      "how_to_apply": "Apply through respective government portals or healthcare centers",
+      "department": "Ministry of Health and Family Welfare",
+      "official_website": "https://mohfw.gov.in",
+      "official_links": [
+        "https://mohfw.gov.in"
+      ],
+      "source_url": "https://mohfw.gov.in",
+      "scraped_date": "2025-07-23T10:04:37.964031",
+      "content_hash": "d396556c987a5b970dbca086be8011ef"
+    },
+    {
+      "_id": "6880665e27803a1399d22b76",
+      "scheme_name": "Pradhan Mantri Matru Vandana Yojana",
+      "category": "Medical",
+      "govt_type": "Central",
+      "target_group": "Pregnant and lactating mothers",
+      "objective": "Provide cash incentive for first live birth to improve health and nutrition",
+      "benefits": "Cash incentive of Rs. 5,000 for pregnant and lactating mothers",
+      "eligibility": "Pregnant and lactating mothers aged 19 years and above",
+      "required_documents": "Aadhaar card, identity proof, income certificate (if applicable)",
+      "how_to_apply": "Apply through respective government portals or healthcare centers",
+      "department": "Ministry of Health and Family Welfare",
+      "official_website": "https://mohfw.gov.in",
+      "official_links": [
+        "https://mohfw.gov.in"
+      ],
+      "source_url": "https://mohfw.gov.in",
+      "scraped_date": "2025-07-23T10:04:38.045303",
+      "content_hash": "970e6a267188fc556c80ad71e142f6e9"
+    },
+    {
+      "_id": "6880665e27803a1399d22b77",
+      "scheme_name": "Rashtriya Bal Swasthya Karyakram (RBSK)",
+      "category": "Medical",
+      "govt_type": "Central",
+      "target_group": "Children and adolescents",
+      "objective": "Early identification and intervention for health conditions in children",
+      "benefits": "Health screening, Treatment of 4Ds (Defects, Diseases, Deficiencies, Disabilities)",
+      "eligibility": "Children from birth to 18 years",
+      "required_documents": "Aadhaar card, identity proof, income certificate (if applicable)",
+      "how_to_apply": "Apply through respective government portals or healthcare centers",
+      "department": "Ministry of Health and Family Welfare",
+      "official_website": "https://mohfw.gov.in",
+      "official_links": [
+        "https://mohfw.gov.in"
+      ],
+      "source_url": "https://mohfw.gov.in",
+      "scraped_date": "2025-07-23T10:04:38.166783",
+      "content_hash": "69c52069d4b69413d55698660e41025f"
+    },
+    {
+      "_id": "6880665e27803a1399d22b78",
+      "scheme_name": "Janani Shishu Suraksha Karyakram (JSSK)",
+      "category": "Medical",
+      "govt_type": "Central",
+      "target_group": "Pregnant women and newborns",
+      "objective": "Eliminate out-of-pocket expenses for pregnant women and sick newborns",
+      "benefits": "Free delivery, Free treatment for sick newborns, Free transport",
+      "eligibility": "Pregnant women and sick newborns",
+      "required_documents": "Aadhaar card, identity proof, income certificate (if applicable)",
+      "how_to_apply": "Apply through respective government portals or healthcare centers",
+      "department": "Ministry of Health and Family Welfare",
+      "official_website": "https://mohfw.gov.in",
+      "official_links": [
+        "https://mohfw.gov.in"
+      ],
+      "source_url": "https://mohfw.gov.in",
+      "scraped_date": "2025-07-23T10:04:38.245913",
+      "content_hash": "0d2b3300a6d315e94609de1e659450ef"
+    },
+    {
+      "_id": "6880665e27803a1399d22b79",
+      "scheme_name": "Pradhan Mantri National Dialysis Programme",
+      "category": "Medical",
+      "govt_type": "Central",
+      "target_group": "Kidney patients",
+      "objective": "Provide accessible and affordable dialysis services",
+      "benefits": "Free dialysis treatment, Quality dialysis services in district hospitals",
+      "eligibility": "Patients requiring dialysis treatment",
+      "required_documents": "Aadhaar card, identity proof, income certificate (if applicable)",
+      "how_to_apply": "Apply through respective government portals or healthcare centers",
+      "department": "Ministry of Health and Family Welfare",
+      "official_website": "https://mohfw.gov.in",
+      "official_links": [
+        "https://mohfw.gov.in"
+      ],
+      "source_url": "https://mohfw.gov.in",
+      "scraped_date": "2025-07-23T10:04:38.328569",
+      "content_hash": "5a2aeb750bfd7d64840be039391e0eaf"
+    },
+    {
+      "_id": "6880665e27803a1399d22b7a",
+      "scheme_name": "National Programme for Control of Blindness",
+      "category": "Medical",
+      "govt_type": "Central",
+      "target_group": "General population",
+      "objective": "Reduce prevalence of blindness from 1.4% to 0.3%",
+      "benefits": "Free eye care services, Cataract surgeries, Eye screening",
+      "eligibility": "All citizens, especially poor and rural population",
+      "required_documents": "Aadhaar card, identity proof, income certificate (if applicable)",
+      "how_to_apply": "Apply through respective government portals or healthcare centers",
+      "department": "Ministry of Health and Family Welfare",
+      "official_website": "https://mohfw.gov.in",
+      "official_links": [
+        "https://mohfw.gov.in"
+      ],
+      "source_url": "https://mohfw.gov.in",
+      "scraped_date": "2025-07-23T10:04:38.413893",
+      "content_hash": "a8d428cdf18a28d1b5e6a850ed2b6223"
+    },
+    {
+      "_id": "6880665e27803a1399d22b7b",
+      "scheme_name": "National Tobacco Control Programme",
+      "category": "Medical",
+      "govt_type": "Central",
+      "target_group": "Tobacco users",
+      "objective": "Reduce consumption of tobacco and tobacco products",
+      "benefits": "Tobacco cessation services, Awareness programs, Treatment support",
+      "eligibility": "All citizens, especially tobacco users",
+      "required_documents": "Aadhaar card, identity proof, income certificate (if applicable)",
+      "how_to_apply": "Apply through respective government portals or healthcare centers",
+      "department": "Ministry of Health and Family Welfare",
+      "official_website": "https://mohfw.gov.in",
+      "official_links": [
+        "https://mohfw.gov.in"
+      ],
+      "source_url": "https://mohfw.gov.in",
+      "scraped_date": "2025-07-23T10:04:38.505477",
+      "content_hash": "9fd3b348560cf0aeb1c9761eab02ba33"
+    },
+    {
+      "_id": "6880665e27803a1399d22b7c",
+      "scheme_name": "National Mental Health Programme",
+      "category": "Medical",
+      "govt_type": "Central",
+      "target_group": "Mental health patients",
+      "objective": "Provide community-based mental health services",
+      "benefits": "Mental health services, Counseling, Treatment for mental disorders",
+      "eligibility": "All citizens with mental health issues",
+      "required_documents": "Aadhaar card, identity proof, income certificate (if applicable)",
+      "how_to_apply": "Apply through respective government portals or healthcare centers",
+      "department": "Ministry of Health and Family Welfare",
+      "official_website": "https://mohfw.gov.in",
+      "official_links": [
+        "https://mohfw.gov.in"
+      ],
+      "source_url": "https://mohfw.gov.in",
+      "scraped_date": "2025-07-23T10:04:38.589879",
+      "content_hash": "75458c73b2e42b448cb1e7cc5589fd8e"
+    },
+    {
+      "_id": "6880665e27803a1399d22b7d",
+      "scheme_name": "National Programme for Prevention and Control of Cancer",
+      "category": "Medical",
+      "govt_type": "Central",
+      "target_group": "Cancer patients and high-risk groups",
+      "objective": "Reduce mortality and morbidity from cancer",
+      "benefits": "Cancer screening, Treatment, Palliative care services",
+      "eligibility": "All citizens, especially high-risk groups",
+      "required_documents": "Aadhaar card, identity proof, income certificate (if applicable)",
+      "how_to_apply": "Apply through respective government portals or healthcare centers",
+      "department": "Ministry of Health and Family Welfare",
+      "official_website": "https://mohfw.gov.in",
+      "official_links": [
+        "https://mohfw.gov.in"
+      ],
+      "source_url": "https://mohfw.gov.in",
+      "scraped_date": "2025-07-23T10:04:38.669124",
+      "content_hash": "5ec91ab0f63b76539dc30392d12adf84"
+    },
+    {
+      "_id": "6880665e27803a1399d22b7e",
+      "scheme_name": "National Programme for Control of Deafness",
+      "category": "Medical",
+      "govt_type": "Central",
+      "target_group": "Hearing impaired persons",
+      "objective": "Prevent avoidable hearing loss and deafness",
+      "benefits": "Hearing screening, Treatment, Hearing aids distribution",
+      "eligibility": "All citizens with hearing impairment",
+      "required_documents": "Aadhaar card, identity proof, income certificate (if applicable)",
+      "how_to_apply": "Apply through respective government portals or healthcare centers",
+      "department": "Ministry of Health and Family Welfare",
+      "official_website": "https://mohfw.gov.in",
+      "official_links": [
+        "https://mohfw.gov.in"
+      ],
+      "source_url": "https://mohfw.gov.in",
+      "scraped_date": "2025-07-23T10:04:38.748048",
+      "content_hash": "b87dcafcc421b1fb411b2bee5b049a52"
+    },
+    {
+      "_id": "6880665e27803a1399d22b7f",
+      "scheme_name": "LaQshya Programme",
+      "category": "Medical",
+      "govt_type": "Central",
+      "target_group": "Pregnant women",
+      "objective": "Improve quality of care in labor room and maternity wards",
+      "benefits": "Quality improvement in delivery care, Reduced maternal and neonatal mortality",
+      "eligibility": "Pregnant women delivering in public health facilities",
+      "required_documents": "Aadhaar card, identity proof, income certificate (if applicable)",
+      "how_to_apply": "Apply through respective government portals or healthcare centers",
+      "department": "Ministry of Health and Family Welfare",
+      "official_website": "https://mohfw.gov.in",
+      "official_links": [
+        "https://mohfw.gov.in"
+      ],
+      "source_url": "https://mohfw.gov.in",
+      "scraped_date": "2025-07-23T10:04:38.866333",
+      "content_hash": "94197b20b5fb66adf7d7eaa8dd6e7f4c"
+    },
+    {
+      "_id": "6880665e27803a1399d22b80",
+      "scheme_name": "Pradhan Mantri TB Mukt Bharat Abhiyan",
+      "category": "Medical",
+      "govt_type": "Central",
+      "target_group": "TB patients",
+      "objective": "Eliminate tuberculosis from India by 2025",
+      "benefits": "Free TB diagnosis and treatment, Nutritional support, Direct Benefit Transfer",
+      "eligibility": "TB patients and their families",
+      "required_documents": "Aadhaar card, identity proof, income certificate (if applicable)",
+      "how_to_apply": "Apply through respective government portals or healthcare centers",
+      "department": "Ministry of Health and Family Welfare",
+      "official_website": "https://mohfw.gov.in",
+      "official_links": [
+        "https://mohfw.gov.in"
+      ],
+      "source_url": "https://mohfw.gov.in",
+      "scraped_date": "2025-07-23T10:04:38.946504",
+      "content_hash": "ad8390714d7093d1c05b7e0a5d554193"
+    },
+    {
+      "_id": "6880665f27803a1399d22b81",
+      "scheme_name": "National Programme for Control of Diabetes",
+      "category": "Medical",
+      "govt_type": "Central",
+      "target_group": "Adults at risk of diabetes",
+      "objective": "Prevent and control diabetes and its complications",
+      "benefits": "Screening, Treatment, Lifestyle counseling, Complications management",
+      "eligibility": "Adults aged 30 years and above",
+      "required_documents": "Aadhaar card, identity proof, income certificate (if applicable)",
+      "how_to_apply": "Apply through respective government portals or healthcare centers",
+      "department": "Ministry of Health and Family Welfare",
+      "official_website": "https://mohfw.gov.in",
+      "official_links": [
+        "https://mohfw.gov.in"
+      ],
+      "source_url": "https://mohfw.gov.in",
+      "scraped_date": "2025-07-23T10:04:39.025262",
+      "content_hash": "1eabf4259a3e33f39d87ac864110f088"
+    },
+    {
+      "_id": "6880665f27803a1399d22b82",
+      "scheme_name": "Central Government Health Scheme (CGHS)",
+      "category": "Medical",
+      "govt_type": "Central",
+      "target_group": "Central government employees",
+      "objective": "Provide comprehensive medical care to central government employees",
+      "benefits": "Medical treatment, Medicines, Specialist consultations",
+      "eligibility": "Central government employees and pensioners",
+      "required_documents": "Aadhaar card, identity proof, income certificate (if applicable)",
+      "how_to_apply": "Apply through respective government portals or healthcare centers",
+      "department": "Ministry of Health and Family Welfare",
+      "official_website": "https://mohfw.gov.in",
+      "official_links": [
+        "https://mohfw.gov.in"
+      ],
+      "source_url": "https://mohfw.gov.in",
+      "scraped_date": "2025-07-23T10:04:39.121436",
+      "content_hash": "ce5b2bdca4f282ff934c32116dcf77de"
+    },
+    {
+      "_id": "6880665f27803a1399d22b83",
+      "scheme_name": "Employees State Insurance Scheme (ESIC)",
+      "category": "Medical",
+      "govt_type": "Central",
+      "target_group": "Organized sector employees",
+      "objective": "Provide medical care and cash benefits to employees in organized sector",
+      "benefits": "Medical treatment, Sickness benefits, Maternity benefits, Disability benefits",
+      "eligibility": "Employees earning up to Rs. 25,000 per month",
+      "required_documents": "Aadhaar card, identity proof, income certificate (if applicable)",
+      "how_to_apply": "Apply through respective government portals or healthcare centers",
+      "department": "Ministry of Health and Family Welfare",
+      "official_website": "https://mohfw.gov.in",
+      "official_links": [
+        "https://mohfw.gov.in"
+      ],
+      "source_url": "https://mohfw.gov.in",
+      "scraped_date": "2025-07-23T10:04:39.207395",
+      "content_hash": "c79dc417c7eaf0f2e31c8c7e2fadd47a"
+    },
+    {
+      "_id": "6880665f27803a1399d22b84",
+      "scheme_name": "Rashtriya Swasthya Bima Yojana (RSBY)",
+      "category": "Medical",
+      "govt_type": "Central",
+      "target_group": "BPL families",
+      "objective": "Provide health insurance coverage to BPL families",
+      "benefits": "Health insurance coverage up to Rs. 30,000 per family per year",
+      "eligibility": "Below Poverty Line (BPL) families",
+      "required_documents": "Aadhaar card, identity proof, income certificate (if applicable)",
+      "how_to_apply": "Apply through respective government portals or healthcare centers",
+      "department": "Ministry of Health and Family Welfare",
+      "official_website": "https://mohfw.gov.in",
+      "official_links": [
+        "https://mohfw.gov.in"
+      ],
+      "source_url": "https://mohfw.gov.in",
+      "scraped_date": "2025-07-23T10:04:39.314792",
+      "content_hash": "aa11cd300f9ce2b440c7864ba1d807d3"
+    },
+    {
+      "_id": "6880665f27803a1399d22b85",
+      "scheme_name": "National Programme for Healthcare of Elderly (NPHCE)",
+      "category": "Medical",
+      "govt_type": "Central",
+      "target_group": "Elderly population",
+      "objective": "Provide healthcare services to elderly population",
+      "benefits": "Geriatric care, Health screening, Treatment for age-related diseases",
+      "eligibility": "Citizens aged 60 years and above",
+      "required_documents": "Aadhaar card, identity proof, income certificate (if applicable)",
+      "how_to_apply": "Apply through respective government portals or healthcare centers",
+      "department": "Ministry of Health and Family Welfare",
+      "official_website": "https://mohfw.gov.in",
+      "official_links": [
+        "https://mohfw.gov.in"
+      ],
+      "source_url": "https://mohfw.gov.in",
+      "scraped_date": "2025-07-23T10:04:39.393744",
+      "content_hash": "28e17346c99d3ffcb9278c4ca8db8ad4"
+    },
+    {
+      "_id": "6880665f27803a1399d22b86",
+      "scheme_name": "National Vector Borne Disease Control Programme",
+      "category": "Medical",
+      "govt_type": "Central",
+      "target_group": "Population in vector-borne disease endemic areas",
+      "objective": "Control vector-borne diseases like malaria, dengue, chikungunya",
+      "benefits": "Vector control activities, Disease surveillance, Treatment",
+      "eligibility": "All citizens in endemic areas",
+      "required_documents": "Aadhaar card, identity proof, income certificate (if applicable)",
+      "how_to_apply": "Apply through respective government portals or healthcare centers",
+      "department": "Ministry of Health and Family Welfare",
+      "official_website": "https://mohfw.gov.in",
+      "official_links": [
+        "https://mohfw.gov.in"
+      ],
+      "source_url": "https://mohfw.gov.in",
+      "scraped_date": "2025-07-23T10:04:39.472354",
+      "content_hash": "8d4f5ddd1714465bbbd7a0b0b5ea9eaa"
+    },
+    {
+      "_id": "6880665f27803a1399d22b87",
+      "scheme_name": "National Leprosy Eradication Programme",
+      "category": "Medical",
+      "govt_type": "Central",
+      "target_group": "Leprosy patients",
+      "objective": "Eliminate leprosy as a public health problem",
+      "benefits": "Early detection, Treatment with MDT, Disability prevention",
+      "eligibility": "Leprosy patients and suspected cases",
+      "required_documents": "Aadhaar card, identity proof, income certificate (if applicable)",
+      "how_to_apply": "Apply through respective government portals or healthcare centers",
+      "department": "Ministry of Health and Family Welfare",
+      "official_website": "https://mohfw.gov.in",
+      "official_links": [
+        "https://mohfw.gov.in"
+      ],
+      "source_url": "https://mohfw.gov.in",
+      "scraped_date": "2025-07-23T10:04:39.553281",
+      "content_hash": "bac4b4ede98a708d56ba532571085945"
+    },
+    {
+      "_id": "6880665f27803a1399d22b88",
+      "scheme_name": "National AIDS Control Programme",
+      "category": "Medical",
+      "govt_type": "Central",
+      "target_group": "HIV patients and high-risk groups",
+      "objective": "Reduce new HIV infections and provide care for people living with HIV",
+      "benefits": "HIV testing, Antiretroviral therapy, Prevention programs",
+      "eligibility": "High-risk groups and general population",
+      "required_documents": "Aadhaar card, identity proof, income certificate (if applicable)",
+      "how_to_apply": "Apply through respective government portals or healthcare centers",
+      "department": "Ministry of Health and Family Welfare",
+      "official_website": "https://mohfw.gov.in",
+      "official_links": [
+        "https://mohfw.gov.in"
+      ],
+      "source_url": "https://mohfw.gov.in",
+      "scraped_date": "2025-07-23T10:04:39.637075",
+      "content_hash": "0193f46b0fe7169eb1639bee12eb68e9"
+    },
+    {
+      "_id": "6880665f27803a1399d22b89",
+      "scheme_name": "Integrated Disease Surveillance Programme (IDSP)",
+      "category": "Medical",
+      "govt_type": "Central",
+      "target_group": "General population",
+      "objective": "Early detection and response to disease outbreaks",
+      "benefits": "Disease surveillance, Outbreak investigation, Rapid response",
+      "eligibility": "All citizens",
+      "required_documents": "Aadhaar card, identity proof, income certificate (if applicable)",
+      "how_to_apply": "Apply through respective government portals or healthcare centers",
+      "department": "Ministry of Health and Family Welfare",
+      "official_website": "https://mohfw.gov.in",
+      "official_links": [
+        "https://mohfw.gov.in"
+      ],
+      "source_url": "https://mohfw.gov.in",
+      "scraped_date": "2025-07-23T10:04:39.718133",
+      "content_hash": "a4de94cbe050983537d7e9139839918c"
+    },
+    {
+      "_id": "6880665f27803a1399d22b8a",
+      "scheme_name": "National Rural Health Mission - ASHA Programme",
+      "category": "Medical",
+      "govt_type": "Central",
+      "target_group": "Rural population",
+      "objective": "Provide community health worker support in rural areas",
+      "benefits": "Community health services, Health education, Referral services",
+      "eligibility": "Rural communities",
+      "required_documents": "Aadhaar card, identity proof, income certificate (if applicable)",
+      "how_to_apply": "Apply through respective government portals or healthcare centers",
+      "department": "Ministry of Health and Family Welfare",
+      "official_website": "https://mohfw.gov.in",
+      "official_links": [
+        "https://mohfw.gov.in"
+      ],
+      "source_url": "https://mohfw.gov.in",
+      "scraped_date": "2025-07-23T10:04:39.802267",
+      "content_hash": "235a6656e44937b31910344a2c4f5d03"
+    },
+    {
+      "_id": "6880665f27803a1399d22b8b",
+      "scheme_name": "National Iron Plus Initiative",
+      "category": "Medical",
+      "govt_type": "Central",
+      "target_group": "Children and adolescents",
+      "objective": "Address iron deficiency anaemia in children and adolescents",
+      "benefits": "Iron and folic acid supplementation, Deworming, Health education",
+      "eligibility": "Children 6-59 months, Adolescents 10-19 years",
+      "required_documents": "Aadhaar card, identity proof, income certificate (if applicable)",
+      "how_to_apply": "Apply through respective government portals or healthcare centers",
+      "department": "Ministry of Health and Family Welfare",
+      "official_website": "https://mohfw.gov.in",
+      "official_links": [
+        "https://mohfw.gov.in"
+      ],
+      "source_url": "https://mohfw.gov.in",
+      "scraped_date": "2025-07-23T10:04:39.893833",
+      "content_hash": "f9f4abe841a7ecc7ec7c9bd4e2e8eedf"
+    },
+    {
+      "_id": "6880665f27803a1399d22b8c",
+      "scheme_name": "National Programme for Control of Cardiovascular Diseases",
+      "category": "Medical",
+      "govt_type": "Central",
+      "target_group": "Adults at risk of NCDs",
+      "objective": "Control cardiovascular diseases, diabetes, stroke and cancer",
+      "benefits": "Screening, Treatment, Lifestyle modification counseling",
+      "eligibility": "Adults aged 30 years and above",
+      "required_documents": "Aadhaar card, identity proof, income certificate (if applicable)",
+      "how_to_apply": "Apply through respective government portals or healthcare centers",
+      "department": "Ministry of Health and Family Welfare",
+      "official_website": "https://mohfw.gov.in",
+      "official_links": [
+        "https://mohfw.gov.in"
+      ],
+      "source_url": "https://mohfw.gov.in",
+      "scraped_date": "2025-07-23T10:04:39.989385",
+      "content_hash": "9db9cb47228128f05337844107c44901"
+    },
+    {
+      "_id": "6880666027803a1399d22b8d",
+      "scheme_name": "National Organ Transplant Programme",
+      "category": "Medical",
+      "govt_type": "Central",
+      "target_group": "Organ failure patients",
+      "objective": "Promote organ donation and transplantation",
+      "benefits": "Organ transplantation facilities, Donor registration, Financial support",
+      "eligibility": "Patients requiring organ transplant",
+      "required_documents": "Aadhaar card, identity proof, income certificate (if applicable)",
+      "how_to_apply": "Apply through respective government portals or healthcare centers",
+      "department": "Ministry of Health and Family Welfare",
+      "official_website": "https://mohfw.gov.in",
+      "official_links": [
+        "https://mohfw.gov.in"
+      ],
+      "source_url": "https://mohfw.gov.in",
+      "scraped_date": "2025-07-23T10:04:40.070617",
+      "content_hash": "03d61299209393670b8be5c3be148dbf"
+    },
+    {
+      "_id": "6880666027803a1399d22b8e",
+      "scheme_name": "National Programme for Palliative Care",
+      "category": "Medical",
+      "govt_type": "Central",
+      "target_group": "Terminally ill patients",
+      "objective": "Provide palliative care for terminally ill patients",
+      "benefits": "Pain management, Comfort care, Psychological support",
+      "eligibility": "Terminally ill patients and their families",
+      "required_documents": "Aadhaar card, identity proof, income certificate (if applicable)",
+      "how_to_apply": "Apply through respective government portals or healthcare centers",
+      "department": "Ministry of Health and Family Welfare",
+      "official_website": "https://mohfw.gov.in",
+      "official_links": [
+        "https://mohfw.gov.in"
+      ],
+      "source_url": "https://mohfw.gov.in",
+      "scraped_date": "2025-07-23T10:04:40.150788",
+      "content_hash": "ead5ab880afb64426fdcb08cc8ce98cd"
+    },
+    {
+      "_id": "6880666027803a1399d22b8f",
+      "scheme_name": "Ayush Mission",
+      "category": "Medical",
+      "govt_type": "Central",
+      "target_group": "General population",
+      "objective": "Promote traditional systems of medicine",
+      "benefits": "Ayurveda, Yoga, Unani, Siddha, Homeopathy services",
+      "eligibility": "All citizens",
+      "required_documents": "Aadhaar card, identity proof, income certificate (if applicable)",
+      "how_to_apply": "Apply through respective government portals or healthcare centers",
+      "department": "Ministry of Health and Family Welfare",
+      "official_website": "https://mohfw.gov.in",
+      "official_links": [
+        "https://mohfw.gov.in"
+      ],
+      "source_url": "https://mohfw.gov.in",
+      "scraped_date": "2025-07-23T10:04:40.229321",
+      "content_hash": "1b0b7bacf99404363a9211070e8fc477"
+    },
+    {
+      "_id": "6880666027803a1399d22b90",
+      "scheme_name": "National Programme for Health Care of Elderly",
+      "category": "Medical",
+      "govt_type": "Central",
+      "target_group": "Senior citizens",
+      "objective": "Dedicated healthcare for senior citizens",
+      "benefits": "Geriatric clinics, Specialized care, Health insurance",
+      "eligibility": "Senior citizens above 60 years",
+      "required_documents": "Aadhaar card, identity proof, income certificate (if applicable)",
+      "how_to_apply": "Apply through respective government portals or healthcare centers",
+      "department": "Ministry of Health and Family Welfare",
+      "official_website": "https://mohfw.gov.in",
+      "official_links": [
+        "https://mohfw.gov.in"
+      ],
+      "source_url": "https://mohfw.gov.in",
+      "scraped_date": "2025-07-23T10:04:40.307401",
+      "content_hash": "27e6a9fb3c59a77cb259baf9ce71443c"
+    },
+    {
+      "_id": "6880666027803a1399d22b91",
+      "scheme_name": "Emergency Medical Relief",
+      "category": "Medical",
+      "govt_type": "Central",
+      "target_group": "Emergency patients",
+      "objective": "Provide emergency medical services across India",
+      "benefits": "108 ambulance services, Emergency treatment, Trauma care",
+      "eligibility": "All citizens during medical emergencies",
+      "required_documents": "Aadhaar card, identity proof, income certificate (if applicable)",
+      "how_to_apply": "Apply through respective government portals or healthcare centers",
+      "department": "Ministry of Health and Family Welfare",
+      "official_website": "https://mohfw.gov.in",
+      "official_links": [
+        "https://mohfw.gov.in"
+      ],
+      "source_url": "https://mohfw.gov.in",
+      "scraped_date": "2025-07-23T10:04:40.393067",
+      "content_hash": "8be6c6d00691f1f4edc6441d2c73d1a1"
+    },
+    {
+      "_id": "6880666f27803a1399d22b92",
+      "scheme_name": "PM-JAY Ayushman Bharat",
+      "category": "Medical",
+      "govt_type": "Central",
+      "target_group": "",
+      "objective": "NHA Ayushman Bharat PM-JAY Vision & Mission ABDM Who's who Organization Chart States StatesUTs at a Glance Status of Implementation State'sUT's Officials",
+      "benefits": "",
+      "eligibility": "",
+      "required_documents": "",
+      "how_to_apply": "",
+      "department": "",
+      "official_website": "https://pmjay.gov.in",
+      "official_links": [
+        "https://www.india.gov.in/",
+        "https://pmjay.gov.in/",
+        "https://www.facebook.com/AyushmanBharatGoI",
+        "https://www.instagram.com/ayushmannha/",
+        "https://www.youtube.com/channel/UCkd7w2rww0HQB4lZ-l3dB6g",
+        "https://www.linkedin.com/company/ayushmanbharatgoi/",
+        "https://pmjay.gov.in/screen_reader",
+        "https://twitter.com/ayushmannha",
+        "https://pmjay.gov.in/hi"
+      ],
+      "source_url": "https://pmjay.gov.in",
+      "scraped_date": "2025-07-23T10:04:55.626229",
+      "content_hash": "14f950ef670d403e670443cfedae23be"
+    },
+    {
+      "_id": "67d0d531379146d79f49aea638dfcda1",
+      "scheme_name": "National Digital Health Mission (NDHM)",
+      "benefits": "Digital health records, telemedicine access, health ID for all citizens",
+      "category": "Medical",
+      "eligibility": {
+        "age": "All ages",
+        "documents": "Aadhaar card",
+        "coverage": "Universal"
+      },
+      "how_to_apply": "Apply through respective ministry portal or healthcare facility",
+      "language": "en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://mohfw.gov.in",
+      "required_documents": [
+        "Aadhaar Card",
+        "Mobile Number",
+        "Health Records"
+      ],
+      "scraped_date": "2025-07-23T14:21:49.396000",
+      "source": "Ministry of Health and Family Welfare - Central",
+      "state": "India"
+    },
+    {
+      "_id": "8cee0024282e6ca4f05bda49d83dedd6",
+      "scheme_name": "Pradhan Mantri Jan Aushadhi Yojana (PMJAY)",
+      "benefits": "Affordable generic medicines through Jan Aushadhi stores",
+      "category": "Medical",
+      "eligibility": {
+        "income": "All income groups",
+        "access": "Jan Aushadhi stores",
+        "savings": "50-90% cost reduction"
+      },
+      "how_to_apply": "Apply through respective ministry portal or healthcare facility",
+      "language": "en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://mohfw.gov.in",
+      "required_documents": [
+        "Valid ID",
+        "Prescription",
+        "Medical Records"
+      ],
+      "scraped_date": "2025-07-23T14:21:49.591000",
+      "source": "Ministry of Health and Family Welfare - Central",
+      "state": "India"
+    },
+    {
+      "_id": "35401ed198f2f37b8da4e6afa30d7bec",
+      "scheme_name": "National Programme for Prevention of Maternal Deaths",
+      "benefits": "Maternal health care, safe delivery, and emergency obstetric care",
+      "category": "Medical",
+      "eligibility": {
+        "gender": "Pregnant women",
+        "care": "Antenatal and postnatal",
+        "emergency": "24/7 services"
+      },
+      "how_to_apply": "Apply through respective ministry portal or healthcare facility",
+      "language": "en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://mohfw.gov.in",
+      "required_documents": [
+        "Pregnancy Records",
+        "Aadhaar Card",
+        "Hospital Registration"
+      ],
+      "scraped_date": "2025-07-23T14:21:49.899000",
+      "source": "Ministry of Health and Family Welfare - Central",
+      "state": "India"
+    },
+    {
+      "_id": "41544938b9658371f5dd2c4946b5482f",
+      "scheme_name": "National Programme for Prevention of Deafness",
+      "benefits": "Hearing aids, cochlear implants, and auditory rehabilitation",
+      "category": "Medical",
+      "eligibility": {
+        "condition": "Hearing impairment",
+        "devices": "Free hearing aids",
+        "surgery": "Cochlear implants"
+      },
+      "how_to_apply": "Apply through respective ministry portal or healthcare facility",
+      "language": "en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://mohfw.gov.in",
+      "required_documents": [
+        "Audiometry Test",
+        "Medical Certificate",
+        "Income Proof"
+      ],
+      "scraped_date": "2025-07-23T14:21:50.107000",
+      "source": "Ministry of Health and Family Welfare - Central",
+      "state": "India"
+    },
+    {
+      "_id": "458366e49628dd374052e0476bf4ccb4",
+      "scheme_name": "National Oral Health Programme",
+      "benefits": "Dental care, oral health awareness, and preventive treatments",
+      "category": "Medical",
+      "eligibility": {
+        "age": "All ages",
+        "services": "Preventive and curative dental care",
+        "priority": "School children"
+      },
+      "how_to_apply": "Apply through respective ministry portal or healthcare facility",
+      "language": "en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://mohfw.gov.in",
+      "required_documents": [
+        "Dental Records",
+        "School Certificate",
+        "Health Card"
+      ],
+      "scraped_date": "2025-07-23T14:21:50.253000",
+      "source": "Ministry of Health and Family Welfare - Central",
+      "state": "India"
+    },
+    {
+      "_id": "9cc960102a240102af6bdb33dc7e1efb",
+      "scheme_name": "National Programme for Control of Fluorosis",
+      "benefits": "Fluorosis prevention, treatment, and safe water provision",
+      "category": "Medical",
+      "eligibility": {
+        "area": "Fluorosis-affected regions",
+        "condition": "Fluoride contamination",
+        "age": "All ages"
+      },
+      "how_to_apply": "Apply through respective ministry portal or healthcare facility",
+      "language": "en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://mohfw.gov.in",
+      "required_documents": [
+        "Water Test Reports",
+        "Medical Examination",
+        "Residence Proof"
+      ],
+      "scraped_date": "2025-07-23T14:21:50.368000",
+      "source": "Ministry of Health and Family Welfare - Central",
+      "state": "India"
+    },
+    {
+      "_id": "5814c89a382d9c5758a5ca7cd9407738",
+      "scheme_name": "Rashtriya Swasthya Bima Yojana (RSBY) Enhanced",
+      "benefits": "Enhanced health insurance for BPL families with expanded coverage",
+      "category": "Medical",
+      "eligibility": {
+        "income": "Below poverty line",
+        "insurance": "Rs. 50,000 coverage",
+        "family": "All family members"
+      },
+      "how_to_apply": "Apply through respective ministry portal or healthcare facility",
+      "language": "en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://mohfw.gov.in",
+      "required_documents": [
+        "BPL Card",
+        "Family Records",
+        "Aadhaar Card"
+      ],
+      "scraped_date": "2025-07-23T14:21:50.488000",
+      "source": "Ministry of Health and Family Welfare - Central",
+      "state": "India"
+    },
+    {
+      "_id": "bb84f7f2003047159ca900075d127fcb",
+      "scheme_name": "National Programme for Prevention of Viral Hepatitis",
+      "benefits": "Hepatitis vaccination, testing, and treatment programs",
+      "category": "Medical",
+      "eligibility": {
+        "risk": "High-risk groups",
+        "vaccination": "Free vaccines",
+        "testing": "Regular screening"
+      },
+      "how_to_apply": "Apply through respective ministry portal or healthcare facility",
+      "language": "en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://mohfw.gov.in",
+      "required_documents": [
+        "Medical History",
+        "Risk Assessment",
+        "Vaccination Records"
+      ],
+      "scraped_date": "2025-07-23T14:21:50.646000",
+      "source": "Ministry of Health and Family Welfare - Central",
+      "state": "India"
+    },
+    {
+      "_id": "50ab5acee0059779c9e2c8a5538a8d83",
+      "scheme_name": "National AIDS Control Programme Phase-IV",
+      "benefits": "HIV prevention, testing, treatment, and care services",
+      "category": "Medical",
+      "eligibility": {
+        "risk": "All risk groups",
+        "testing": "Free HIV testing",
+        "treatment": "Antiretroviral therapy"
+      },
+      "how_to_apply": "Apply through respective ministry portal or healthcare facility",
+      "language": "en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://mohfw.gov.in",
+      "required_documents": [
+        "Counseling Certificate",
+        "Medical Records",
+        "Confidential ID"
+      ],
+      "scraped_date": "2025-07-23T14:21:50.787000",
+      "source": "Ministry of Health and Family Welfare - Central",
+      "state": "India"
+    },
+    {
+      "_id": "490cba95240c6320d6270aa7f21fba03",
+      "scheme_name": "National Programme for Control of Vector Borne Diseases",
+      "benefits": "Malaria, dengue, chikungunya prevention and treatment",
+      "category": "Medical",
+      "eligibility": {
+        "area": "Endemic regions",
+        "prevention": "Vector control",
+        "treatment": "Free medicines"
+      },
+      "how_to_apply": "Apply through respective ministry portal or healthcare facility",
+      "language": "en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://mohfw.gov.in",
+      "required_documents": [
+        "Medical Diagnosis",
+        "Area Certificate",
+        "Treatment Records"
+      ],
+      "scraped_date": "2025-07-23T14:21:50.917000",
+      "source": "Ministry of Health and Family Welfare - Central",
+      "state": "India"
+    },
+    {
+      "_id": "d428a1d709197741411bf2984580952b",
+      "scheme_name": "National Programme for Prevention of Injuries",
+      "benefits": "Trauma care, accident prevention, and emergency medical services",
+      "category": "Medical",
+      "eligibility": {
+        "emergency": "Accident victims",
+        "trauma": "Emergency care",
+        "prevention": "Safety awareness"
+      },
+      "how_to_apply": "Apply through respective ministry portal or healthcare facility",
+      "language": "en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://mohfw.gov.in",
+      "required_documents": [
+        "Accident Report",
+        "Medical Emergency Records",
+        "Insurance Details"
+      ],
+      "scraped_date": "2025-07-23T14:21:51.057000",
+      "source": "Ministry of Health and Family Welfare - Central",
+      "state": "India"
+    },
+    {
+      "_id": "ef6ac8c4f53b2c1d552fe7c42390f7e9",
+      "scheme_name": "National Programme for Elderly Care (NPOP)",
+      "benefits": "Geriatric care, health screening, and specialized elderly services",
+      "category": "Medical",
+      "eligibility": {
+        "age": "60+ years",
+        "care": "Comprehensive geriatric care",
+        "screening": "Regular health checkups"
+      },
+      "how_to_apply": "Apply through respective ministry portal or healthcare facility",
+      "language": "en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://mohfw.gov.in",
+      "required_documents": [
+        "Age Proof",
+        "Medical History",
+        "Elderly ID Card"
+      ],
+      "scraped_date": "2025-07-23T14:21:51.188000",
+      "source": "Ministry of Health and Family Welfare - Central",
+      "state": "India"
+    },
+    {
+      "_id": "5092e3a05b5d56f9fc976365b8f17161",
+      "scheme_name": "National Programme for Control of Diabetes and Hypertension",
+      "benefits": "Screening, treatment, and management of diabetes and hypertension",
+      "category": "Medical",
+      "eligibility": {
+        "condition": "Diabetes/Hypertension",
+        "age": "30+ years",
+        "management": "Lifestyle modification"
+      },
+      "how_to_apply": "Apply through respective ministry portal or healthcare facility",
+      "language": "en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://mohfw.gov.in",
+      "required_documents": [
+        "Blood Sugar Reports",
+        "BP Monitoring",
+        "Medical Prescription"
+      ],
+      "scraped_date": "2025-07-23T14:21:51.312000",
+      "source": "Ministry of Health and Family Welfare - Central",
+      "state": "India"
+    },
+    {
+      "_id": "61186b6ca36af1fa51b7e2484b88c4b1",
+      "scheme_name": "National Programme for Control of Chronic Kidney Disease",
+      "benefits": "Kidney disease prevention, dialysis, and transplant support",
+      "category": "Medical",
+      "eligibility": {
+        "condition": "Kidney disease",
+        "treatment": "Dialysis support",
+        "transplant": "Organ matching"
+      },
+      "how_to_apply": "Apply through respective ministry portal or healthcare facility",
+      "language": "en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://mohfw.gov.in",
+      "required_documents": [
+        "Kidney Function Tests",
+        "Medical Reports",
+        "Specialist Consultation"
+      ],
+      "scraped_date": "2025-07-23T14:21:51.453000",
+      "source": "Ministry of Health and Family Welfare - Central",
+      "state": "India"
+    },
+    {
+      "_id": "302bcda5fa74483768ab3c710919561b",
+      "scheme_name": "National Programme for Prevention of Birth Defects",
+      "benefits": "Genetic counseling, prenatal screening, and birth defect prevention",
+      "category": "Medical",
+      "eligibility": {
+        "stage": "Pregnancy",
+        "counseling": "Genetic guidance",
+        "screening": "Prenatal tests"
+      },
+      "how_to_apply": "Apply through respective ministry portal or healthcare facility",
+      "language": "en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://mohfw.gov.in",
+      "required_documents": [
+        "Pregnancy Records",
+        "Genetic History",
+        "Counseling Certificate"
+      ],
+      "scraped_date": "2025-07-23T14:21:51.562000",
+      "source": "Ministry of Health and Family Welfare - Central",
+      "state": "India"
+    },
+    {
+      "_id": "2602f72251e789bc9f5a3b1b6c11681d",
+      "scheme_name": "National Programme for Control of Rheumatic Heart Disease",
+      "benefits": "Heart disease prevention, cardiac surgery, and rehabilitation",
+      "category": "Medical",
+      "eligibility": {
+        "condition": "Heart disease",
+        "surgery": "Cardiac procedures",
+        "age": "All ages"
+      },
+      "how_to_apply": "Apply through respective ministry portal or healthcare facility",
+      "language": "en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://mohfw.gov.in",
+      "required_documents": [
+        "ECG Reports",
+        "Cardiac Tests",
+        "Medical History"
+      ],
+      "scraped_date": "2025-07-23T14:21:51.667000",
+      "source": "Ministry of Health and Family Welfare - Central",
+      "state": "India"
+    },
+    {
+      "_id": "6ccd3191e0e4d89e968f9f9b3a3ce531",
+      "scheme_name": "Integrated Disease Surveillance Programme (IDSP) Enhanced",
+      "benefits": "Disease outbreak monitoring, rapid response, and epidemic control",
+      "category": "Medical",
+      "eligibility": {
+        "surveillance": "Disease monitoring",
+        "response": "Outbreak control",
+        "reporting": "Health data"
+      },
+      "how_to_apply": "Apply through respective ministry portal or healthcare facility",
+      "language": "en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://mohfw.gov.in",
+      "required_documents": [
+        "Health Reports",
+        "Surveillance Data",
+        "Laboratory Tests"
+      ],
+      "scraped_date": "2025-07-23T14:21:51.783000",
+      "source": "Ministry of Health and Family Welfare - Central",
+      "state": "India"
+    },
+    {
+      "_id": "02eabd392cbea7b6063e09203f2cf4d7",
+      "scheme_name": "National Programme for Health System Strengthening",
+      "benefits": "Healthcare infrastructure development and human resource training",
+      "category": "Medical",
+      "eligibility": {
+        "sector": "Healthcare system",
+        "training": "Medical professionals",
+        "infrastructure": "Health facilities"
+      },
+      "how_to_apply": "Apply through respective ministry portal or healthcare facility",
+      "language": "en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://mohfw.gov.in",
+      "required_documents": [
+        "Professional Qualification",
+        "Training Records",
+        "System Assessment"
+      ],
+      "scraped_date": "2025-07-23T14:21:51.897000",
+      "source": "Ministry of Health and Family Welfare - Central",
+      "state": "India"
+    },
+    {
+      "_id": "450feaef4ce5251d7c2f5bb0a3e4d2aa",
+      "scheme_name": "National Programme for Prevention of Substance Abuse",
+      "benefits": "Drug de-addiction, rehabilitation, and counseling services",
+      "category": "Medical",
+      "eligibility": {
+        "addiction": "Substance abuse",
+        "rehabilitation": "De-addiction centers",
+        "counseling": "Family support"
+      },
+      "how_to_apply": "Apply through respective ministry portal or healthcare facility",
+      "language": "en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://mohfw.gov.in",
+      "required_documents": [
+        "Medical Assessment",
+        "Counseling Records",
+        "Family Consent"
+      ],
+      "scraped_date": "2025-07-23T14:21:52.088000",
+      "source": "Ministry of Health and Family Welfare - Central",
+      "state": "India"
+    },
+    {
+      "_id": "39321711af1356444bbe1e02b9ccbed9",
+      "scheme_name": "National Programme for Control of Japanese Encephalitis",
+      "benefits": "Vaccination, vector control, and outbreak prevention",
+      "category": "Medical",
+      "eligibility": {
+        "area": "Endemic regions",
+        "vaccination": "JE vaccine",
+        "age": "Children priority"
+      },
+      "how_to_apply": "Apply through respective ministry portal or healthcare facility",
+      "language": "en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://mohfw.gov.in",
+      "required_documents": [
+        "Vaccination Records",
+        "Area Certificate",
+        "Medical History"
+      ],
+      "scraped_date": "2025-07-23T14:21:52.195000",
+      "source": "Ministry of Health and Family Welfare - Central",
+      "state": "India"
+    },
+    {
+      "_id": "73be1c914f7375c1ae795e356e9882d4",
+      "scheme_name": "National Programme for Prevention of Iodine Deficiency",
+      "benefits": "Iodized salt distribution, thyroid screening, and treatment",
+      "category": "Medical",
+      "eligibility": {
+        "condition": "Iodine deficiency",
+        "screening": "Thyroid tests",
+        "prevention": "Iodized salt"
+      },
+      "how_to_apply": "Apply through respective ministry portal or healthcare facility",
+      "language": "en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://mohfw.gov.in",
+      "required_documents": [
+        "Thyroid Test Reports",
+        "Medical Certificate",
+        "Nutrition Assessment"
+      ],
+      "scraped_date": "2025-07-23T14:21:52.374000",
+      "source": "Ministry of Health and Family Welfare - Central",
+      "state": "India"
+    },
+    {
+      "_id": "8d3233ed2582b635427f98ca5fdd5673",
+      "scheme_name": "National Programme for Control of Leprosy",
+      "benefits": "Leprosy treatment, rehabilitation, and social integration",
+      "category": "Medical",
+      "eligibility": {
+        "condition": "Leprosy",
+        "treatment": "Multi-drug therapy",
+        "rehabilitation": "Social support"
+      },
+      "how_to_apply": "Apply through respective ministry portal or healthcare facility",
+      "language": "en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://mohfw.gov.in",
+      "required_documents": [
+        "Medical Diagnosis",
+        "Treatment Records",
+        "Rehabilitation Plan"
+      ],
+      "scraped_date": "2025-07-23T14:21:52.506000",
+      "source": "Ministry of Health and Family Welfare - Central",
+      "state": "India"
+    },
+    {
+      "_id": "113430da6a6a5a8777d70222b770ee3f",
+      "scheme_name": "National Programme for Prevention of Pneumonia",
+      "benefits": "Pneumonia vaccination, treatment, and child health protection",
+      "category": "Medical",
+      "eligibility": {
+        "age": "Children and elderly",
+        "vaccination": "Pneumococcal vaccine",
+        "treatment": "Emergency care"
+      },
+      "how_to_apply": "Apply through respective ministry portal or healthcare facility",
+      "language": "en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://mohfw.gov.in",
+      "required_documents": [
+        "Vaccination Records",
+        "Medical History",
+        "Age Proof"
+      ],
+      "scraped_date": "2025-07-23T14:21:52.638000",
+      "source": "Ministry of Health and Family Welfare - Central",
+      "state": "India"
+    },
+    {
+      "_id": "faabaf1d5f921e8b238f72aeb388507b",
+      "scheme_name": "National Programme for Control of Kala-azar",
+      "benefits": "Kala-azar treatment, vector control, and disease elimination",
+      "category": "Medical",
+      "eligibility": {
+        "area": "Endemic regions",
+        "treatment": "Free medicines",
+        "control": "Vector management"
+      },
+      "how_to_apply": "Apply through respective ministry portal or healthcare facility",
+      "language": "en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://mohfw.gov.in",
+      "required_documents": [
+        "Medical Diagnosis",
+        "Area Certificate",
+        "Treatment Plan"
+      ],
+      "scraped_date": "2025-07-23T14:21:52.754000",
+      "source": "Ministry of Health and Family Welfare - Central",
+      "state": "India"
+    },
+    {
+      "_id": "87d58ab1956de5507501f88924001d7d",
+      "scheme_name": "National Programme for Prevention of Road Traffic Injuries",
+      "benefits": "Trauma care, emergency services, and accident prevention",
+      "category": "Medical",
+      "eligibility": {
+        "emergency": "Accident victims",
+        "trauma": "Emergency treatment",
+        "prevention": "Safety measures"
+      },
+      "how_to_apply": "Apply through respective ministry portal or healthcare facility",
+      "language": "en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://mohfw.gov.in",
+      "required_documents": [
+        "Accident Report",
+        "Emergency Records",
+        "Medical Treatment"
+      ],
+      "scraped_date": "2025-07-23T14:21:52.861000",
+      "source": "Ministry of Health and Family Welfare - Central",
+      "state": "India"
+    },
+    {
+      "_id": "06d6ff350b0fd8482148336b0d8dedaf",
+      "scheme_name": "National Programme for Control of Lymphatic Filariasis",
+      "benefits": "Mass drug administration, vector control, and elimination program",
+      "category": "Medical",
+      "eligibility": {
+        "area": "Endemic areas",
+        "treatment": "Preventive chemotherapy",
+        "control": "Vector management"
+      },
+      "how_to_apply": "Apply through respective ministry portal or healthcare facility",
+      "language": "en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://mohfw.gov.in",
+      "required_documents": [
+        "Medical Screening",
+        "Area Verification",
+        "Treatment Records"
+      ],
+      "scraped_date": "2025-07-23T14:21:52.979000",
+      "source": "Ministry of Health and Family Welfare - Central",
+      "state": "India"
+    },
+    {
+      "_id": "02b843a1b48c0da22e23a59bdff9bcc4",
+      "scheme_name": "National Programme for Prevention of Vision Impairment",
+      "benefits": "Comprehensive eye care, surgery, and visual rehabilitation",
+      "category": "Medical",
+      "eligibility": {
+        "condition": "Vision problems",
+        "surgery": "Eye operations",
+        "rehabilitation": "Vision aids"
+      },
+      "how_to_apply": "Apply through respective ministry portal or healthcare facility",
+      "language": "en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://mohfw.gov.in",
+      "required_documents": [
+        "Eye Test Reports",
+        "Medical Certificate",
+        "Vision Assessment"
+      ],
+      "scraped_date": "2025-07-23T14:21:53.107000",
+      "source": "Ministry of Health and Family Welfare - Central",
+      "state": "India"
+    },
+    {
+      "_id": "4bf94143f0c2b989811c89807ae82368",
+      "scheme_name": "National Programme for Control of Sickle Cell Disease",
+      "benefits": "Screening, treatment, and genetic counseling for sickle cell disease",
+      "category": "Medical",
+      "eligibility": {
+        "condition": "Sickle cell disease",
+        "screening": "Genetic testing",
+        "counseling": "Family planning"
+      },
+      "how_to_apply": "Apply through respective ministry portal or healthcare facility",
+      "language": "en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://mohfw.gov.in",
+      "required_documents": [
+        "Genetic Test Reports",
+        "Medical History",
+        "Family Records"
+      ],
+      "scraped_date": "2025-07-23T14:21:53.209000",
+      "source": "Ministry of Health and Family Welfare - Central",
+      "state": "India"
+    },
+    {
+      "_id": "a99846c232aa384ed3082a009db663e9",
+      "scheme_name": "National Programme for Prevention of Cervical Cancer",
+      "benefits": "HPV vaccination, screening, and cervical cancer treatment",
+      "category": "Medical",
+      "eligibility": {
+        "gender": "Women",
+        "age": "9-45 years",
+        "screening": "Regular checkups"
+      },
+      "how_to_apply": "Apply through respective ministry portal or healthcare facility",
+      "language": "en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://mohfw.gov.in",
+      "required_documents": [
+        "Medical Records",
+        "Age Proof",
+        "Vaccination History"
+      ],
+      "scraped_date": "2025-07-23T14:21:53.364000",
+      "source": "Ministry of Health and Family Welfare - Central",
+      "state": "India"
+    },
+    {
+      "_id": "136b845f224e1d50cee6edadbf37793c",
+      "scheme_name": "National Programme for Control of Thalassemia",
+      "benefits": "Blood transfusion, iron chelation, and genetic counseling",
+      "category": "Medical",
+      "eligibility": {
+        "condition": "Thalassemia",
+        "treatment": "Regular transfusion",
+        "counseling": "Genetic advice"
+      },
+      "how_to_apply": "Apply through respective ministry portal or healthcare facility",
+      "language": "en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://mohfw.gov.in",
+      "required_documents": [
+        "Blood Test Reports",
+        "Medical History",
+        "Genetic Counseling"
+      ],
+      "scraped_date": "2025-07-23T14:21:53.478000",
+      "source": "Ministry of Health and Family Welfare - Central",
+      "state": "India"
+    },
+    {
+      "_id": "5c99e2cd67768721bcbb7836428b9e20",
+      "scheme_name": "National Programme for Prevention of Hearing Loss",
+      "benefits": "Newborn hearing screening, early intervention, and audiology services",
+      "category": "Medical",
+      "eligibility": {
+        "age": "Newborns and children",
+        "screening": "Hearing tests",
+        "intervention": "Early treatment"
+      },
+      "how_to_apply": "Apply through respective ministry portal or healthcare facility",
+      "language": "en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://mohfw.gov.in",
+      "required_documents": [
+        "Birth Certificate",
+        "Hearing Test Reports",
+        "Medical Records"
+      ],
+      "scraped_date": "2025-07-23T14:21:53.586000",
+      "source": "Ministry of Health and Family Welfare - Central",
+      "state": "India"
+    },
+    {
+      "_id": "faa037ded188293e541aaccb63636fc7",
+      "scheme_name": "National Programme for Control of Chronic Obstructive Pulmonary Disease",
+      "benefits": "COPD management, respiratory care, and rehabilitation",
+      "category": "Medical",
+      "eligibility": {
+        "condition": "COPD",
+        "treatment": "Respiratory therapy",
+        "rehabilitation": "Pulmonary rehab"
+      },
+      "how_to_apply": "Apply through respective ministry portal or healthcare facility",
+      "language": "en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://mohfw.gov.in",
+      "required_documents": [
+        "Pulmonary Function Tests",
+        "Medical Records",
+        "Specialist Report"
+      ],
+      "scraped_date": "2025-07-23T14:21:53.713000",
+      "source": "Ministry of Health and Family Welfare - Central",
+      "state": "India"
+    },
+    {
+      "_id": "b25775edc878b6df6ff402f6cff51dd7",
+      "scheme_name": "National Programme for Prevention of Stroke",
+      "benefits": "Stroke prevention, emergency care, and rehabilitation services",
+      "category": "Medical",
+      "eligibility": {
+        "risk": "High-risk patients",
+        "emergency": "Stroke care",
+        "rehabilitation": "Recovery support"
+      },
+      "how_to_apply": "Apply through respective ministry portal or healthcare facility",
+      "language": "en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://mohfw.gov.in",
+      "required_documents": [
+        "Medical History",
+        "Risk Assessment",
+        "Emergency Records"
+      ],
+      "scraped_date": "2025-07-23T14:21:53.818000",
+      "source": "Ministry of Health and Family Welfare - Central",
+      "state": "India"
+    },
+    {
+      "_id": "1f2bd7dd5459d784f15322d6302a9470",
+      "scheme_name": "National Programme for Control of Viral Fever",
+      "benefits": "Dengue, chikungunya, and viral fever management and prevention",
+      "category": "Medical",
+      "eligibility": {
+        "condition": "Viral fever",
+        "prevention": "Vector control",
+        "treatment": "Supportive care"
+      },
+      "how_to_apply": "Apply through respective ministry portal or healthcare facility",
+      "language": "en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://mohfw.gov.in",
+      "required_documents": [
+        "Medical Diagnosis",
+        "Laboratory Tests",
+        "Treatment Records"
+      ],
+      "scraped_date": "2025-07-23T14:21:53.922000",
+      "source": "Ministry of Health and Family Welfare - Central",
+      "state": "India"
+    },
+    {
+      "_id": "adaeb756645ce55319476685ed9ad944",
+      "scheme_name": "National Programme for Prevention of Nutritional Disorders",
+      "benefits": "Malnutrition prevention, nutrition supplements, and health education",
+      "category": "Medical",
+      "eligibility": {
+        "condition": "Malnutrition",
+        "age": "Children and pregnant women",
+        "supplements": "Nutrition support"
+      },
+      "how_to_apply": "Apply through respective ministry portal or healthcare facility",
+      "language": "en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://mohfw.gov.in",
+      "required_documents": [
+        "Nutrition Assessment",
+        "Medical Records",
+        "Growth Charts"
+      ],
+      "scraped_date": "2025-07-23T14:21:54.039000",
+      "source": "Ministry of Health and Family Welfare - Central",
+      "state": "India"
+    },
+    {
+      "_id": "321d65c5297a59fc89c5aa0b6a01306d",
+      "scheme_name": "National Programme for Control of Gastroenteritis",
+      "benefits": "Diarrheal disease management, ORS distribution, and prevention",
+      "category": "Medical",
+      "eligibility": {
+        "condition": "Gastroenteritis",
+        "treatment": "ORS therapy",
+        "prevention": "Hygiene education"
+      },
+      "how_to_apply": "Apply through respective ministry portal or healthcare facility",
+      "language": "en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://mohfw.gov.in",
+      "required_documents": [
+        "Medical Diagnosis",
+        "Treatment Records",
+        "Hydration Status"
+      ],
+      "scraped_date": "2025-07-23T14:21:54.161000",
+      "source": "Ministry of Health and Family Welfare - Central",
+      "state": "India"
+    },
+    {
+      "_id": "b2a732e1a3599ecbf0b3472b439c098a",
+      "scheme_name": "National Integrated Health Information Platform (NIHIP)",
+      "benefits": "Comprehensive digital health platform integrating all health services, records, and telemedicine",
+      "category": "Medical",
+      "eligibility": {
+        "coverage": "Universal digital health access",
+        "services": "Integrated health platform",
+        "technology": "Digital health ecosystem",
+        "age": "All ages"
+      },
+      "how_to_apply": "Register through National Digital Health Mission portal",
+      "language": "en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://ndhm.gov.in",
+      "required_documents": [
+        "Digital Health ID",
+        "Aadhaar Card",
+        "Mobile Number",
+        "Email ID"
+      ],
+      "scraped_date": "2025-07-23T14:23:48.968000",
+      "source": "National Digital Health Mission - Ministry of Health",
+      "state": "India"
+    }
+  ]
+}

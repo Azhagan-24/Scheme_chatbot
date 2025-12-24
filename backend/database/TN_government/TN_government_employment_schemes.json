@@ -1,0 +1,1916 @@
+{
+  "metadata": {
+    "database": "TN_government",
+    "collection": "employment",
+    "exported_at": "2025-07-26T22:40:39.064669",
+    "total_schemes": 71,
+    "export_source": "MongoDB Atlas"
+  },
+  "schemes": [
+    {
+      "_id": "6880d4c25cec5b6d6a0d056d",
+      "scheme_name": "Tamil Nadu Smart City Employment Program",
+      "description": "Employment generation through smart city development projects",
+      "ministry": "Tamil Nadu Urban Development Department",
+      "eligibility": [
+        "Urban planning interest",
+        "Technology awareness",
+        "22-45 years"
+      ],
+      "benefits": [
+        "Smart city jobs",
+        "Urban development",
+        "Technology exposure"
+      ],
+      "application_process": "Apply through smart city missions",
+      "required_documents": [
+        "Technical qualifications",
+        "Urban planning background",
+        "Technology skills"
+      ],
+      "official_website": "https://tn.gov.in/smart-city-employment",
+      "scheme_type": "Employment",
+      "target_beneficiaries": "Urban professionals",
+      "geographical_coverage": "Smart cities in Tamil Nadu",
+      "government_level": "state",
+      "last_updated": "2025-07-23T12:25:38.312000",
+      "data_source": "Additional Employment Schemes Scraper Phase 2",
+      "scraping_timestamp": "2025-07-23T12:25:38.312000",
+      "migration_date": "2025-07-23T14:17:48.017000",
+      "migrated_from": "Scheme_chatbot.TN_government.employment"
+    },
+    {
+      "_id": "6880d4c25cec5b6d6a0d056e",
+      "scheme_name": "Tamil Nadu Coastal Area Employment Development",
+      "description": "Employment programs for coastal area development and marine conservation",
+      "ministry": "Tamil Nadu Fisheries Department",
+      "eligibility": [
+        "Coastal area resident",
+        "Marine interest",
+        "18-50 years"
+      ],
+      "benefits": [
+        "Coastal employment",
+        "Marine conservation",
+        "Fishing industry support"
+      ],
+      "application_process": "Register with coastal development offices",
+      "required_documents": [
+        "Coastal residence proof",
+        "Marine background",
+        "Fishing community certificate"
+      ],
+      "official_website": "https://tn.gov.in/coastal-employment",
+      "scheme_type": "Employment",
+      "target_beneficiaries": "Coastal communities",
+      "geographical_coverage": "Tamil Nadu coastal areas",
+      "government_level": "state",
+      "last_updated": "2025-07-23T12:25:38.492000",
+      "data_source": "Additional Employment Schemes Scraper Phase 2",
+      "scraping_timestamp": "2025-07-23T12:25:38.492000",
+      "migration_date": "2025-07-23T14:17:48.017000",
+      "migrated_from": "Scheme_chatbot.TN_government.employment"
+    },
+    {
+      "_id": "6880d4c25cec5b6d6a0d056f",
+      "scheme_name": "Tamil Nadu Film Industry Employment Initiative",
+      "description": "Employment opportunities in Tamil film and entertainment industry",
+      "ministry": "Tamil Nadu Information Department",
+      "eligibility": [
+        "Creative skills",
+        "Entertainment interest",
+        "18-50 years"
+      ],
+      "benefits": [
+        "Film industry jobs",
+        "Creative development",
+        "Cultural promotion"
+      ],
+      "application_process": "Register with film development corporation",
+      "required_documents": [
+        "Creative portfolio",
+        "Entertainment background",
+        "Artistic skills proof"
+      ],
+      "official_website": "https://tn.gov.in/film-employment",
+      "scheme_type": "Employment",
+      "target_beneficiaries": "Creative professionals",
+      "geographical_coverage": "Tamil Nadu film centers",
+      "government_level": "state",
+      "last_updated": "2025-07-23T12:25:38.601000",
+      "data_source": "Additional Employment Schemes Scraper Phase 2",
+      "scraping_timestamp": "2025-07-23T12:25:38.601000",
+      "migration_date": "2025-07-23T14:17:48.017000",
+      "migrated_from": "Scheme_chatbot.TN_government.employment"
+    },
+    {
+      "_id": "6880d4c25cec5b6d6a0d0570",
+      "scheme_name": "Tamil Nadu Organic Farming Employment Scheme",
+      "description": "Employment in organic farming and sustainable agriculture",
+      "ministry": "Tamil Nadu Agriculture Department",
+      "eligibility": [
+        "Agricultural background",
+        "Organic farming interest",
+        "20-55 years"
+      ],
+      "benefits": [
+        "Organic farming jobs",
+        "Sustainable practices",
+        "Health consciousness"
+      ],
+      "application_process": "Apply through organic farming boards",
+      "required_documents": [
+        "Agricultural background",
+        "Organic training certificates",
+        "Farming experience"
+      ],
+      "official_website": "https://tn.gov.in/organic-employment",
+      "scheme_type": "Employment",
+      "target_beneficiaries": "Organic farmers",
+      "geographical_coverage": "Agricultural districts",
+      "government_level": "state",
+      "last_updated": "2025-07-23T12:25:38.707000",
+      "data_source": "Additional Employment Schemes Scraper Phase 2",
+      "scraping_timestamp": "2025-07-23T12:25:38.707000",
+      "migration_date": "2025-07-23T14:17:48.017000",
+      "migrated_from": "Scheme_chatbot.TN_government.employment"
+    },
+    {
+      "_id": "6880d4c25cec5b6d6a0d0571",
+      "scheme_name": "Tamil Nadu Temple Employment and Heritage Program",
+      "description": "Employment in temple management and heritage conservation",
+      "ministry": "Tamil Nadu Hindu Religious Department",
+      "eligibility": [
+        "Religious consciousness",
+        "Heritage interest",
+        "21-55 years"
+      ],
+      "benefits": [
+        "Temple employment",
+        "Heritage preservation",
+        "Religious service"
+      ],
+      "application_process": "Apply through temple administrations",
+      "required_documents": [
+        "Religious background",
+        "Heritage knowledge",
+        "Service orientation"
+      ],
+      "official_website": "https://tn.gov.in/temple-employment",
+      "scheme_type": "Employment",
+      "target_beneficiaries": "Religious service providers",
+      "geographical_coverage": "Temple locations statewide",
+      "government_level": "state",
+      "last_updated": "2025-07-23T12:25:38.819000",
+      "data_source": "Additional Employment Schemes Scraper Phase 2",
+      "scraping_timestamp": "2025-07-23T12:25:38.819000",
+      "migration_date": "2025-07-23T14:17:48.017000",
+      "migrated_from": "Scheme_chatbot.TN_government.employment"
+    },
+    {
+      "_id": "6880d4c25cec5b6d6a0d0572",
+      "scheme_name": "Tamil Nadu Water Tank Restoration Employment",
+      "description": "Employment through traditional water tank restoration projects",
+      "ministry": "Tamil Nadu Water Resources Department",
+      "eligibility": [
+        "Water conservation interest",
+        "Traditional knowledge",
+        "20-50 years"
+      ],
+      "benefits": [
+        "Water conservation jobs",
+        "Traditional restoration",
+        "Community benefit"
+      ],
+      "application_process": "Apply through water conservation projects",
+      "required_documents": [
+        "Conservation interest proof",
+        "Local knowledge",
+        "Community involvement"
+      ],
+      "official_website": "https://tn.gov.in/water-tank-employment",
+      "scheme_type": "Employment",
+      "target_beneficiaries": "Water conservation workers",
+      "geographical_coverage": "Tank restoration areas",
+      "government_level": "state",
+      "last_updated": "2025-07-23T12:25:38.972000",
+      "data_source": "Additional Employment Schemes Scraper Phase 2",
+      "scraping_timestamp": "2025-07-23T12:25:38.972000",
+      "migration_date": "2025-07-23T14:17:48.017000",
+      "migrated_from": "Scheme_chatbot.TN_government.employment"
+    },
+    {
+      "_id": "6880d4c35cec5b6d6a0d0573",
+      "scheme_name": "Tamil Nadu Silk Industry Employment Revival",
+      "description": "Reviving silk industry and creating employment opportunities",
+      "ministry": "Tamil Nadu Sericulture Department",
+      "eligibility": [
+        "Silk industry interest",
+        "Traditional skills",
+        "18-50 years"
+      ],
+      "benefits": [
+        "Silk industry jobs",
+        "Traditional skills",
+        "Export opportunities"
+      ],
+      "application_process": "Register with sericulture departments",
+      "required_documents": [
+        "Silk industry background",
+        "Traditional skills proof",
+        "Quality consciousness"
+      ],
+      "official_website": "https://tn.gov.in/silk-employment",
+      "scheme_type": "Employment",
+      "target_beneficiaries": "Silk industry workers",
+      "geographical_coverage": "Silk production areas",
+      "government_level": "state",
+      "last_updated": "2025-07-23T12:25:39.074000",
+      "data_source": "Additional Employment Schemes Scraper Phase 2",
+      "scraping_timestamp": "2025-07-23T12:25:39.074000",
+      "migration_date": "2025-07-23T14:17:48.017000",
+      "migrated_from": "Scheme_chatbot.TN_government.employment"
+    },
+    {
+      "_id": "6880d4c35cec5b6d6a0d0574",
+      "scheme_name": "Tamil Nadu Pottery and Ceramics Employment Scheme",
+      "description": "Employment in traditional pottery and modern ceramics industry",
+      "ministry": "Tamil Nadu Handlooms and Textiles Department",
+      "eligibility": [
+        "Pottery skills",
+        "Artistic ability",
+        "18-55 years"
+      ],
+      "benefits": [
+        "Pottery employment",
+        "Artistic development",
+        "Cultural preservation"
+      ],
+      "application_process": "Apply through pottery cooperatives",
+      "required_documents": [
+        "Pottery skills proof",
+        "Artistic portfolio",
+        "Traditional knowledge"
+      ],
+      "official_website": "https://tn.gov.in/pottery-employment",
+      "scheme_type": "Employment",
+      "target_beneficiaries": "Pottery artisans",
+      "geographical_coverage": "Pottery centers statewide",
+      "government_level": "state",
+      "last_updated": "2025-07-23T12:25:39.203000",
+      "data_source": "Additional Employment Schemes Scraper Phase 2",
+      "scraping_timestamp": "2025-07-23T12:25:39.203000",
+      "migration_date": "2025-07-23T14:17:48.017000",
+      "migrated_from": "Scheme_chatbot.TN_government.employment"
+    },
+    {
+      "_id": "6880d4c35cec5b6d6a0d0575",
+      "scheme_name": "Tamil Nadu Renewable Energy Employment Mission",
+      "description": "Employment in solar, wind and renewable energy projects",
+      "ministry": "Tamil Nadu Energy Department",
+      "eligibility": [
+        "Technical background",
+        "Renewable energy interest",
+        "21-45 years"
+      ],
+      "benefits": [
+        "Green energy jobs",
+        "Sustainable development",
+        "Future technology"
+      ],
+      "application_process": "Apply through energy corporations",
+      "required_documents": [
+        "Technical qualifications",
+        "Energy background",
+        "Innovation mindset"
+      ],
+      "official_website": "https://tn.gov.in/renewable-employment",
+      "scheme_type": "Employment",
+      "target_beneficiaries": "Energy professionals",
+      "geographical_coverage": "Renewable energy projects",
+      "government_level": "state",
+      "last_updated": "2025-07-23T12:25:39.318000",
+      "data_source": "Additional Employment Schemes Scraper Phase 2",
+      "scraping_timestamp": "2025-07-23T12:25:39.318000",
+      "migration_date": "2025-07-23T14:17:48.017000",
+      "migrated_from": "Scheme_chatbot.TN_government.employment"
+    },
+    {
+      "_id": "6880d4c35cec5b6d6a0d0576",
+      "scheme_name": "Tamil Nadu Port and Maritime Employment Development",
+      "description": "Employment in ports and maritime industries",
+      "ministry": "Tamil Nadu Maritime Board",
+      "eligibility": [
+        "Maritime interest",
+        "Port operations knowledge",
+        "20-45 years"
+      ],
+      "benefits": [
+        "Maritime employment",
+        "Port operations",
+        "International trade exposure"
+      ],
+      "application_process": "Apply through maritime board",
+      "required_documents": [
+        "Maritime background",
+        "Port knowledge",
+        "Trade orientation"
+      ],
+      "official_website": "https://tn.gov.in/maritime-employment",
+      "scheme_type": "Employment",
+      "target_beneficiaries": "Maritime professionals",
+      "geographical_coverage": "Tamil Nadu ports",
+      "government_level": "state",
+      "last_updated": "2025-07-23T12:25:39.431000",
+      "data_source": "Additional Employment Schemes Scraper Phase 2",
+      "scraping_timestamp": "2025-07-23T12:25:39.431000",
+      "migration_date": "2025-07-23T14:17:48.017000",
+      "migrated_from": "Scheme_chatbot.TN_government.employment"
+    },
+    {
+      "_id": "6880d4c35cec5b6d6a0d0577",
+      "scheme_name": "Tamil Nadu Traditional Medicine Employment Program",
+      "description": "Employment in traditional medicine and Siddha system",
+      "ministry": "Tamil Nadu Medical Services Department",
+      "eligibility": [
+        "Traditional medicine knowledge",
+        "Siddha background",
+        "22-55 years"
+      ],
+      "benefits": [
+        "Traditional medicine jobs",
+        "Heritage medicine",
+        "Healthcare service"
+      ],
+      "application_process": "Apply through Siddha medicine boards",
+      "required_documents": [
+        "Siddha qualifications",
+        "Traditional knowledge",
+        "Medical background"
+      ],
+      "official_website": "https://tn.gov.in/siddha-employment",
+      "scheme_type": "Employment",
+      "target_beneficiaries": "Traditional medicine practitioners",
+      "geographical_coverage": "Traditional medicine centers",
+      "government_level": "state",
+      "last_updated": "2025-07-23T12:25:39.552000",
+      "data_source": "Additional Employment Schemes Scraper Phase 2",
+      "scraping_timestamp": "2025-07-23T12:25:39.552000",
+      "migration_date": "2025-07-23T14:17:48.017000",
+      "migrated_from": "Scheme_chatbot.TN_government.employment"
+    },
+    {
+      "_id": "6880d4c35cec5b6d6a0d0578",
+      "scheme_name": "Tamil Nadu Tribal Area Employment Enhancement",
+      "description": "Special employment programs for tribal areas development",
+      "ministry": "Tamil Nadu Tribal Welfare Department",
+      "eligibility": [
+        "Tribal area resident",
+        "Tribal community member",
+        "18-50 years"
+      ],
+      "benefits": [
+        "Tribal employment",
+        "Cultural preservation",
+        "Area development"
+      ],
+      "application_process": "Apply through tribal welfare offices",
+      "required_documents": [
+        "Tribal certificate",
+        "Area residence",
+        "Community involvement"
+      ],
+      "official_website": "https://tn.gov.in/tribal-employment",
+      "scheme_type": "Employment",
+      "target_beneficiaries": "Tribal communities",
+      "geographical_coverage": "Tribal areas in Tamil Nadu",
+      "government_level": "state",
+      "last_updated": "2025-07-23T12:25:39.667000",
+      "data_source": "Additional Employment Schemes Scraper Phase 2",
+      "scraping_timestamp": "2025-07-23T12:25:39.667000",
+      "migration_date": "2025-07-23T14:17:48.017000",
+      "migrated_from": "Scheme_chatbot.TN_government.employment"
+    },
+    {
+      "_id": "6880d4c35cec5b6d6a0d0579",
+      "scheme_name": "Tamil Nadu Hill Station Employment Development",
+      "description": "Employment in hill station tourism and eco-conservation",
+      "ministry": "Tamil Nadu Tourism Development Corporation",
+      "eligibility": [
+        "Hill area resident",
+        "Tourism interest",
+        "18-45 years"
+      ],
+      "benefits": [
+        "Hill station employment",
+        "Eco-tourism",
+        "Conservation work"
+      ],
+      "application_process": "Apply through hill station development offices",
+      "required_documents": [
+        "Hill area residence",
+        "Tourism aptitude",
+        "Conservation interest"
+      ],
+      "official_website": "https://tn.gov.in/hillstation-employment",
+      "scheme_type": "Employment",
+      "target_beneficiaries": "Hill area residents",
+      "geographical_coverage": "Hill stations in Tamil Nadu",
+      "government_level": "state",
+      "last_updated": "2025-07-23T12:25:39.791000",
+      "data_source": "Additional Employment Schemes Scraper Phase 2",
+      "scraping_timestamp": "2025-07-23T12:25:39.791000",
+      "migration_date": "2025-07-23T14:17:48.017000",
+      "migrated_from": "Scheme_chatbot.TN_government.employment"
+    },
+    {
+      "_id": "6880d4c35cec5b6d6a0d057a",
+      "scheme_name": "Tamil Nadu Sports and Fitness Employment Initiative",
+      "description": "Employment in sports development and fitness industry",
+      "ministry": "Tamil Nadu Youth Welfare Department",
+      "eligibility": [
+        "Sports background",
+        "Fitness consciousness",
+        "18-40 years"
+      ],
+      "benefits": [
+        "Sports employment",
+        "Fitness promotion",
+        "Youth development"
+      ],
+      "application_process": "Apply through sports development authorities",
+      "required_documents": [
+        "Sports certificates",
+        "Fitness qualifications",
+        "Coaching ability"
+      ],
+      "official_website": "https://tn.gov.in/sports-employment",
+      "scheme_type": "Employment",
+      "target_beneficiaries": "Sports professionals",
+      "geographical_coverage": "Sports facilities statewide",
+      "government_level": "state",
+      "last_updated": "2025-07-23T12:25:39.908000",
+      "data_source": "Additional Employment Schemes Scraper Phase 2",
+      "scraping_timestamp": "2025-07-23T12:25:39.908000",
+      "migration_date": "2025-07-23T14:17:48.017000",
+      "migrated_from": "Scheme_chatbot.TN_government.employment"
+    },
+    {
+      "_id": "6880d4c45cec5b6d6a0d057b",
+      "scheme_name": "Tamil Nadu Industrial Safety Employment Program",
+      "description": "Employment in industrial safety and occupational health",
+      "ministry": "Tamil Nadu Labour Department",
+      "eligibility": [
+        "Safety consciousness",
+        "Industrial background",
+        "21-50 years"
+      ],
+      "benefits": [
+        "Safety employment",
+        "Industrial protection",
+        "Worker welfare"
+      ],
+      "application_process": "Apply through labour departments",
+      "required_documents": [
+        "Safety certifications",
+        "Industrial experience",
+        "Health consciousness"
+      ],
+      "official_website": "https://tn.gov.in/safety-employment",
+      "scheme_type": "Employment",
+      "target_beneficiaries": "Safety professionals",
+      "geographical_coverage": "Industrial areas",
+      "government_level": "state",
+      "last_updated": "2025-07-23T12:25:40.027000",
+      "data_source": "Additional Employment Schemes Scraper Phase 2",
+      "scraping_timestamp": "2025-07-23T12:25:40.027000",
+      "migration_date": "2025-07-23T14:17:48.017000",
+      "migrated_from": "Scheme_chatbot.TN_government.employment"
+    },
+    {
+      "_id": "6880d4c45cec5b6d6a0d057c",
+      "scheme_name": "Tamil Nadu Digital Village Employment Mission",
+      "description": "Employment through digital village development projects",
+      "ministry": "Tamil Nadu Rural Development Department",
+      "eligibility": [
+        "Digital literacy",
+        "Rural development interest",
+        "20-45 years"
+      ],
+      "benefits": [
+        "Digital village jobs",
+        "Rural digitization",
+        "Technology penetration"
+      ],
+      "application_process": "Apply through digital village missions",
+      "required_documents": [
+        "Digital skills proof",
+        "Rural background",
+        "Technology adoption"
+      ],
+      "official_website": "https://tn.gov.in/digital-village-employment",
+      "scheme_type": "Employment",
+      "target_beneficiaries": "Digital village workers",
+      "geographical_coverage": "Rural areas",
+      "government_level": "state",
+      "last_updated": "2025-07-23T12:25:40.134000",
+      "data_source": "Additional Employment Schemes Scraper Phase 2",
+      "scraping_timestamp": "2025-07-23T12:25:40.134000",
+      "migration_date": "2025-07-23T14:17:48.017000",
+      "migrated_from": "Scheme_chatbot.TN_government.employment"
+    },
+    {
+      "_id": "e8ff1c29ebcbf9c0b9ac4ff07a7b3e8b",
+      "scheme_name": "Tamil Nadu Unemployment Allowance Scheme",
+      "benefits": "Financial assistance, skill training, and job placement support",
+      "category": "Employment",
+      "eligibility": {
+        "age": "18-60",
+        "income_below": "₹2 lakh",
+        "caste": "All",
+        "profession": "Unemployed/Job seekers"
+      },
+      "how_to_apply": "https://www.tnvelaivaaippu.gov.in/",
+      "language": "ta/en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://www.tnvelaivaaippu.gov.in/",
+      "required_documents": [
+        "Aadhaar Card",
+        "Educational Certificate",
+        "Income Certificate"
+      ],
+      "scraped_date": "2025-07-23T12:35:40.291000",
+      "source": "tnvelaivaaippu.gov.in",
+      "state": "Tamil Nadu",
+      "migration_date": "2025-07-23T14:17:48.017000",
+      "migrated_from": "Scheme_chatbot.TN_government.employment"
+    },
+    {
+      "_id": "bda8ffe14a4fb42cfe316b1bcd83da2c",
+      "scheme_name": "TN Skill Development Training Program",
+      "benefits": "Financial assistance, skill training, and job placement support",
+      "category": "Employment",
+      "eligibility": {
+        "age": "18-60",
+        "income_below": "₹2 lakh",
+        "caste": "All",
+        "profession": "Unemployed/Job seekers"
+      },
+      "how_to_apply": "https://www.tnvelaivaaippu.gov.in/",
+      "language": "ta/en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://www.tnvelaivaaippu.gov.in/",
+      "required_documents": [
+        "Aadhaar Card",
+        "Educational Certificate",
+        "Income Certificate"
+      ],
+      "scraped_date": "2025-07-23T12:35:40.416000",
+      "source": "tnvelaivaaippu.gov.in",
+      "state": "Tamil Nadu",
+      "migration_date": "2025-07-23T14:17:48.017000",
+      "migrated_from": "Scheme_chatbot.TN_government.employment"
+    },
+    {
+      "_id": "4d4afc8e2230b8567931360ad98cbe2a",
+      "scheme_name": "Tamil Nadu Employment Exchange Registration",
+      "benefits": "Financial assistance, skill training, and job placement support",
+      "category": "Employment",
+      "eligibility": {
+        "age": "18-60",
+        "income_below": "₹2 lakh",
+        "caste": "All",
+        "profession": "Unemployed/Job seekers"
+      },
+      "how_to_apply": "https://www.tnvelaivaaippu.gov.in/",
+      "language": "ta/en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://www.tnvelaivaaippu.gov.in/",
+      "required_documents": [
+        "Aadhaar Card",
+        "Educational Certificate",
+        "Income Certificate"
+      ],
+      "scraped_date": "2025-07-23T12:35:40.531000",
+      "source": "tnvelaivaaippu.gov.in",
+      "state": "Tamil Nadu",
+      "migration_date": "2025-07-23T14:17:48.017000",
+      "migrated_from": "Scheme_chatbot.TN_government.employment"
+    },
+    {
+      "_id": "dd58cb10875203cf101d723307f3fbb5",
+      "scheme_name": "TN Job Fair Initiative",
+      "benefits": "Financial assistance, skill training, and job placement support",
+      "category": "Employment",
+      "eligibility": {
+        "age": "18-60",
+        "income_below": "₹2 lakh",
+        "caste": "All",
+        "profession": "Unemployed/Job seekers"
+      },
+      "how_to_apply": "https://www.tnvelaivaaippu.gov.in/",
+      "language": "ta/en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://www.tnvelaivaaippu.gov.in/",
+      "required_documents": [
+        "Aadhaar Card",
+        "Educational Certificate",
+        "Income Certificate"
+      ],
+      "scraped_date": "2025-07-23T12:35:40.651000",
+      "source": "tnvelaivaaippu.gov.in",
+      "state": "Tamil Nadu",
+      "migration_date": "2025-07-23T14:17:48.017000",
+      "migrated_from": "Scheme_chatbot.TN_government.employment"
+    },
+    {
+      "_id": "4c33616f897e6e2ef86a46387295309c",
+      "scheme_name": "Tamil Nadu Career Guidance Program",
+      "benefits": "Financial assistance, skill training, and job placement support",
+      "category": "Employment",
+      "eligibility": {
+        "age": "18-60",
+        "income_below": "₹2 lakh",
+        "caste": "All",
+        "profession": "Unemployed/Job seekers"
+      },
+      "how_to_apply": "https://www.tnvelaivaaippu.gov.in/",
+      "language": "ta/en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://www.tnvelaivaaippu.gov.in/",
+      "required_documents": [
+        "Aadhaar Card",
+        "Educational Certificate",
+        "Income Certificate"
+      ],
+      "scraped_date": "2025-07-23T12:35:40.771000",
+      "source": "tnvelaivaaippu.gov.in",
+      "state": "Tamil Nadu",
+      "migration_date": "2025-07-23T14:17:48.017000",
+      "migrated_from": "Scheme_chatbot.TN_government.employment"
+    },
+    {
+      "_id": "48ecf5071d129f6b2a5185ceb690ece6",
+      "scheme_name": "TN Youth Employment Generation",
+      "benefits": "Financial assistance, skill training, and job placement support",
+      "category": "Employment",
+      "eligibility": {
+        "age": "18-60",
+        "income_below": "₹2 lakh",
+        "caste": "All",
+        "profession": "Unemployed/Job seekers"
+      },
+      "how_to_apply": "https://www.tnvelaivaaippu.gov.in/",
+      "language": "ta/en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://www.tnvelaivaaippu.gov.in/",
+      "required_documents": [
+        "Aadhaar Card",
+        "Educational Certificate",
+        "Income Certificate"
+      ],
+      "scraped_date": "2025-07-23T12:35:40.887000",
+      "source": "tnvelaivaaippu.gov.in",
+      "state": "Tamil Nadu",
+      "migration_date": "2025-07-23T14:17:48.017000",
+      "migrated_from": "Scheme_chatbot.TN_government.employment"
+    },
+    {
+      "_id": "177c7f2805c77e4f69f1a1900a1635a1",
+      "scheme_name": "Tamil Nadu Vocational Training Scheme",
+      "benefits": "Financial assistance, skill training, and job placement support",
+      "category": "Employment",
+      "eligibility": {
+        "age": "18-60",
+        "income_below": "₹2 lakh",
+        "caste": "All",
+        "profession": "Unemployed/Job seekers"
+      },
+      "how_to_apply": "https://www.tnvelaivaaippu.gov.in/",
+      "language": "ta/en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://www.tnvelaivaaippu.gov.in/",
+      "required_documents": [
+        "Aadhaar Card",
+        "Educational Certificate",
+        "Income Certificate"
+      ],
+      "scraped_date": "2025-07-23T12:35:40.996000",
+      "source": "tnvelaivaaippu.gov.in",
+      "state": "Tamil Nadu",
+      "migration_date": "2025-07-23T14:17:48.017000",
+      "migrated_from": "Scheme_chatbot.TN_government.employment"
+    },
+    {
+      "_id": "300cb12aa5c2b64673033622e3bc997d",
+      "scheme_name": "TN Employment Guarantee Program",
+      "benefits": "Financial assistance, skill training, and job placement support",
+      "category": "Employment",
+      "eligibility": {
+        "age": "18-60",
+        "income_below": "₹2 lakh",
+        "caste": "All",
+        "profession": "Unemployed/Job seekers"
+      },
+      "how_to_apply": "https://www.tnvelaivaaippu.gov.in/",
+      "language": "ta/en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://www.tnvelaivaaippu.gov.in/",
+      "required_documents": [
+        "Aadhaar Card",
+        "Educational Certificate",
+        "Income Certificate"
+      ],
+      "scraped_date": "2025-07-23T12:35:41.104000",
+      "source": "tnvelaivaaippu.gov.in",
+      "state": "Tamil Nadu",
+      "migration_date": "2025-07-23T14:17:48.017000",
+      "migrated_from": "Scheme_chatbot.TN_government.employment"
+    },
+    {
+      "_id": "6680bd634c39825661f01f7e66e0d248",
+      "scheme_name": "Tamil Nadu Self Employment Assistance",
+      "benefits": "Financial assistance, skill training, and job placement support",
+      "category": "Employment",
+      "eligibility": {
+        "age": "18-60",
+        "income_below": "₹2 lakh",
+        "caste": "All",
+        "profession": "Unemployed/Job seekers"
+      },
+      "how_to_apply": "https://www.tnvelaivaaippu.gov.in/",
+      "language": "ta/en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://www.tnvelaivaaippu.gov.in/",
+      "required_documents": [
+        "Aadhaar Card",
+        "Educational Certificate",
+        "Income Certificate"
+      ],
+      "scraped_date": "2025-07-23T12:35:41.217000",
+      "source": "tnvelaivaaippu.gov.in",
+      "state": "Tamil Nadu",
+      "migration_date": "2025-07-23T14:17:48.017000",
+      "migrated_from": "Scheme_chatbot.TN_government.employment"
+    },
+    {
+      "_id": "d15b53813ee7dd3d0322270544f9ed62",
+      "scheme_name": "Naan Mudhalvan Skill Development Program",
+      "benefits": "Free skill training, career guidance, and placement assistance",
+      "category": "Employment",
+      "eligibility": {
+        "age": "18-35",
+        "income_below": "₹5 lakh",
+        "caste": "All",
+        "profession": "Students/Job Seekers"
+      },
+      "how_to_apply": "https://www.tnskill.tn.gov.in/",
+      "language": "ta/en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://www.tnskill.tn.gov.in/",
+      "required_documents": [
+        "Aadhaar Card",
+        "Educational Marksheet",
+        "Community Certificate"
+      ],
+      "scraped_date": "2025-07-23T12:35:41.325000",
+      "source": "tnskill.tn.gov.in",
+      "state": "Tamil Nadu",
+      "migration_date": "2025-07-23T14:17:48.018000",
+      "migrated_from": "Scheme_chatbot.TN_government.employment"
+    },
+    {
+      "_id": "2226e868d538b1a61e9d7c47cc6dd347",
+      "scheme_name": "TN Skill Training Initiative",
+      "benefits": "Free skill training, career guidance, and placement assistance",
+      "category": "Employment",
+      "eligibility": {
+        "age": "18-35",
+        "income_below": "₹5 lakh",
+        "caste": "All",
+        "profession": "Students/Job Seekers"
+      },
+      "how_to_apply": "https://www.tnskill.tn.gov.in/",
+      "language": "ta/en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://www.tnskill.tn.gov.in/",
+      "required_documents": [
+        "Aadhaar Card",
+        "Educational Marksheet",
+        "Community Certificate"
+      ],
+      "scraped_date": "2025-07-23T12:35:41.440000",
+      "source": "tnskill.tn.gov.in",
+      "state": "Tamil Nadu",
+      "migration_date": "2025-07-23T14:17:48.018000",
+      "migrated_from": "Scheme_chatbot.TN_government.employment"
+    },
+    {
+      "_id": "198d92e6c53a19c052b9484222192529",
+      "scheme_name": "Tamil Nadu Entrepreneurship Development",
+      "benefits": "Free skill training, career guidance, and placement assistance",
+      "category": "Employment",
+      "eligibility": {
+        "age": "18-35",
+        "income_below": "₹5 lakh",
+        "caste": "All",
+        "profession": "Students/Job Seekers"
+      },
+      "how_to_apply": "https://www.tnskill.tn.gov.in/",
+      "language": "ta/en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://www.tnskill.tn.gov.in/",
+      "required_documents": [
+        "Aadhaar Card",
+        "Educational Marksheet",
+        "Community Certificate"
+      ],
+      "scraped_date": "2025-07-23T12:35:41.552000",
+      "source": "tnskill.tn.gov.in",
+      "state": "Tamil Nadu",
+      "migration_date": "2025-07-23T14:17:48.018000",
+      "migrated_from": "Scheme_chatbot.TN_government.employment"
+    },
+    {
+      "_id": "c071d20925767caa856062ea6a66d1b2",
+      "scheme_name": "TN Digital Skills Program",
+      "benefits": "Free skill training, career guidance, and placement assistance",
+      "category": "Employment",
+      "eligibility": {
+        "age": "18-35",
+        "income_below": "₹5 lakh",
+        "caste": "All",
+        "profession": "Students/Job Seekers"
+      },
+      "how_to_apply": "https://www.tnskill.tn.gov.in/",
+      "language": "ta/en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://www.tnskill.tn.gov.in/",
+      "required_documents": [
+        "Aadhaar Card",
+        "Educational Marksheet",
+        "Community Certificate"
+      ],
+      "scraped_date": "2025-07-23T12:35:41.661000",
+      "source": "tnskill.tn.gov.in",
+      "state": "Tamil Nadu",
+      "migration_date": "2025-07-23T14:17:48.018000",
+      "migrated_from": "Scheme_chatbot.TN_government.employment"
+    },
+    {
+      "_id": "ab341bdbec0278836ed406ae9968a659",
+      "scheme_name": "Tamil Nadu Industrial Training",
+      "benefits": "Free skill training, career guidance, and placement assistance",
+      "category": "Employment",
+      "eligibility": {
+        "age": "18-35",
+        "income_below": "₹5 lakh",
+        "caste": "All",
+        "profession": "Students/Job Seekers"
+      },
+      "how_to_apply": "https://www.tnskill.tn.gov.in/",
+      "language": "ta/en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://www.tnskill.tn.gov.in/",
+      "required_documents": [
+        "Aadhaar Card",
+        "Educational Marksheet",
+        "Community Certificate"
+      ],
+      "scraped_date": "2025-07-23T12:35:41.770000",
+      "source": "tnskill.tn.gov.in",
+      "state": "Tamil Nadu",
+      "migration_date": "2025-07-23T14:17:48.018000",
+      "migrated_from": "Scheme_chatbot.TN_government.employment"
+    },
+    {
+      "_id": "73a57c77a2d0c3a84c1c2b1561c8ebed",
+      "scheme_name": "TN Women Skill Development",
+      "benefits": "Free skill training, career guidance, and placement assistance",
+      "category": "Employment",
+      "eligibility": {
+        "age": "18-35",
+        "income_below": "₹5 lakh",
+        "caste": "All",
+        "profession": "Students/Job Seekers"
+      },
+      "how_to_apply": "https://www.tnskill.tn.gov.in/",
+      "language": "ta/en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://www.tnskill.tn.gov.in/",
+      "required_documents": [
+        "Aadhaar Card",
+        "Educational Marksheet",
+        "Community Certificate"
+      ],
+      "scraped_date": "2025-07-23T12:35:41.921000",
+      "source": "tnskill.tn.gov.in",
+      "state": "Tamil Nadu",
+      "migration_date": "2025-07-23T14:17:48.018000",
+      "migrated_from": "Scheme_chatbot.TN_government.employment"
+    },
+    {
+      "_id": "b95bfc0de50960a1fb98ce3466b8b9ba",
+      "scheme_name": "Tamil Nadu Youth Skill Enhancement",
+      "benefits": "Free skill training, career guidance, and placement assistance",
+      "category": "Employment",
+      "eligibility": {
+        "age": "18-35",
+        "income_below": "₹5 lakh",
+        "caste": "All",
+        "profession": "Students/Job Seekers"
+      },
+      "how_to_apply": "https://www.tnskill.tn.gov.in/",
+      "language": "ta/en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://www.tnskill.tn.gov.in/",
+      "required_documents": [
+        "Aadhaar Card",
+        "Educational Marksheet",
+        "Community Certificate"
+      ],
+      "scraped_date": "2025-07-23T12:35:42.062000",
+      "source": "tnskill.tn.gov.in",
+      "state": "Tamil Nadu",
+      "migration_date": "2025-07-23T14:17:48.018000",
+      "migrated_from": "Scheme_chatbot.TN_government.employment"
+    },
+    {
+      "_id": "b31b2eb2851ad27dfe891e979412d2f4",
+      "scheme_name": "TN Technical Education Program",
+      "benefits": "Free skill training, career guidance, and placement assistance",
+      "category": "Employment",
+      "eligibility": {
+        "age": "18-35",
+        "income_below": "₹5 lakh",
+        "caste": "All",
+        "profession": "Students/Job Seekers"
+      },
+      "how_to_apply": "https://www.tnskill.tn.gov.in/",
+      "language": "ta/en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://www.tnskill.tn.gov.in/",
+      "required_documents": [
+        "Aadhaar Card",
+        "Educational Marksheet",
+        "Community Certificate"
+      ],
+      "scraped_date": "2025-07-23T12:35:42.177000",
+      "source": "tnskill.tn.gov.in",
+      "state": "Tamil Nadu",
+      "migration_date": "2025-07-23T14:17:48.018000",
+      "migrated_from": "Scheme_chatbot.TN_government.employment"
+    },
+    {
+      "_id": "a696daf3d47ed3dc0c4c78c49f1e82a7",
+      "scheme_name": "Tamil Nadu Professional Skills Training",
+      "benefits": "Free skill training, career guidance, and placement assistance",
+      "category": "Employment",
+      "eligibility": {
+        "age": "18-35",
+        "income_below": "₹5 lakh",
+        "caste": "All",
+        "profession": "Students/Job Seekers"
+      },
+      "how_to_apply": "https://www.tnskill.tn.gov.in/",
+      "language": "ta/en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://www.tnskill.tn.gov.in/",
+      "required_documents": [
+        "Aadhaar Card",
+        "Educational Marksheet",
+        "Community Certificate"
+      ],
+      "scraped_date": "2025-07-23T12:35:42.280000",
+      "source": "tnskill.tn.gov.in",
+      "state": "Tamil Nadu",
+      "migration_date": "2025-07-23T14:17:48.018000",
+      "migrated_from": "Scheme_chatbot.TN_government.employment"
+    },
+    {
+      "_id": "3badee4b3c75f0caea8ee0130ebf71a0",
+      "scheme_name": "Tamil Nadu Mega Skill Development Initiative",
+      "benefits": "Large-scale skill training across multiple sectors",
+      "category": "Employment",
+      "eligibility": {
+        "age": "18-45",
+        "education": "Class 8+",
+        "residence": "Tamil Nadu"
+      },
+      "how_to_apply": "Apply through Tamil Nadu government portal",
+      "language": "ta/en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://tn.gov.in",
+      "required_documents": [
+        "Educational Certificate",
+        "Aadhaar Card",
+        "Residence Proof"
+      ],
+      "scraped_date": "2025-07-23T12:35:44.895000",
+      "source": "Government of Tamil Nadu",
+      "state": "Tamil Nadu",
+      "migration_date": "2025-07-23T14:17:48.018000",
+      "migrated_from": "Scheme_chatbot.TN_government.employment"
+    },
+    {
+      "_id": "d3924223aec86a9530631caa4af63f10",
+      "scheme_name": "Dravidian Model Employment Guarantee Program",
+      "benefits": "Employment guarantee for 200 days per year",
+      "category": "Employment",
+      "eligibility": {
+        "age": "18-65",
+        "work": "Manual labour",
+        "rural": "Rural areas"
+      },
+      "how_to_apply": "Apply through Tamil Nadu government portal",
+      "language": "ta/en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://tn.gov.in",
+      "required_documents": [
+        "Job Card",
+        "Bank Account",
+        "Aadhaar Card"
+      ],
+      "scraped_date": "2025-07-23T12:35:45",
+      "source": "Government of Tamil Nadu",
+      "state": "Tamil Nadu",
+      "migration_date": "2025-07-23T14:17:48.018000",
+      "migrated_from": "Scheme_chatbot.TN_government.employment"
+    },
+    {
+      "_id": "81f461a04c2d9c21b47d75001bf501ba",
+      "scheme_name": "Tamil Nadu Industrial Workers Welfare Employment",
+      "benefits": "Employment and welfare for industrial workers",
+      "category": "Employment",
+      "eligibility": {
+        "age": "18-58",
+        "work": "Industrial employment",
+        "registration": "Labour card"
+      },
+      "how_to_apply": "Apply through Tamil Nadu government portal",
+      "language": "ta/en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://tn.gov.in",
+      "required_documents": [
+        "Labour Card",
+        "Factory Employment",
+        "Welfare Fund"
+      ],
+      "scraped_date": "2025-07-23T12:35:45.107000",
+      "source": "Government of Tamil Nadu",
+      "state": "Tamil Nadu",
+      "migration_date": "2025-07-23T14:17:48.018000",
+      "migrated_from": "Scheme_chatbot.TN_government.employment"
+    },
+    {
+      "_id": "47c690cad9d8d9f22b0b632685d06354",
+      "scheme_name": "TN Women Entrepreneurs Development Mission",
+      "benefits": "Support for women-led enterprises and employment",
+      "category": "Employment",
+      "eligibility": {
+        "age": "21-55",
+        "gender": "Female",
+        "business": "Entrepreneurial interest"
+      },
+      "how_to_apply": "Apply through Tamil Nadu government portal",
+      "language": "ta/en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://tn.gov.in",
+      "required_documents": [
+        "Business Plan",
+        "Women Certificate",
+        "Investment Proof"
+      ],
+      "scraped_date": "2025-07-23T12:35:45.211000",
+      "source": "Government of Tamil Nadu",
+      "state": "Tamil Nadu",
+      "migration_date": "2025-07-23T14:17:48.018000",
+      "migrated_from": "Scheme_chatbot.TN_government.employment"
+    },
+    {
+      "_id": "6924f06cd85f976de9dc45b72afa22b0",
+      "scheme_name": "Tamil Nadu Coastal Fishermen Employment Security",
+      "benefits": "Employment security for coastal fishing communities",
+      "category": "Employment",
+      "eligibility": {
+        "age": "18-60",
+        "profession": "Fishermen",
+        "location": "Coastal areas"
+      },
+      "how_to_apply": "Apply through Tamil Nadu government portal",
+      "language": "ta/en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://tn.gov.in",
+      "required_documents": [
+        "Fishermen Card",
+        "Coastal Residence",
+        "Boat Registration"
+      ],
+      "scraped_date": "2025-07-23T12:35:45.330000",
+      "source": "Government of Tamil Nadu",
+      "state": "Tamil Nadu",
+      "migration_date": "2025-07-23T14:17:48.018000",
+      "migrated_from": "Scheme_chatbot.TN_government.employment"
+    },
+    {
+      "_id": "e884f1baa717f0680d30768d87019340",
+      "scheme_name": "TN Agricultural Labourers Employment Enhancement",
+      "benefits": "Enhanced employment opportunities for agricultural workers",
+      "category": "Employment",
+      "eligibility": {
+        "age": "18-65",
+        "work": "Agricultural labour",
+        "rural": "Agricultural areas"
+      },
+      "how_to_apply": "Apply through Tamil Nadu government portal",
+      "language": "ta/en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://tn.gov.in",
+      "required_documents": [
+        "Agricultural Worker Card",
+        "Land Owner Certificate",
+        "Work History"
+      ],
+      "scraped_date": "2025-07-23T12:35:45.444000",
+      "source": "Government of Tamil Nadu",
+      "state": "Tamil Nadu",
+      "migration_date": "2025-07-23T14:17:48.018000",
+      "migrated_from": "Scheme_chatbot.TN_government.employment"
+    },
+    {
+      "_id": "3c2f01a4a7b02247aa8d56b71eae18f4",
+      "scheme_name": "Tamil Nadu Handloom Weavers Employment Revival",
+      "benefits": "Revival and modernization of handloom employment",
+      "category": "Employment",
+      "eligibility": {
+        "age": "18-65",
+        "skill": "Weaving",
+        "tradition": "Handloom families"
+      },
+      "how_to_apply": "Apply through Tamil Nadu government portal",
+      "language": "ta/en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://tn.gov.in",
+      "required_documents": [
+        "Weaver Certificate",
+        "Traditional Skills",
+        "Loom Ownership"
+      ],
+      "scraped_date": "2025-07-23T12:35:45.589000",
+      "source": "Government of Tamil Nadu",
+      "state": "Tamil Nadu",
+      "migration_date": "2025-07-23T14:17:48.018000",
+      "migrated_from": "Scheme_chatbot.TN_government.employment"
+    },
+    {
+      "_id": "92303da6c555213f27c15f233b2f807e",
+      "scheme_name": "TN IT Sector Employment Acceleration Program",
+      "benefits": "Acceleration of employment in IT and software sector",
+      "category": "Employment",
+      "eligibility": {
+        "age": "21-35",
+        "education": "Technical degree",
+        "skills": "Programming"
+      },
+      "how_to_apply": "Apply through Tamil Nadu government portal",
+      "language": "ta/en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://tn.gov.in",
+      "required_documents": [
+        "Technical Degree",
+        "Programming Certificate",
+        "Portfolio"
+      ],
+      "scraped_date": "2025-07-23T12:35:45.712000",
+      "source": "Government of Tamil Nadu",
+      "state": "Tamil Nadu",
+      "migration_date": "2025-07-23T14:17:48.018000",
+      "migrated_from": "Scheme_chatbot.TN_government.employment"
+    },
+    {
+      "_id": "63fc6caf0076309127ca3c574148410d",
+      "scheme_name": "Tamil Nadu Traditional Arts Employment Program",
+      "benefits": "Employment in traditional arts and cultural sectors",
+      "category": "Employment",
+      "eligibility": {
+        "age": "18-60",
+        "skill": "Traditional arts",
+        "cultural": "Cultural background"
+      },
+      "how_to_apply": "Apply through Tamil Nadu government portal",
+      "language": "ta/en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://tn.gov.in",
+      "required_documents": [
+        "Art Certification",
+        "Cultural Background",
+        "Performance History"
+      ],
+      "scraped_date": "2025-07-23T12:35:45.825000",
+      "source": "Government of Tamil Nadu",
+      "state": "Tamil Nadu",
+      "migration_date": "2025-07-23T14:17:48.018000",
+      "migrated_from": "Scheme_chatbot.TN_government.employment"
+    },
+    {
+      "_id": "8adccd6882926bbc388f053f01d55582",
+      "scheme_name": "TN Rural Tourism Employment Development",
+      "benefits": "Employment development through rural tourism",
+      "category": "Employment",
+      "eligibility": {
+        "age": "21-50",
+        "location": "Rural/Tourist areas",
+        "hospitality": "Service orientation"
+      },
+      "how_to_apply": "Apply through Tamil Nadu government portal",
+      "language": "ta/en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://tn.gov.in",
+      "required_documents": [
+        "Tourism Training",
+        "Local Residence",
+        "Service Attitude"
+      ],
+      "scraped_date": "2025-07-23T12:35:45.945000",
+      "source": "Government of Tamil Nadu",
+      "state": "Tamil Nadu",
+      "migration_date": "2025-07-23T14:17:48.018000",
+      "migrated_from": "Scheme_chatbot.TN_government.employment"
+    },
+    {
+      "_id": "e12c45a8803998890d32548a553f4ed3",
+      "scheme_name": "Tamil Nadu Cooperative Employment Enhancement",
+      "benefits": "Employment through cooperative sector development",
+      "category": "Employment",
+      "eligibility": {
+        "age": "18-60",
+        "membership": "Cooperative member",
+        "collective": "Group work"
+      },
+      "how_to_apply": "Apply through Tamil Nadu government portal",
+      "language": "ta/en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://tn.gov.in",
+      "required_documents": [
+        "Cooperative Membership",
+        "Group Certificate",
+        "Collective Commitment"
+      ],
+      "scraped_date": "2025-07-23T12:35:46.055000",
+      "source": "Government of Tamil Nadu",
+      "state": "Tamil Nadu",
+      "migration_date": "2025-07-23T14:17:48.018000",
+      "migrated_from": "Scheme_chatbot.TN_government.employment"
+    },
+    {
+      "_id": "6725ffe64f04b241054bf6c6ee644560",
+      "scheme_name": "TN Organic Farming Employment Initiative",
+      "benefits": "Employment in organic farming and certification",
+      "category": "Employment",
+      "eligibility": {
+        "age": "21-55",
+        "farming": "Agricultural interest",
+        "organic": "Organic methods"
+      },
+      "how_to_apply": "Apply through Tamil Nadu government portal",
+      "language": "ta/en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://tn.gov.in",
+      "required_documents": [
+        "Organic Training",
+        "Farming Experience",
+        "Certification Process"
+      ],
+      "scraped_date": "2025-07-23T12:35:46.177000",
+      "source": "Government of Tamil Nadu",
+      "state": "Tamil Nadu",
+      "migration_date": "2025-07-23T14:17:48.018000",
+      "migrated_from": "Scheme_chatbot.TN_government.employment"
+    },
+    {
+      "_id": "4d2d1003eb86f5312c0507e5b5dde02f",
+      "scheme_name": "Tamil Nadu Textile Hub Employment Program",
+      "benefits": "Employment in textile manufacturing and design",
+      "category": "Employment",
+      "eligibility": {
+        "age": "18-45",
+        "skills": "Textile skills",
+        "industrial": "Manufacturing interest"
+      },
+      "how_to_apply": "Apply through Tamil Nadu government portal",
+      "language": "ta/en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://tn.gov.in",
+      "required_documents": [
+        "Textile Training",
+        "Skill Certificate",
+        "Industrial Experience"
+      ],
+      "scraped_date": "2025-07-23T12:35:46.296000",
+      "source": "Government of Tamil Nadu",
+      "state": "Tamil Nadu",
+      "migration_date": "2025-07-23T14:17:48.018000",
+      "migrated_from": "Scheme_chatbot.TN_government.employment"
+    },
+    {
+      "_id": "1698a74b0398dbd86c06b8e7c5a25573",
+      "scheme_name": "TN Renewable Energy Employment Mission",
+      "benefits": "Employment in solar, wind and renewable energy projects",
+      "category": "Employment",
+      "eligibility": {
+        "age": "21-45",
+        "technical": "Technical background",
+        "renewable": "Green energy"
+      },
+      "how_to_apply": "Apply through Tamil Nadu government portal",
+      "language": "ta/en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://tn.gov.in",
+      "required_documents": [
+        "Technical Qualification",
+        "Renewable Training",
+        "Project Experience"
+      ],
+      "scraped_date": "2025-07-23T12:35:46.417000",
+      "source": "Government of Tamil Nadu",
+      "state": "Tamil Nadu",
+      "migration_date": "2025-07-23T14:17:48.018000",
+      "migrated_from": "Scheme_chatbot.TN_government.employment"
+    },
+    {
+      "_id": "cdb0caf920da62f465cf177da21825d8",
+      "scheme_name": "Tamil Nadu Port and Maritime Employment",
+      "benefits": "Employment in ports and maritime industries",
+      "category": "Employment",
+      "eligibility": {
+        "age": "21-50",
+        "maritime": "Maritime interest",
+        "coastal": "Port areas"
+      },
+      "how_to_apply": "Apply through Tamil Nadu government portal",
+      "language": "ta/en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://tn.gov.in",
+      "required_documents": [
+        "Maritime Training",
+        "Port Access",
+        "Marine Certificate"
+      ],
+      "scraped_date": "2025-07-23T12:35:46.536000",
+      "source": "Government of Tamil Nadu",
+      "state": "Tamil Nadu",
+      "migration_date": "2025-07-23T14:17:48.018000",
+      "migrated_from": "Scheme_chatbot.TN_government.employment"
+    },
+    {
+      "_id": "0ca3de7da927e633cd899dbdf83fd768",
+      "scheme_name": "Tamil Nadu E-Governance Employment Initiative",
+      "benefits": "Employment in state e-governance projects",
+      "category": "Employment",
+      "eligibility": {
+        "age": "21-40",
+        "education": "IT/Computer Science",
+        "tamil": "Tamil language"
+      },
+      "how_to_apply": "Apply through Tamil Nadu government portal",
+      "language": "ta/en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://tn.gov.in",
+      "required_documents": [
+        "IT Degree",
+        "Tamil Proficiency",
+        "Computer Certificate"
+      ],
+      "scraped_date": "2025-07-23T12:38:37.521000",
+      "source": "Government of Tamil Nadu - Final Batch",
+      "state": "Tamil Nadu",
+      "migration_date": "2025-07-23T14:17:48.018000",
+      "migrated_from": "Scheme_chatbot.TN_government.employment"
+    },
+    {
+      "_id": "8487134b6b11aeb4e585150f0bb75b73",
+      "scheme_name": "TN Heritage Tourism Employment Program",
+      "benefits": "Employment in heritage tourism and cultural sites",
+      "category": "Employment",
+      "eligibility": {
+        "age": "20-50",
+        "cultural": "Cultural knowledge",
+        "tourism": "Tourism interest"
+      },
+      "how_to_apply": "Apply through Tamil Nadu government portal",
+      "language": "ta/en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://tn.gov.in",
+      "required_documents": [
+        "Cultural Certificate",
+        "Tourism Training",
+        "Heritage Knowledge"
+      ],
+      "scraped_date": "2025-07-23T12:38:37.634000",
+      "source": "Government of Tamil Nadu - Final Batch",
+      "state": "Tamil Nadu",
+      "migration_date": "2025-07-23T14:17:48.018000",
+      "migrated_from": "Scheme_chatbot.TN_government.employment"
+    },
+    {
+      "_id": "bc0e7c6ecc074c43e278ade9cc625ff4",
+      "scheme_name": "Tamil Nadu River Linking Employment",
+      "benefits": "Employment in river linking and water management projects",
+      "category": "Employment",
+      "eligibility": {
+        "age": "21-50",
+        "education": "Civil/Water Engineering",
+        "water": "Water management"
+      },
+      "how_to_apply": "Apply through Tamil Nadu government portal",
+      "language": "ta/en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://tn.gov.in",
+      "required_documents": [
+        "Engineering Degree",
+        "Water Certificate",
+        "Project Experience"
+      ],
+      "scraped_date": "2025-07-23T12:38:37.747000",
+      "source": "Government of Tamil Nadu - Final Batch",
+      "state": "Tamil Nadu",
+      "migration_date": "2025-07-23T14:17:48.018000",
+      "migrated_from": "Scheme_chatbot.TN_government.employment"
+    },
+    {
+      "_id": "ed1f7b82c82131da99c24caa213fe0f7",
+      "scheme_name": "TN Solar Park Employment Initiative",
+      "benefits": "Employment in solar park development and maintenance",
+      "category": "Employment",
+      "eligibility": {
+        "age": "20-45",
+        "technical": "Technical skills",
+        "solar": "Solar technology"
+      },
+      "how_to_apply": "Apply through Tamil Nadu government portal",
+      "language": "ta/en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://tn.gov.in",
+      "required_documents": [
+        "Technical Certificate",
+        "Solar Training",
+        "Electrical Skills"
+      ],
+      "scraped_date": "2025-07-23T12:38:37.890000",
+      "source": "Government of Tamil Nadu - Final Batch",
+      "state": "Tamil Nadu",
+      "migration_date": "2025-07-23T14:17:48.018000",
+      "migrated_from": "Scheme_chatbot.TN_government.employment"
+    },
+    {
+      "_id": "3dcb9659c9dcb95bc3ddb4de40982fb8",
+      "scheme_name": "Tamil Nadu Biotechnology Employment Hub",
+      "benefits": "Employment in biotechnology research and development",
+      "category": "Employment",
+      "eligibility": {
+        "age": "22-45",
+        "education": "Biotechnology",
+        "research": "Research aptitude"
+      },
+      "how_to_apply": "Apply through Tamil Nadu government portal",
+      "language": "ta/en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://tn.gov.in",
+      "required_documents": [
+        "Biotech Degree",
+        "Research Experience",
+        "Lab Skills"
+      ],
+      "scraped_date": "2025-07-23T12:38:38.014000",
+      "source": "Government of Tamil Nadu - Final Batch",
+      "state": "Tamil Nadu",
+      "migration_date": "2025-07-23T14:17:48.018000",
+      "migrated_from": "Scheme_chatbot.TN_government.employment"
+    },
+    {
+      "_id": "01b25d3caf400e9224fb525e3adeaaf6",
+      "scheme_name": "TN Aerospace Employment Corridor",
+      "benefits": "Employment in aerospace manufacturing and services",
+      "category": "Employment",
+      "eligibility": {
+        "age": "22-50",
+        "education": "Aerospace Engineering",
+        "manufacturing": "Aerospace industry"
+      },
+      "how_to_apply": "Apply through Tamil Nadu government portal",
+      "language": "ta/en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://tn.gov.in",
+      "required_documents": [
+        "Aerospace Degree",
+        "Manufacturing Experience",
+        "Technical Skills"
+      ],
+      "scraped_date": "2025-07-23T12:38:38.130000",
+      "source": "Government of Tamil Nadu - Final Batch",
+      "state": "Tamil Nadu",
+      "migration_date": "2025-07-23T14:17:48.018000",
+      "migrated_from": "Scheme_chatbot.TN_government.employment"
+    },
+    {
+      "_id": "4be95e096888b4a01ce7cde25320b690",
+      "scheme_name": "Tamil Nadu Film City Employment",
+      "benefits": "Employment in film production and entertainment industry",
+      "category": "Employment",
+      "eligibility": {
+        "age": "18-50",
+        "creative": "Creative talents",
+        "film": "Film industry interest"
+      },
+      "how_to_apply": "Apply through Tamil Nadu government portal",
+      "language": "ta/en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://tn.gov.in",
+      "required_documents": [
+        "Creative Portfolio",
+        "Film Training",
+        "Entertainment Skills"
+      ],
+      "scraped_date": "2025-07-23T12:38:38.236000",
+      "source": "Government of Tamil Nadu - Final Batch",
+      "state": "Tamil Nadu",
+      "migration_date": "2025-07-23T14:17:48.018000",
+      "migrated_from": "Scheme_chatbot.TN_government.employment"
+    },
+    {
+      "_id": "3d1e7773e84bb924907cb54c9eb5ff7d",
+      "scheme_name": "TN Leather Industry Employment Revival",
+      "benefits": "Revival and modernization of leather industry employment",
+      "category": "Employment",
+      "eligibility": {
+        "age": "18-55",
+        "leather": "Leather industry",
+        "traditional": "Traditional skills"
+      },
+      "how_to_apply": "Apply through Tamil Nadu government portal",
+      "language": "ta/en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://tn.gov.in",
+      "required_documents": [
+        "Industry Experience",
+        "Skill Certificate",
+        "Quality Training"
+      ],
+      "scraped_date": "2025-07-23T12:38:38.356000",
+      "source": "Government of Tamil Nadu - Final Batch",
+      "state": "Tamil Nadu",
+      "migration_date": "2025-07-23T14:17:48.018000",
+      "migrated_from": "Scheme_chatbot.TN_government.employment"
+    },
+    {
+      "_id": "97bbce7f304da990afa40132fa9654e8",
+      "scheme_name": "Tamil Nadu Port City Employment",
+      "benefits": "Employment in port city development and maritime services",
+      "category": "Employment",
+      "eligibility": {
+        "age": "21-50",
+        "maritime": "Maritime sector",
+        "coastal": "Coastal areas"
+      },
+      "how_to_apply": "Apply through Tamil Nadu government portal",
+      "language": "ta/en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://tn.gov.in",
+      "required_documents": [
+        "Maritime Certificate",
+        "Port Training",
+        "Coastal Residence"
+      ],
+      "scraped_date": "2025-07-23T12:38:38.475000",
+      "source": "Government of Tamil Nadu - Final Batch",
+      "state": "Tamil Nadu",
+      "migration_date": "2025-07-23T14:17:48.018000",
+      "migrated_from": "Scheme_chatbot.TN_government.employment"
+    },
+    {
+      "_id": "088bdc4e5fd7e7f01761e91e1d53ab2e",
+      "scheme_name": "TN Traditional Craft Employment Program",
+      "benefits": "Employment in traditional crafts and artisan work",
+      "category": "Employment",
+      "eligibility": {
+        "age": "18-65",
+        "craft": "Traditional crafts",
+        "artisan": "Artisan skills"
+      },
+      "how_to_apply": "Apply through Tamil Nadu government portal",
+      "language": "ta/en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://tn.gov.in",
+      "required_documents": [
+        "Craft Certificate",
+        "Artisan Skills",
+        "Traditional Knowledge"
+      ],
+      "scraped_date": "2025-07-23T12:38:38.591000",
+      "source": "Government of Tamil Nadu - Final Batch",
+      "state": "Tamil Nadu",
+      "migration_date": "2025-07-23T14:17:48.018000",
+      "migrated_from": "Scheme_chatbot.TN_government.employment"
+    },
+    {
+      "_id": "5e60cc826f7beadfb31b618d0941f5d8",
+      "scheme_name": "Tamil Nadu Medical Device Employment",
+      "benefits": "Employment in medical device manufacturing",
+      "category": "Employment",
+      "eligibility": {
+        "age": "21-45",
+        "education": "Biomedical Engineering",
+        "medical": "Medical devices"
+      },
+      "how_to_apply": "Apply through Tamil Nadu government portal",
+      "language": "ta/en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://tn.gov.in",
+      "required_documents": [
+        "Biomedical Degree",
+        "Device Training",
+        "Manufacturing Skills"
+      ],
+      "scraped_date": "2025-07-23T12:38:38.716000",
+      "source": "Government of Tamil Nadu - Final Batch",
+      "state": "Tamil Nadu",
+      "migration_date": "2025-07-23T14:17:48.018000",
+      "migrated_from": "Scheme_chatbot.TN_government.employment"
+    },
+    {
+      "_id": "2aaa3ad8e964781feea92edf80706162",
+      "scheme_name": "TN Smart Village Employment Mission",
+      "benefits": "Employment in smart village development",
+      "category": "Employment",
+      "eligibility": {
+        "age": "20-45",
+        "rural": "Rural development",
+        "technology": "Village technology"
+      },
+      "how_to_apply": "Apply through Tamil Nadu government portal",
+      "language": "ta/en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://tn.gov.in",
+      "required_documents": [
+        "Rural Certificate",
+        "Technology Training",
+        "Development Skills"
+      ],
+      "scraped_date": "2025-07-23T12:38:39.024000",
+      "source": "Government of Tamil Nadu - Final Batch",
+      "state": "Tamil Nadu",
+      "migration_date": "2025-07-23T14:17:48.018000",
+      "migrated_from": "Scheme_chatbot.TN_government.employment"
+    },
+    {
+      "_id": "87e070910fa2b3c63e06ab58c8a6afe0",
+      "scheme_name": "Tamil Nadu Aquaculture Employment Expansion",
+      "benefits": "Expansion of employment in aquaculture sector",
+      "category": "Employment",
+      "eligibility": {
+        "age": "18-55",
+        "aquaculture": "Fish farming",
+        "water": "Water bodies access"
+      },
+      "how_to_apply": "Apply through Tamil Nadu government portal",
+      "language": "ta/en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://tn.gov.in",
+      "required_documents": [
+        "Aquaculture Training",
+        "Water Rights",
+        "Farming Certificate"
+      ],
+      "scraped_date": "2025-07-23T12:38:39.131000",
+      "source": "Government of Tamil Nadu - Final Batch",
+      "state": "Tamil Nadu",
+      "migration_date": "2025-07-23T14:17:48.018000",
+      "migrated_from": "Scheme_chatbot.TN_government.employment"
+    },
+    {
+      "_id": "4dc01b593aeea94f23a30b2c83dcac65",
+      "scheme_name": "TN Cultural Festival Employment",
+      "benefits": "Employment in cultural festivals and events",
+      "category": "Employment",
+      "eligibility": {
+        "age": "18-50",
+        "cultural": "Cultural activities",
+        "event": "Event management"
+      },
+      "how_to_apply": "Apply through Tamil Nadu government portal",
+      "language": "ta/en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://tn.gov.in",
+      "required_documents": [
+        "Cultural Certificate",
+        "Event Skills",
+        "Festival Experience"
+      ],
+      "scraped_date": "2025-07-23T12:38:39.267000",
+      "source": "Government of Tamil Nadu - Final Batch",
+      "state": "Tamil Nadu",
+      "migration_date": "2025-07-23T14:17:48.018000",
+      "migrated_from": "Scheme_chatbot.TN_government.employment"
+    },
+    {
+      "_id": "3ce51e402656c0b8127806e9028c59f4",
+      "scheme_name": "Tamil Nadu Spice Processing Employment",
+      "benefits": "Employment in spice processing and export",
+      "category": "Employment",
+      "eligibility": {
+        "age": "18-50",
+        "processing": "Food processing",
+        "spice": "Spice knowledge"
+      },
+      "how_to_apply": "Apply through Tamil Nadu government portal",
+      "language": "ta/en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://tn.gov.in",
+      "required_documents": [
+        "Processing Certificate",
+        "Food Safety",
+        "Spice Training"
+      ],
+      "scraped_date": "2025-07-23T12:38:39.371000",
+      "source": "Government of Tamil Nadu - Final Batch",
+      "state": "Tamil Nadu",
+      "migration_date": "2025-07-23T14:17:48.018000",
+      "migrated_from": "Scheme_chatbot.TN_government.employment"
+    },
+    {
+      "_id": "50013065283c1500f8315295b9b2941e",
+      "scheme_name": "TN Digital Library Employment",
+      "benefits": "Employment in digital library and information services",
+      "category": "Employment",
+      "eligibility": {
+        "age": "22-50",
+        "education": "Library Science",
+        "digital": "Digital systems"
+      },
+      "how_to_apply": "Apply through Tamil Nadu government portal",
+      "language": "ta/en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://tn.gov.in",
+      "required_documents": [
+        "Library Degree",
+        "Digital Certificate",
+        "Information Skills"
+      ],
+      "scraped_date": "2025-07-23T12:38:39.484000",
+      "source": "Government of Tamil Nadu - Final Batch",
+      "state": "Tamil Nadu",
+      "migration_date": "2025-07-23T14:17:48.018000",
+      "migrated_from": "Scheme_chatbot.TN_government.employment"
+    },
+    {
+      "_id": "9267c530fc8a0a894c6a77bdebe16859",
+      "scheme_name": "Tamil Nadu Waste Management Employment",
+      "benefits": "Employment in comprehensive waste management",
+      "category": "Employment",
+      "eligibility": {
+        "age": "18-50",
+        "environment": "Environmental concern",
+        "waste": "Waste management"
+      },
+      "how_to_apply": "Apply through Tamil Nadu government portal",
+      "language": "ta/en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://tn.gov.in",
+      "required_documents": [
+        "Environmental Training",
+        "Waste Certificate",
+        "Health Clearance"
+      ],
+      "scraped_date": "2025-07-23T12:38:39.596000",
+      "source": "Government of Tamil Nadu - Final Batch",
+      "state": "Tamil Nadu",
+      "migration_date": "2025-07-23T14:17:48.018000",
+      "migrated_from": "Scheme_chatbot.TN_government.employment"
+    },
+    {
+      "_id": "51bc0dcf9b07c154f08c9b8af7eed63d",
+      "scheme_name": "TN Traditional Music Employment Program",
+      "benefits": "Employment in traditional music and performing arts",
+      "category": "Employment",
+      "eligibility": {
+        "age": "16-60",
+        "music": "Musical talent",
+        "traditional": "Traditional music"
+      },
+      "how_to_apply": "Apply through Tamil Nadu government portal",
+      "language": "ta/en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://tn.gov.in",
+      "required_documents": [
+        "Music Certificate",
+        "Performance Experience",
+        "Traditional Training"
+      ],
+      "scraped_date": "2025-07-23T12:38:39.733000",
+      "source": "Government of Tamil Nadu - Final Batch",
+      "state": "Tamil Nadu",
+      "migration_date": "2025-07-23T14:17:48.018000",
+      "migrated_from": "Scheme_chatbot.TN_government.employment"
+    },
+    {
+      "_id": "02377c5de145c87e7bca51757494b00c",
+      "scheme_name": "Tamil Nadu Food Park Employment",
+      "benefits": "Employment in food parks and processing units",
+      "category": "Employment",
+      "eligibility": {
+        "age": "18-45",
+        "food": "Food processing",
+        "quality": "Quality control"
+      },
+      "how_to_apply": "Apply through Tamil Nadu government portal",
+      "language": "ta/en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://tn.gov.in",
+      "required_documents": [
+        "Food Certificate",
+        "Processing Training",
+        "Quality Skills"
+      ],
+      "scraped_date": "2025-07-23T12:38:39.871000",
+      "source": "Government of Tamil Nadu - Final Batch",
+      "state": "Tamil Nadu",
+      "migration_date": "2025-07-23T14:17:48.018000",
+      "migrated_from": "Scheme_chatbot.TN_government.employment"
+    },
+    {
+      "_id": "a44fe820ac0c3bea3938322cdd59c7c6",
+      "scheme_name": "TN Green Building Employment Initiative",
+      "benefits": "Employment in green building and sustainable construction",
+      "category": "Employment",
+      "eligibility": {
+        "age": "21-50",
+        "construction": "Construction industry",
+        "green": "Green building"
+      },
+      "how_to_apply": "Apply through Tamil Nadu government portal",
+      "language": "ta/en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://tn.gov.in",
+      "required_documents": [
+        "Construction Certificate",
+        "Green Building Training",
+        "Sustainable Skills"
+      ],
+      "scraped_date": "2025-07-23T12:38:40.010000",
+      "source": "Government of Tamil Nadu - Final Batch",
+      "state": "Tamil Nadu",
+      "migration_date": "2025-07-23T14:17:48.018000",
+      "migrated_from": "Scheme_chatbot.TN_government.employment"
+    },
+    {
+      "_id": "751b11b60a310d06293eea9747d2d10a",
+      "scheme_name": "Tamil Nadu Sports Academy Employment",
+      "benefits": "Employment in sports academies and training centers",
+      "category": "Employment",
+      "eligibility": {
+        "age": "18-45",
+        "sports": "Sports background",
+        "coaching": "Coaching skills"
+      },
+      "how_to_apply": "Apply through Tamil Nadu government portal",
+      "language": "ta/en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://tn.gov.in",
+      "required_documents": [
+        "Sports Certificate",
+        "Coaching License",
+        "Athletic Background"
+      ],
+      "scraped_date": "2025-07-23T12:38:40.126000",
+      "source": "Government of Tamil Nadu - Final Batch",
+      "state": "Tamil Nadu",
+      "migration_date": "2025-07-23T14:17:48.018000",
+      "migrated_from": "Scheme_chatbot.TN_government.employment"
+    },
+    {
+      "_id": "d14d48bb5bf3ae2405480e52ca555f3f",
+      "scheme_name": "TN Medicinal Plant Employment Program",
+      "benefits": "Employment in medicinal plant cultivation and processing",
+      "category": "Employment",
+      "eligibility": {
+        "age": "18-55",
+        "agriculture": "Agricultural background",
+        "medicinal": "Medicinal plants"
+      },
+      "how_to_apply": "Apply through Tamil Nadu government portal",
+      "language": "ta/en",
+      "last_updated": "2025-07-23",
+      "official_link": "https://tn.gov.in",
+      "required_documents": [
+        "Agricultural Certificate",
+        "Medicinal Plant Training",
+        "Cultivation Skills"
+      ],
+      "scraped_date": "2025-07-23T12:38:40.237000",
+      "source": "Government of Tamil Nadu - Final Batch",
+      "state": "Tamil Nadu",
+      "migration_date": "2025-07-23T14:17:48.018000",
+      "migrated_from": "Scheme_chatbot.TN_government.employment"
+    }
+  ]
+}

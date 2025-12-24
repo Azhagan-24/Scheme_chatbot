@@ -1,0 +1,1827 @@
+{
+  "metadata": {
+    "database": "central_government",
+    "collection": "agriculture",
+    "exported_at": "2025-07-26T22:40:39.829637",
+    "total_schemes": 84,
+    "export_source": "MongoDB Atlas"
+  },
+  "schemes": [
+    {
+      "_id": "687f1b839bc5208b4f6430fd",
+      "scheme_name": "Pradhan Mantri Krishi Sinchai Yojana",
+      "benefits": "This Portal is a Mission Mode Project under the National E-Governance Plan, and is owned, designed and developed by National Informatics Centre (NIC), Ministry of Electronics & Information Technology, Government of India. The content linked through NPI is owned and maintained by the respective Ministries/Departments.",
+      "category": "Agriculture",
+      "eligibility": {
+        "age": "18+",
+        "income_below": "₹3 lakhs per annum",
+        "caste": "All",
+        "profession": "All"
+      },
+      "how_to_apply": "Visit https://www.india.gov.in/spotlight/pradhan-mantri-krishi-sinchai-yojana or approach nearby CSC center",
+      "language": "en",
+      "last_updated": "2025-07-22",
+      "official_link": "https://www.india.gov.in/spotlight/pradhan-mantri-krishi-sinchai-yojana",
+      "required_documents": [
+        "Aadhaar Card",
+        "Income Certificate",
+        "Bank Passbook",
+        "Caste Certificate (if applicable)"
+      ],
+      "scraped_date": "2025-07-22T10:48:26.073000",
+      "source": "government_portal",
+      "state": "All India"
+    },
+    {
+      "_id": "687f1b959bc5208b4f643109",
+      "scheme_name": "PM-KISAN (Pradhan Mantri Kisan Samman Nidhi)",
+      "benefits": "₹6,000 per year in three equal installments",
+      "category": "Agriculture",
+      "eligibility": {
+        "age": "18+",
+        "income_below": "Small and marginal farmers",
+        "caste": "All",
+        "profession": "Farmer"
+      },
+      "how_to_apply": "Apply online at pmkisan.gov.in or through CSCs",
+      "language": "en",
+      "last_updated": "2025-07-22",
+      "official_link": "https://pmkisan.gov.in/",
+      "required_documents": [
+        "Aadhaar Card",
+        "Bank Details",
+        "Land Records"
+      ],
+      "scraped_date": "2025-07-22T10:49:41.304000",
+      "source": "verified_data",
+      "state": "All India"
+    },
+    {
+      "_id": "687f1f249bc5208b4f643117",
+      "scheme_name": "Pradhan Mantri Fasal Bima Yojana",
+      "benefits": " India is the land of farmers where the maximum proportion of rural population depends on agriculture. Hon'ble Prime Minister Shri Narendra Modi unveiled the new scheme Pradhan Mantri Fasal Bima Yojana (PMFBY) on 13th January, 2016 This scheme will help in decreasing the burden of premiums on farmers who take loans for their cultivation and will also safeguard them against the inclement weather.",
+      "category": "Agriculture",
+      "eligibility": {
+        "age": "18+",
+        "income_below": "₹3 lakhs per annum",
+        "caste": "All",
+        "profession": "All"
+      },
+      "how_to_apply": "Visit https://www.india.gov.in/spotlight/pradhan-mantri-fasal-bima-yojana or approach nearby CSC center",
+      "language": "en",
+      "last_updated": "2025-07-22",
+      "official_link": "https://www.india.gov.in/spotlight/pradhan-mantri-fasal-bima-yojana",
+      "required_documents": [
+        "Aadhaar Card",
+        "Income Certificate",
+        "Bank Passbook",
+        "Caste Certificate (if applicable)"
+      ],
+      "scraped_date": "2025-07-22T10:48:28.623000",
+      "source": "government_portal",
+      "state": "All India"
+    },
+    {
+      "_id": "687f1f269bc5208b4f643118",
+      "scheme_name": "Soil Health Card Scheme",
+      "benefits": "This Portal is a Mission Mode Project under the National E-Governance Plan, and is owned, designed and developed by National Informatics Centre (NIC), Ministry of Electronics & Information Technology, Government of India. The content linked through NPI is owned and maintained by the respective Ministries/Departments.",
+      "category": "Agriculture",
+      "eligibility": {
+        "age": "18+",
+        "income_below": "₹3 lakhs per annum",
+        "caste": "All",
+        "profession": "All"
+      },
+      "how_to_apply": "Visit https://www.india.gov.in/spotlight/soil-health-card-scheme or approach nearby CSC center",
+      "language": "en",
+      "last_updated": "2025-07-22",
+      "official_link": "https://www.india.gov.in/spotlight/soil-health-card-scheme",
+      "required_documents": [
+        "Aadhaar Card",
+        "Income Certificate",
+        "Bank Passbook",
+        "Caste Certificate (if applicable)"
+      ],
+      "scraped_date": "2025-07-22T10:48:30.478000",
+      "source": "government_portal",
+      "state": "All India"
+    },
+    {
+      "_id": "687f1f279bc5208b4f643119",
+      "scheme_name": "Kisan Credit Card Scheme",
+      "benefits": "This Portal is a Mission Mode Project under the National E-Governance Plan, and is owned, designed and developed by National Informatics Centre (NIC), Ministry of Electronics & Information Technology, Government of India. The content linked through NPI is owned and maintained by the respective Ministries/Departments.",
+      "category": "Agriculture",
+      "eligibility": {
+        "age": "18+",
+        "income_below": "₹3 lakhs per annum",
+        "caste": "All",
+        "profession": "All"
+      },
+      "how_to_apply": "Visit https://www.india.gov.in/spotlight/kisan-credit-card or approach nearby CSC center",
+      "language": "en",
+      "last_updated": "2025-07-22",
+      "official_link": "https://www.india.gov.in/spotlight/kisan-credit-card",
+      "required_documents": [
+        "Aadhaar Card",
+        "Income Certificate",
+        "Bank Passbook",
+        "Caste Certificate (if applicable)"
+      ],
+      "scraped_date": "2025-07-22T10:48:31.882000",
+      "source": "government_portal",
+      "state": "All India"
+    },
+    {
+      "_id": "687f1f299bc5208b4f64311a",
+      "scheme_name": "National Food Security Mission",
+      "benefits": "This Portal is a Mission Mode Project under the National E-Governance Plan, and is owned, designed and developed by National Informatics Centre (NIC), Ministry of Electronics & Information Technology, Government of India. The content linked through NPI is owned and maintained by the respective Ministries/Departments.",
+      "category": "Agriculture",
+      "eligibility": {
+        "age": "18+",
+        "income_below": "₹3 lakhs per annum",
+        "caste": "All",
+        "profession": "All"
+      },
+      "how_to_apply": "Visit https://www.india.gov.in/spotlight/national-food-security-mission or approach nearby CSC center",
+      "language": "en",
+      "last_updated": "2025-07-22",
+      "official_link": "https://www.india.gov.in/spotlight/national-food-security-mission",
+      "required_documents": [
+        "Aadhaar Card",
+        "Income Certificate",
+        "Bank Passbook",
+        "Caste Certificate (if applicable)"
+      ],
+      "scraped_date": "2025-07-22T10:48:33.956000",
+      "source": "government_portal",
+      "state": "All India"
+    },
+    {
+      "_id": "687f1f6d9bc5208b4f64313c",
+      "scheme_name": "Pradhan Mantri Kisan Maan Dhan Yojana",
+      "benefits": "Pension of ₹3,000 per month after 60 years for farmers",
+      "category": "Agriculture",
+      "eligibility": {
+        "age": "18-40 years",
+        "income_below": "Small and marginal farmers",
+        "caste": "All",
+        "profession": "Farmer"
+      },
+      "how_to_apply": "Apply online at maandhan.in or CSCs",
+      "language": "en",
+      "last_updated": "2025-07-22",
+      "official_link": "https://maandhan.in/",
+      "required_documents": [
+        "Aadhaar Card",
+        "Bank Details",
+        "Land Records"
+      ],
+      "scraped_date": "2025-07-22T10:49:41.352000",
+      "source": "verified_data",
+      "state": "All India"
+    },
+    {
+      "_id": "687f1f6d9bc5208b4f64313d",
+      "scheme_name": "National Mission for Sustainable Agriculture",
+      "benefits": "Support for climate resilient agriculture and water use efficiency",
+      "category": "Agriculture",
+      "eligibility": {
+        "age": "18+",
+        "income_below": "All farmers",
+        "caste": "All",
+        "profession": "Farmer"
+      },
+      "how_to_apply": "Apply through state agriculture departments",
+      "language": "en",
+      "last_updated": "2025-07-22",
+      "official_link": "https://nmsa.dac.gov.in/",
+      "required_documents": [
+        "Aadhaar Card",
+        "Land Records",
+        "Bank Details"
+      ],
+      "scraped_date": "2025-07-22T10:49:41.454000",
+      "source": "verified_data",
+      "state": "All India"
+    },
+    {
+      "_id": "687f2c9773647968f790e5f2",
+      "scheme_name": "PM-KISAN Scheme",
+      "benefits": "Direct income support of ₹6000 per year to eligible farmer families through Direct Benefit Transfer",
+      "category": "Agriculture",
+      "eligibility": {
+        "age": "18-70 years",
+        "income_below": "₹2,00,000",
+        "caste": "All categories",
+        "profession": "Farmer, Agriculture Worker, Landowner"
+      },
+      "how_to_apply": "Register online at pmkisan.gov.in or visit nearest Common Service Center (CSC) with required documents",
+      "language": "en",
+      "last_updated": "2025-07-22",
+      "official_link": "https://agricoop.gov.in/en/schemes",
+      "required_documents": [
+        "Aadhaar Card",
+        "Bank Account Details",
+        "Land Ownership Documents",
+        "Citizenship Certificate"
+      ],
+      "scraped_date": "2025-07-22T11:45:50.835818",
+      "source": "government_portal",
+      "state": "Central"
+    },
+    {
+      "_id": "687f2c9773647968f790e5f3",
+      "scheme_name": "Pradhan Mantri Fasal Bima Yojana (PMFBY)",
+      "benefits": "Comprehensive crop insurance providing coverage against production losses due to natural calamities, pests & diseases",
+      "category": "Agriculture",
+      "eligibility": {
+        "age": "18-70 years",
+        "income_below": "₹3,00,000",
+        "caste": "All categories",
+        "profession": "Farmer, Agriculture Worker, Landowner"
+      },
+      "how_to_apply": "Visit nearest Krishi Vigyan Kendra (KVK), Agricultural Extension Office, or apply online through government portals",
+      "language": "en",
+      "last_updated": "2025-07-22",
+      "official_link": "https://agricoop.gov.in/en/schemes",
+      "required_documents": [
+        "Aadhaar Card",
+        "Bank Passbook",
+        "Land Records",
+        "Sowing Certificate",
+        "Revenue Records"
+      ],
+      "scraped_date": "2025-07-22T11:45:50.835848",
+      "source": "government_portal",
+      "state": "Central"
+    },
+    {
+      "_id": "687f2c9773647968f790e5f4",
+      "scheme_name": "National Agriculture Market (e-NAM)",
+      "benefits": "Pan-India electronic trading portal connecting existing APMC mandis for transparent price discovery",
+      "category": "Agriculture",
+      "eligibility": {
+        "age": "18-70 years",
+        "income_below": "₹3,00,000",
+        "caste": "All categories",
+        "profession": "Farmer, Agriculture Worker, Landowner"
+      },
+      "how_to_apply": "Register at enam.gov.in portal and visit nearest APMC mandi for verification and activation",
+      "language": "en",
+      "last_updated": "2025-07-22",
+      "official_link": "https://agricoop.gov.in/en/schemes",
+      "required_documents": [
+        "Aadhaar Card",
+        "Bank Passbook",
+        "Land Records",
+        "Income Certificate",
+        "Residence Certificate"
+      ],
+      "scraped_date": "2025-07-22T11:45:50.835880",
+      "source": "government_portal",
+      "state": "Central"
+    },
+    {
+      "_id": "687f2c9773647968f790e5f5",
+      "scheme_name": "Pradhan Mantri Krishi Sinchai Yojana (PMKSY)",
+      "benefits": "Dedicated irrigation fund with focus on water conservation and precision irrigation (Per Drop More Crop)",
+      "category": "Agriculture",
+      "eligibility": {
+        "age": "18-70 years",
+        "income_below": "₹3,00,000",
+        "caste": "All categories",
+        "profession": "Farmer, Agriculture Worker, Landowner"
+      },
+      "how_to_apply": "Visit nearest Krishi Vigyan Kendra (KVK), Agricultural Extension Office, or apply online through government portals",
+      "language": "en",
+      "last_updated": "2025-07-22",
+      "official_link": "https://agricoop.gov.in/en/schemes",
+      "required_documents": [
+        "Aadhaar Card",
+        "Bank Passbook",
+        "Land Records",
+        "Income Certificate",
+        "Residence Certificate"
+      ],
+      "scraped_date": "2025-07-22T11:45:50.835890",
+      "source": "government_portal",
+      "state": "Central"
+    },
+    {
+      "_id": "687f2c9773647968f790e5f6",
+      "scheme_name": "Formation and Promotion of Farmer Producer Organizations (FPOs)",
+      "benefits": "Institutional support for collective farming, market linkage and value addition activities",
+      "category": "Agriculture",
+      "eligibility": {
+        "age": "18-70 years",
+        "income_below": "₹3,00,000",
+        "caste": "All categories",
+        "profession": "Farmer, Agriculture Worker, Landowner"
+      },
+      "how_to_apply": "Visit nearest Krishi Vigyan Kendra (KVK), Agricultural Extension Office, or apply online through government portals",
+      "language": "en",
+      "last_updated": "2025-07-22",
+      "official_link": "https://agricoop.gov.in/en/schemes",
+      "required_documents": [
+        "Aadhaar Card",
+        "Bank Passbook",
+        "Land Records",
+        "Income Certificate",
+        "Residence Certificate"
+      ],
+      "scraped_date": "2025-07-22T11:45:50.835899",
+      "source": "government_portal",
+      "state": "Central"
+    },
+    {
+      "_id": "687f2c9773647968f790e5f7",
+      "scheme_name": "National Mission for Sustainable Agriculture (NMSA)",
+      "benefits": "Climate resilient agriculture through adaptation and mitigation measures for sustainable farming",
+      "category": "Agriculture",
+      "eligibility": {
+        "age": "18-70 years",
+        "income_below": "₹3,00,000",
+        "caste": "All categories",
+        "profession": "Farmer, Agriculture Worker, Landowner"
+      },
+      "how_to_apply": "Visit nearest Krishi Vigyan Kendra (KVK), Agricultural Extension Office, or apply online through government portals",
+      "language": "en",
+      "last_updated": "2025-07-22",
+      "official_link": "https://agricoop.gov.in/en/schemes",
+      "required_documents": [
+        "Aadhaar Card",
+        "Bank Passbook",
+        "Land Records",
+        "Income Certificate",
+        "Residence Certificate"
+      ],
+      "scraped_date": "2025-07-22T11:45:50.835909",
+      "source": "government_portal",
+      "state": "Central"
+    },
+    {
+      "_id": "687f2c9773647968f790e5f8",
+      "scheme_name": "Rashtriya Krishi Vikas Yojana (RKVY-RAFTAAR)",
+      "benefits": "Comprehensive agricultural development focusing on creation of agriculture infrastructure and value chains",
+      "category": "Agriculture",
+      "eligibility": {
+        "age": "18-70 years",
+        "income_below": "₹3,00,000",
+        "caste": "All categories",
+        "profession": "Farmer, Agriculture Worker, Landowner"
+      },
+      "how_to_apply": "Visit nearest Krishi Vigyan Kendra (KVK), Agricultural Extension Office, or apply online through government portals",
+      "language": "en",
+      "last_updated": "2025-07-22",
+      "official_link": "https://agricoop.gov.in/en/schemes",
+      "required_documents": [
+        "Aadhaar Card",
+        "Bank Passbook",
+        "Land Records",
+        "Income Certificate",
+        "Residence Certificate"
+      ],
+      "scraped_date": "2025-07-22T11:45:50.835917",
+      "source": "government_portal",
+      "state": "Central"
+    },
+    {
+      "_id": "687f2c9873647968f790e5f9",
+      "scheme_name": "Sub-Mission on Agricultural Mechanization (SMAM)",
+      "benefits": "Promoting farm mechanization through subsidies on agricultural machinery and custom hiring centers",
+      "category": "Agriculture",
+      "eligibility": {
+        "age": "18-70 years",
+        "income_below": "₹3,00,000",
+        "caste": "All categories",
+        "profession": "Farmer, Agriculture Worker, Landowner"
+      },
+      "how_to_apply": "Visit nearest Krishi Vigyan Kendra (KVK), Agricultural Extension Office, or apply online through government portals",
+      "language": "en",
+      "last_updated": "2025-07-22",
+      "official_link": "https://agricoop.gov.in/en/schemes",
+      "required_documents": [
+        "Aadhaar Card",
+        "Bank Passbook",
+        "Land Records",
+        "Income Certificate",
+        "Residence Certificate"
+      ],
+      "scraped_date": "2025-07-22T11:45:50.835930",
+      "source": "government_portal",
+      "state": "Central"
+    },
+    {
+      "_id": "687f2c9873647968f790e5fa",
+      "scheme_name": "National Bamboo Mission (NBM)",
+      "benefits": "Holistic development of bamboo sector through area expansion, product development and market promotion",
+      "category": "Agriculture",
+      "eligibility": {
+        "age": "18-70 years",
+        "income_below": "₹3,00,000",
+        "caste": "All categories",
+        "profession": "Farmer, Agriculture Worker, Landowner"
+      },
+      "how_to_apply": "Visit nearest Krishi Vigyan Kendra (KVK), Agricultural Extension Office, or apply online through government portals",
+      "language": "en",
+      "last_updated": "2025-07-22",
+      "official_link": "https://agricoop.gov.in/en/schemes",
+      "required_documents": [
+        "Aadhaar Card",
+        "Bank Passbook",
+        "Land Records",
+        "Income Certificate",
+        "Residence Certificate"
+      ],
+      "scraped_date": "2025-07-22T11:45:50.835938",
+      "source": "government_portal",
+      "state": "Central"
+    },
+    {
+      "_id": "687f2c9873647968f790e5fb",
+      "scheme_name": "Paramparagat Krishi Vikas Yojana (PKVY)",
+      "benefits": "Promotion of organic farming through cluster approach with certification and market linkage",
+      "category": "Agriculture",
+      "eligibility": {
+        "age": "18-70 years",
+        "income_below": "₹3,00,000",
+        "caste": "All categories",
+        "profession": "Farmer, Agriculture Worker, Landowner"
+      },
+      "how_to_apply": "Visit nearest Krishi Vigyan Kendra (KVK), Agricultural Extension Office, or apply online through government portals",
+      "language": "en",
+      "last_updated": "2025-07-22",
+      "official_link": "https://agricoop.gov.in/en/schemes",
+      "required_documents": [
+        "Aadhaar Card",
+        "Bank Passbook",
+        "Land Records",
+        "Income Certificate",
+        "Residence Certificate"
+      ],
+      "scraped_date": "2025-07-22T11:45:50.835947",
+      "source": "government_portal",
+      "state": "Central"
+    },
+    {
+      "_id": "687f2c9873647968f790e5fc",
+      "scheme_name": "National Mission on Oilseeds and Oil Palm (NMOOP)",
+      "benefits": "Increasing oilseed production and productivity to achieve self-sufficiency in edible oils",
+      "category": "Agriculture",
+      "eligibility": {
+        "age": "18-70 years",
+        "income_below": "₹3,00,000",
+        "caste": "All categories",
+        "profession": "Farmer, Agriculture Worker, Landowner"
+      },
+      "how_to_apply": "Visit nearest Krishi Vigyan Kendra (KVK), Agricultural Extension Office, or apply online through government portals",
+      "language": "en",
+      "last_updated": "2025-07-22",
+      "official_link": "https://agricoop.gov.in/en/schemes",
+      "required_documents": [
+        "Aadhaar Card",
+        "Bank Passbook",
+        "Land Records",
+        "Income Certificate",
+        "Residence Certificate"
+      ],
+      "scraped_date": "2025-07-22T11:45:50.835956",
+      "source": "government_portal",
+      "state": "Central"
+    },
+    {
+      "_id": "687f2c9873647968f790e5fd",
+      "scheme_name": "Integrated Scheme for Agricultural Marketing (ISAM)",
+      "benefits": "Development of agricultural marketing infrastructure including cold storage and processing facilities",
+      "category": "Agriculture",
+      "eligibility": {
+        "age": "18-70 years",
+        "income_below": "₹3,00,000",
+        "caste": "All categories",
+        "profession": "Farmer, Agriculture Worker, Landowner"
+      },
+      "how_to_apply": "Visit nearest Krishi Vigyan Kendra (KVK), Agricultural Extension Office, or apply online through government portals",
+      "language": "en",
+      "last_updated": "2025-07-22",
+      "official_link": "https://agricoop.gov.in/en/schemes",
+      "required_documents": [
+        "Aadhaar Card",
+        "Bank Passbook",
+        "Land Records",
+        "Income Certificate",
+        "Residence Certificate"
+      ],
+      "scraped_date": "2025-07-22T11:45:50.835964",
+      "source": "government_portal",
+      "state": "Central"
+    },
+    {
+      "_id": "687f2c9873647968f790e5fe",
+      "scheme_name": "Agricultural Infrastructure Fund",
+      "benefits": "Medium to long-term debt financing for post-harvest management and community farming assets",
+      "category": "Agriculture",
+      "eligibility": {
+        "age": "18-70 years",
+        "income_below": "₹3,00,000",
+        "caste": "All categories",
+        "profession": "Farmer, Agriculture Worker, Landowner"
+      },
+      "how_to_apply": "Visit nearest Krishi Vigyan Kendra (KVK), Agricultural Extension Office, or apply online through government portals",
+      "language": "en",
+      "last_updated": "2025-07-22",
+      "official_link": "https://agricoop.gov.in/en/schemes",
+      "required_documents": [
+        "Aadhaar Card",
+        "Bank Passbook",
+        "Land Records",
+        "Income Certificate",
+        "Residence Certificate"
+      ],
+      "scraped_date": "2025-07-22T11:45:50.835980",
+      "source": "government_portal",
+      "state": "Central"
+    },
+    {
+      "_id": "687f2c9873647968f790e5ff",
+      "scheme_name": "National Food Security Mission (NFSM)",
+      "benefits": "Increasing production and productivity of rice, wheat, pulses and coarse cereals",
+      "category": "Agriculture",
+      "eligibility": {
+        "age": "18-70 years",
+        "income_below": "₹3,00,000",
+        "caste": "All categories",
+        "profession": "Farmer, Agriculture Worker, Landowner"
+      },
+      "how_to_apply": "Visit nearest Krishi Vigyan Kendra (KVK), Agricultural Extension Office, or apply online through government portals",
+      "language": "en",
+      "last_updated": "2025-07-22",
+      "official_link": "https://agricoop.gov.in/en/schemes",
+      "required_documents": [
+        "Aadhaar Card",
+        "Bank Passbook",
+        "Land Records",
+        "Income Certificate",
+        "Residence Certificate"
+      ],
+      "scraped_date": "2025-07-22T11:45:50.836027",
+      "source": "government_portal",
+      "state": "Central"
+    },
+    {
+      "_id": "687f2c9873647968f790e600",
+      "scheme_name": "National Mission on Agricultural Extension & Technology (NMAET)",
+      "benefits": "Technology dissemination and capacity building of farmers through various extension activities",
+      "category": "Agriculture",
+      "eligibility": {
+        "age": "18-70 years",
+        "income_below": "₹3,00,000",
+        "caste": "All categories",
+        "profession": "Farmer, Agriculture Worker, Landowner"
+      },
+      "how_to_apply": "Visit nearest Krishi Vigyan Kendra (KVK), Agricultural Extension Office, or apply online through government portals",
+      "language": "en",
+      "last_updated": "2025-07-22",
+      "official_link": "https://agricoop.gov.in/en/schemes",
+      "required_documents": [
+        "Aadhaar Card",
+        "Bank Passbook",
+        "Land Records",
+        "Income Certificate",
+        "Residence Certificate"
+      ],
+      "scraped_date": "2025-07-22T11:45:50.836036",
+      "source": "government_portal",
+      "state": "Central"
+    },
+    {
+      "_id": "687f2c9873647968f790e601",
+      "scheme_name": "Pradhan Mantri Annadata Aay Sanrakshan Abhiyan (PM-AASHA)",
+      "benefits": "Price support scheme ensuring minimum support price (MSP) to farmers",
+      "category": "Agriculture",
+      "eligibility": {
+        "age": "18-70 years",
+        "income_below": "₹3,00,000",
+        "caste": "All categories",
+        "profession": "Farmer, Agriculture Worker, Landowner"
+      },
+      "how_to_apply": "Visit nearest Krishi Vigyan Kendra (KVK), Agricultural Extension Office, or apply online through government portals",
+      "language": "en",
+      "last_updated": "2025-07-22",
+      "official_link": "https://agricoop.gov.in/en/schemes",
+      "required_documents": [
+        "Aadhaar Card",
+        "Bank Passbook",
+        "Land Records",
+        "Income Certificate",
+        "Residence Certificate"
+      ],
+      "scraped_date": "2025-07-22T11:45:50.836044",
+      "source": "government_portal",
+      "state": "Central"
+    },
+    {
+      "_id": "687f2c9873647968f790e602",
+      "scheme_name": "Interest Subvention Scheme",
+      "benefits": "Providing short-term crop loans to farmers at subsidized interest rates through institutional credit",
+      "category": "Agriculture",
+      "eligibility": {
+        "age": "18-70 years",
+        "income_below": "₹3,00,000",
+        "caste": "All categories",
+        "profession": "Farmer, Agriculture Worker, Landowner"
+      },
+      "how_to_apply": "Visit nearest Krishi Vigyan Kendra (KVK), Agricultural Extension Office, or apply online through government portals",
+      "language": "en",
+      "last_updated": "2025-07-22",
+      "official_link": "https://agricoop.gov.in/en/schemes",
+      "required_documents": [
+        "Aadhaar Card",
+        "Bank Passbook",
+        "Land Records",
+        "Income Certificate",
+        "Residence Certificate"
+      ],
+      "scraped_date": "2025-07-22T11:45:50.836053",
+      "source": "government_portal",
+      "state": "Central"
+    },
+    {
+      "_id": "687f2c9973647968f790e603",
+      "scheme_name": "Kisan Credit Card (KCC) Scheme",
+      "benefits": "Flexible and hassle-free credit support for agricultural and allied activities including fisheries and animal husbandry",
+      "category": "Agriculture",
+      "eligibility": {
+        "age": "18-70 years",
+        "income_below": "₹3,00,000",
+        "caste": "All categories",
+        "profession": "Farmer, Agriculture Worker, Landowner"
+      },
+      "how_to_apply": "Visit nearest Krishi Vigyan Kendra (KVK), Agricultural Extension Office, or apply online through government portals",
+      "language": "en",
+      "last_updated": "2025-07-22",
+      "official_link": "https://agricoop.gov.in/en/schemes",
+      "required_documents": [
+        "Aadhaar Card",
+        "PAN Card",
+        "Bank Statements",
+        "Land Documents",
+        "Income Certificate"
+      ],
+      "scraped_date": "2025-07-22T11:45:50.836063",
+      "source": "government_portal",
+      "state": "Central"
+    },
+    {
+      "_id": "687f2c9973647968f790e604",
+      "scheme_name": "Weather Based Crop Insurance Scheme (WBCIS)",
+      "benefits": "Crop insurance based on weather parameters like rainfall, temperature, humidity for quick settlement",
+      "category": "Agriculture",
+      "eligibility": {
+        "age": "18-70 years",
+        "income_below": "₹3,00,000",
+        "caste": "All categories",
+        "profession": "Farmer, Agriculture Worker, Landowner"
+      },
+      "how_to_apply": "Apply through banks, cooperative societies, or authorized insurance agencies during enrollment period",
+      "language": "en",
+      "last_updated": "2025-07-22",
+      "official_link": "https://agricoop.gov.in/en/schemes",
+      "required_documents": [
+        "Aadhaar Card",
+        "Bank Passbook",
+        "Land Records",
+        "Sowing Certificate",
+        "Revenue Records"
+      ],
+      "scraped_date": "2025-07-22T11:45:50.836071",
+      "source": "government_portal",
+      "state": "Central"
+    },
+    {
+      "_id": "687f30e22f67f5d023195c00",
+      "scheme_name": "National Agriculture Market",
+      "benefits": "Agricultural support and assistance for farmers",
+      "category": "Agriculture",
+      "eligibility": {
+        "age": "",
+        "income_below": "",
+        "caste": "All categories",
+        "profession": "Farmer, Agriculture Worker"
+      },
+      "how_to_apply": "Visit: https://enam.gov.in/web/",
+      "language": "en",
+      "last_updated": "2025-07-22",
+      "official_link": "https://enam.gov.in/web/",
+      "required_documents": [
+        "Land Records",
+        "Bank Passbook",
+        "Aadhaar Card"
+      ],
+      "scraped_date": "2025-07-22T12:04:02.933621",
+      "source": "dynamic_extraction",
+      "state": "Central"
+    },
+    {
+      "_id": "687f30e22f67f5d023195c01",
+      "scheme_name": "PM Krishi Sinchai Yojana",
+      "benefits": "Agricultural support and assistance for farmers",
+      "category": "Agriculture",
+      "eligibility": {
+        "age": "",
+        "income_below": "",
+        "caste": "All categories",
+        "profession": "Farmer, Agriculture Worker"
+      },
+      "how_to_apply": "Visit: https://pmksy.gov.in/",
+      "language": "en",
+      "last_updated": "2025-07-22",
+      "official_link": "https://pmksy.gov.in/",
+      "required_documents": [
+        "Passport Size Photo"
+      ],
+      "scraped_date": "2025-07-22T12:04:06.383987",
+      "source": "dynamic_extraction",
+      "state": "Central"
+    },
+    {
+      "_id": "687f30e32f67f5d023195c02",
+      "scheme_name": "National Bamboo Mission",
+      "benefits": "Comprehensive bamboo development program covering plantation, processing, and marketing with financial assistance up to ₹1.2 lakh per hectare",
+      "category": "Agriculture",
+      "eligibility": {
+        "age": "18-60 years",
+        "income_below": "₹3,00,000",
+        "caste": "All categories",
+        "profession": "Farmer, Bamboo Grower"
+      },
+      "how_to_apply": "Apply through State Bamboo Development Agency or online at nbm.nic.in",
+      "language": "en",
+      "last_updated": "2025-07-22",
+      "official_link": "https://nbm.nic.in/",
+      "required_documents": [
+        "Aadhaar Card",
+        "Bank Passbook",
+        "Land Records",
+        "Project Report"
+      ],
+      "scraped_date": "2025-07-22T12:04:08.384546",
+      "source": "dynamic_extraction",
+      "state": "Central"
+    },
+    {
+      "_id": "687f39112635e35664e1d5a1",
+      "scheme_name": "eNam   Home",
+      "benefits": "benefits from the transparent system.",
+      "category": "Agriculture",
+      "eligibility": {
+        "age": "18-65 years",
+        "income_below": "₹3,00,000",
+        "caste": "SC/ST/OBC/General",
+        "profession": "Farmer, Agriculture Worker"
+      },
+      "how_to_apply": "APPLICATION NOTICE - RFQ - Empanelment of Service Providers for integration with National Agriculture Market eNAM.",
+      "language": "en",
+      "last_updated": "2025-07-22",
+      "official_link": "https://enam.gov.in/",
+      "required_documents": [
+        "Aadhaar Card",
+        "Bank Passbook",
+        "Land Records",
+        "Income Certificate"
+      ],
+      "scraped_date": "2025-07-22T12:38:52.814941",
+      "source": "dynamic_extraction",
+      "state": "Central"
+    },
+    {
+      "_id": "31c57e86e33f40919a9e63d4",
+      "scheme_name": "Pradhan Mantri Fasal Bima Yojana - Crop Insurance   PMFBY - Crop Insurance",
+      "category": "Agriculture",
+      "subcategory": "general_agriculture",
+      "subcategory_name": "General Agriculture",
+      "benefits": {
+        "financial_assistance": "",
+        "subsidies": "",
+        "training": "",
+        "equipment": "",
+        "other_benefits": ""
+      },
+      "benefit_summary": "\n\n\n\n\n\n\n\n\n\nPradhan Mantri Fasal Bima Yojana - Crop Insurance | PMFBY - Crop Insurance\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nYour browser does not support JavaScript!\n",
+      "eligibility": {
+        "age": "18-65 years",
+        "income_below": "₹3,00,000",
+        "caste": "All categories",
+        "profession": "Farmer, Agriculture Worker",
+        "land_holding": "All categories",
+        "gender": "All"
+      },
+      "how_to_apply": "Visit official website: https://pmfby.gov.in/",
+      "language": "en",
+      "last_updated": "2025-07-22",
+      "official_link": "https://pmfby.gov.in/",
+      "required_documents": [
+        "Aadhaar Card",
+        "Bank Passbook",
+        "Land Records",
+        "Income Certificate"
+      ],
+      "scraped_date": "2025-07-22T12:46:01.971950",
+      "source": "comprehensive_database",
+      "state": "Central",
+      "portal_name": "Crop Production & Management",
+      "keyword_matches": 0
+    },
+    {
+      "_id": "16b61854d7be4f48bbbd05a4",
+      "scheme_name": "Soil Health",
+      "category": "Agriculture",
+      "subcategory": "general_agriculture",
+      "subcategory_name": "General Agriculture",
+      "benefits": {
+        "financial_assistance": "",
+        "subsidies": "",
+        "training": "",
+        "equipment": "",
+        "other_benefits": ""
+      },
+      "benefit_summary": "\n\n\n\n\n\n\n\nSoil Health\n\n\n\n\n\n\n\n",
+      "eligibility": {
+        "age": "18-65 years",
+        "income_below": "₹3,00,000",
+        "caste": "All categories",
+        "profession": "Farmer, Agriculture Worker",
+        "land_holding": "All categories",
+        "gender": "All"
+      },
+      "how_to_apply": "Visit official website: https://soilhealth.dac.gov.in/",
+      "language": "en",
+      "last_updated": "2025-07-22",
+      "official_link": "https://soilhealth.dac.gov.in/",
+      "required_documents": [
+        "Aadhaar Card",
+        "Bank Passbook",
+        "Land Records",
+        "Income Certificate"
+      ],
+      "scraped_date": "2025-07-22T12:46:01.971981",
+      "source": "comprehensive_database",
+      "state": "Central",
+      "portal_name": "Crop Production & Management",
+      "keyword_matches": 0
+    },
+    {
+      "_id": "81a8bd9cd74d4164aa320d5e",
+      "scheme_name": "Home",
+      "category": "Agriculture",
+      "subcategory": "general_agriculture",
+      "subcategory_name": "General Agriculture",
+      "benefits": {
+        "financial_assistance": "",
+        "subsidies": "",
+        "training": "",
+        "equipment": "",
+        "other_benefits": ""
+      },
+      "benefit_summary": "Home\n",
+      "eligibility": {
+        "age": "18-65 years",
+        "income_below": "₹3,00,000",
+        "caste": "All categories",
+        "profession": "Farmer, Agriculture Worker",
+        "land_holding": "All categories",
+        "gender": "All"
+      },
+      "how_to_apply": "Visit official website: https://jalshakti-dowr.gov.in/",
+      "language": "en",
+      "last_updated": "2025-07-22",
+      "official_link": "https://jalshakti-dowr.gov.in/",
+      "required_documents": [
+        "Aadhaar Card",
+        "Bank Passbook",
+        "Land Records",
+        "Income Certificate"
+      ],
+      "scraped_date": "2025-07-22T12:46:01.972038",
+      "source": "comprehensive_database",
+      "state": "Central",
+      "portal_name": "Irrigation & Water Management",
+      "keyword_matches": 0
+    },
+    {
+      "_id": "70f905f7d97c418fbe24a527",
+      "scheme_name": "Welcome to nddb.coop   nddb.coop",
+      "category": "Agriculture",
+      "subcategory": "crop_production",
+      "subcategory_name": "Crop Production & Management",
+      "benefits": {
+        "financial_assistance": "",
+        "subsidies": "",
+        "training": "Technical training and skill development provided",
+        "equipment": "Agricultural equipment and machinery support",
+        "other_benefits": ""
+      },
+      "benefit_summary": "\n\n\n\n\n\n\n\n\n\n\nWelcome to nddb.coop | nddb.coop\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nSkip to main content\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nSearch form\n\nSearch \n\n\n\n\n\n \n\n\n\n\nEnglish  \n\n\nEnglishHindi \n\n\n\n\n\n\n\n\n\n\n\n\n\nToggle navigation\n\n\n\n\n\n\n\n\n\n\nHomeAboutPhilosophyValuesGenesisOperation FloodThe Anand PatternPerspective PlanNDP-IConstitutionChairmanBoard of DirectorsLocationsAnnual ReportsSpeechesVideo SpeechesFilm on NDDBServicesAnimal BreedingGenetic ImprovementBreedsBull ProductionProgeny TestingPedigree SelectionSib Selection (Open Nucleus Breeding System (ONBS))GenomicsLatest Sire ProofsBreeding Value ExplanationBV of ABRO Murrah buffalo Dec 23BV of APLDA JCB cattle Dec 2023BV of Banas Mehsana buffalo Dec 23BV of KLDB CBHF cattle Dec 23BV of Mehsana buffalo Mehsana PT Dec 2023BV of PLDB Murrah buf",
+      "eligibility": {
+        "age": "18-65 years",
+        "income_below": "₹3,00,000",
+        "caste": "SC/ST/OBC/General",
+        "profession": "Farmer, Agriculture Worker",
+        "land_holding": "All categories",
+        "gender": "All"
+      },
+      "how_to_apply": "Application and Release of Interest SubventionFrequently Asked Questions (FAQ)DownloadsInformation and Communication TechnologyProduct and Process DevelopmentAutomation and MechanisationDairy Products and Starter CulturesKits and FormulationsPurchaseQuality AssuranceCoordination with Scientific and Regulatory Bodies - DomesticCoordination of Scientific   Technical Matters - InternationalQuality Ma",
+      "language": "en",
+      "last_updated": "2025-07-22",
+      "official_link": "https://www.nddb.coop/",
+      "required_documents": [
+        "Bank Passbook",
+        "Aadhaar Card",
+        "Income Certificate",
+        "Land Records"
+      ],
+      "scraped_date": "2025-07-22T12:46:01.972059",
+      "source": "comprehensive_database",
+      "state": "Central",
+      "portal_name": "Livestock & Animal Husbandry",
+      "keyword_matches": 3
+    },
+    {
+      "_id": "2eb9775e5acd4960889dbeb1",
+      "scheme_name": "Home   Department of Fisheries, GoI",
+      "category": "Agriculture",
+      "subcategory": "crop_production",
+      "subcategory_name": "Crop Production & Management",
+      "benefits": {
+        "financial_assistance": "",
+        "subsidies": "",
+        "training": "",
+        "equipment": "",
+        "other_benefits": ""
+      },
+      "benefit_summary": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nHome | Department of Fisheries, GoI\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\"JavaScript is a standard programming language that is included to provide interactive features, Kindly enable Javascript in your browser. For details visit help page\"\n            \n\n\n\n\n\n\n\n\n\nभारत सरकारGOVERNMENT OF INDIA\nमत्स्यपालन, पशुपालन और डेयरी मंत्रालय Ministry of Fisheries, Animal Husbandry and Dairying \n\n\n\n\nSkip to main content\n\nScreen Reader Access\n\n\n\n\n\n\n\n\n\n\nSearch\n\n\n\n\n\n\n\n\n\n\n\n\n A+\n A  \n A- \n A \n A \n\n\n\n\n\n\n\n\n\n\n\n\n\n\nLanguage\nहिन्दी\n\n\n\n\n\n\n\n\n\n\n\nमत्स्यपालन विभागDepartment of Fisheries\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n \n\nSearch form\n\n\nSearch\n\n\n\n\n\n\n\n\n\n\nMegamenu\n\n\n\n\nMain navigation\n\n\n\nHome\n\n\n\nAbout Us\n\n\n\n\nAbout Department\n\n\n\nWho's Who\n\n",
+      "eligibility": {
+        "age": "18-65 years",
+        "income_below": "₹3,00,000",
+        "caste": "SC/ST/OBC/General",
+        "profession": "Farmer, Agriculture Worker",
+        "land_holding": "All categories",
+        "gender": "All"
+      },
+      "how_to_apply": "Visit official website: https://dof.gov.in/",
+      "language": "en",
+      "last_updated": "2025-07-22",
+      "official_link": "https://dof.gov.in/",
+      "required_documents": [
+        "Bank Passbook",
+        "Aadhaar Card",
+        "Income Certificate",
+        "Land Records"
+      ],
+      "scraped_date": "2025-07-22T12:46:01.972072",
+      "source": "comprehensive_database",
+      "state": "Central",
+      "portal_name": "Fisheries & Aquaculture",
+      "keyword_matches": 2
+    },
+    {
+      "_id": "a8809e093c8549638098f385",
+      "scheme_name": "Pradhan Mantri Matsya Sampada Yojana   Department of Fisheries, MoCIT, GoI",
+      "category": "Agriculture",
+      "subcategory": "general_agriculture",
+      "subcategory_name": "General Agriculture",
+      "benefits": {
+        "financial_assistance": "",
+        "subsidies": "",
+        "training": "",
+        "equipment": "",
+        "other_benefits": ""
+      },
+      "benefit_summary": "\n\n\n\nPradhan Mantri Matsya Sampada Yojana | Department of Fisheries, MoCIT, GoI\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+      "eligibility": {
+        "age": "18-65 years",
+        "income_below": "₹3,00,000",
+        "caste": "All categories",
+        "profession": "Farmer, Agriculture Worker",
+        "land_holding": "All categories",
+        "gender": "All"
+      },
+      "how_to_apply": "Visit official website: https://pmmsy.dof.gov.in/",
+      "language": "en",
+      "last_updated": "2025-07-22",
+      "official_link": "https://pmmsy.dof.gov.in/",
+      "required_documents": [
+        "Aadhaar Card",
+        "Bank Passbook",
+        "Land Records",
+        "Income Certificate"
+      ],
+      "scraped_date": "2025-07-22T12:46:01.972082",
+      "source": "comprehensive_database",
+      "state": "Central",
+      "portal_name": "Fisheries & Aquaculture",
+      "keyword_matches": 0
+    },
+    {
+      "_id": "ce3a106c8b624749aff39300",
+      "scheme_name": "MIDH-Suraksha",
+      "category": "Agriculture",
+      "subcategory": "crop_production",
+      "subcategory_name": "Crop Production & Management",
+      "benefits": {
+        "financial_assistance": "",
+        "subsidies": "",
+        "training": "Technical training and skill development provided",
+        "equipment": "",
+        "other_benefits": ""
+      },
+      "benefit_summary": "\n\nMIDH-Suraksha\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nLoginABOUT US MIDH SchemesGUIDELINES OF MIDHHindiEnglishSCHEMESMIDH SCHEMESNATIONAL HORTICULTURE MISSION (NHM)ACTION PLANNHMNLASRELEASENHMNLASHORTICULTURE MISSION FOR NORTH EAST AND HIMALAYAN STATES (HMNEH)ACTION PLANRELEASENATIONAL HORTICULTURE BOARD (NHB)COCONUT DEVELOPMENT BOARD (CDB)CENTRAL INSTITUTE FOR HORTICULTURE (CIH)NATIONAL BAMBOO MISSION (NBM)COST NORMSNHM / HMNEHNHBCDBCIHNBMDASHBOARDPROGRESS MONITORINGArea-ProductionHistoricalCold-StorageSPECIAL SCHEMES / INITIATIVESCentre of Excellence (CoE)Cluster Development Programme (CDP)Clean Plant Programme (CPP)BHARATGAPGerman Indo Zusammenarbeit (GIZ)About GIZMajor InterventionsIntegrated Climate Risk AssessmentApple Value Chain in Shimla and Kullu Districts - Himachal PradeshTomato",
+      "eligibility": {
+        "age": "18-65 years",
+        "income_below": "₹3,00,000",
+        "caste": "All categories",
+        "profession": "Farmer, Agriculture Worker",
+        "land_holding": "All categories",
+        "gender": "All"
+      },
+      "how_to_apply": "Visit official website: https://midh.gov.in/",
+      "language": "en",
+      "last_updated": "2025-07-22",
+      "official_link": "https://midh.gov.in/",
+      "required_documents": [
+        "Bank Passbook",
+        "Aadhaar Card",
+        "Income Certificate",
+        "Land Records"
+      ],
+      "scraped_date": "2025-07-22T12:46:01.972095",
+      "source": "comprehensive_database",
+      "state": "Central",
+      "portal_name": "Horticulture & Plantation",
+      "keyword_matches": 2
+    },
+    {
+      "_id": "54160f4085924eb7a454c87d",
+      "scheme_name": "National Horticulture Board",
+      "category": "Agriculture",
+      "subcategory": "crop_production",
+      "subcategory_name": "Crop Production & Management",
+      "benefits": {
+        "financial_assistance": "",
+        "subsidies": "",
+        "training": "Technical training and skill development provided",
+        "equipment": "",
+        "other_benefits": ""
+      },
+      "benefit_summary": "\n\n\n\r\n\tNational Horticulture Board\r\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\"JavaScript is a standard programming language that is included to provide interactive features, Kindly enable Javascript in your browser. For details visit help page\"\r\n     \n\n\n\n\nHelpdesk (0124-2343414)\n\nNHB Intranet\n\nICAP Login\n\nहिन्दी\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nindexPage\n\n\n\n\n\n\n\n\n\n\nMenu \n\n\nHome\nAbout Us\r\n        ▾\n▾\n\n\n\nAbout NHB\nOrganization Structure\nArea Officers\nRules & Regulations\nMemorandum of Association\nBoard of Directors\nManaging Committee\n\n\n\nGeneral Info\r\n        ▾\n▾\n\n\n\n\nAnnual Report\r\n            ▸\n▾\n\n\n\nYear 2022-23\nYear 2021-22\nYear 2020-21\nYear 2019-20\nYear 2018-19\nYear 2017-18\nYear 2016-17\nYear 2015-16\nYear 2014-15\nYear 2013-14\nYear 2012-13\nYear 2011-12\nYear 2010-11\nYear 2009-10\nYear 2008-09\n\n\nBeneficiary list\r\n      ",
+      "eligibility": {
+        "age": "18-65 years",
+        "income_below": "₹3,00,000",
+        "caste": "All categories",
+        "profession": "Farmer, Agriculture Worker",
+        "land_holding": "All categories",
+        "gender": "All"
+      },
+      "how_to_apply": "Apply On-Line Nursery Rating System Track Application   Commercial Horticulture Scheme Cold Storage Scheme Technology Development Transfer Scheme Nursery Rating System Progress / Achievements   Commercial Horticulture Scheme Cold Storage Scheme Technology Development Transfer Scheme Nursery Rating System Area   Production Estimates for Horticulture Crops   Interactive Query based Module  Find a St",
+      "language": "en",
+      "last_updated": "2025-07-22",
+      "official_link": "https://nhb.gov.in/",
+      "required_documents": [
+        "Bank Passbook",
+        "Aadhaar Card",
+        "Income Certificate",
+        "Land Records"
+      ],
+      "scraped_date": "2025-07-22T12:46:01.972124",
+      "source": "comprehensive_database",
+      "state": "Central",
+      "portal_name": "Horticulture & Plantation",
+      "keyword_matches": 2
+    },
+    {
+      "_id": "125926dfa61244c4a0d87ba0",
+      "scheme_name": "Agriculture Marketing",
+      "category": "Agriculture",
+      "subcategory": "crop_production",
+      "subcategory_name": "Crop Production & Management",
+      "benefits": {
+        "financial_assistance": "",
+        "subsidies": "",
+        "training": "",
+        "equipment": "",
+        "other_benefits": ""
+      },
+      "benefit_summary": "\n\n\n\r\n\tAgriculture Marketing\r\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nskip to Main Content\n|\n\n\n\n\n\n\n|\n\n\nEnglish\nहिंदी\n\n\n\n\n\n\n\n\n\n  \n\n\n\n\n\n\n\n\n\n\n\nHome\nAgmarknet Projects\n\nOperational Guidelines\nTotal Markets Covered\nPrivate Markets Covered\nCommodities List\nCo-ordinators List\n\n\nPrice & Arrivals\n\nNational Bulletin\nDCA-Price Monitoring\nAgricultural Exports and Imports\n\n\nPrice Trend\nMobile App\r\n                        \r\n                    \n\nDownload App\n\n\nReach Us\n\nContact Us\n Feedback/Suggestion\n\n\n\nTender\n\n\n\n\n\n\n\n\n\n\n\n\nSearch\n\n\nPrice/Arrivals\n\nPrice\nArrival\nBoth\n\n\n\nCommodity\r\n                    \n--Select--\nAbsinthe\nAjwan\nAlasande Gram\nAlmond(Badam)\nAlsandikai\nAmaranthus\nAmbada Seed\nAmbady/Mesta\nAmla(Nelli Kai)\nAmphophalus\nAmranthas Red\nAntawala\nAnthorium\nApple\nApricot(Jardalu/Khumani)\nAreca",
+      "eligibility": {
+        "age": "18-65 years",
+        "income_below": "₹3,00,000",
+        "caste": "SC/ST/OBC/General",
+        "profession": "Farmer, Agriculture Worker",
+        "land_holding": "All categories",
+        "gender": "All"
+      },
+      "how_to_apply": "Registration Performance Monitoring FAQ Feedback/Suggestions Dashboard Commodity-wise Graph Market-wise Graph Daily Market Report Price Trend SPOT Future Today s Mandi Prices For more queries on Prices and Arrivals Click here All India Level Price Range (Rs.",
+      "language": "en",
+      "last_updated": "2025-07-22",
+      "official_link": "https://agmarknet.gov.in/",
+      "required_documents": [
+        "Bank Passbook",
+        "Aadhaar Card",
+        "Income Certificate",
+        "Land Records"
+      ],
+      "scraped_date": "2025-07-22T12:46:01.972145",
+      "source": "comprehensive_database",
+      "state": "Central",
+      "portal_name": "Agricultural Marketing & Trade",
+      "keyword_matches": 2
+    },
+    {
+      "_id": "8f72f9af4417436abe54e9ac",
+      "scheme_name": "Agriculture Scheme - Rural Development & Employment",
+      "category": "Agriculture",
+      "subcategory": "general_agriculture",
+      "subcategory_name": "General Agriculture",
+      "benefits": {
+        "financial_assistance": "",
+        "subsidies": "",
+        "training": "",
+        "equipment": "",
+        "other_benefits": ""
+      },
+      "benefit_summary": "\n\n\n\n\n\n\n\n\nThis Website is Redirected to : NREGA.DORD.GOV.IN \n\n\n\n",
+      "eligibility": {
+        "age": "18-65 years",
+        "income_below": "₹3,00,000",
+        "caste": "All categories",
+        "profession": "Farmer, Agriculture Worker",
+        "land_holding": "All categories",
+        "gender": "All"
+      },
+      "how_to_apply": "Visit official website: https://nrega.nic.in/",
+      "language": "en",
+      "last_updated": "2025-07-22",
+      "official_link": "https://nrega.nic.in/",
+      "required_documents": [
+        "Aadhaar Card",
+        "Bank Passbook",
+        "Land Records",
+        "Income Certificate"
+      ],
+      "scraped_date": "2025-07-22T12:46:01.972156",
+      "source": "comprehensive_database",
+      "state": "Central",
+      "portal_name": "Rural Development & Employment",
+      "keyword_matches": 0
+    },
+    {
+      "_id": "656499094604429ab59add49",
+      "scheme_name": "PGSI - Home",
+      "category": "Agriculture",
+      "subcategory": "crop_production",
+      "subcategory_name": "Crop Production & Management",
+      "benefits": {
+        "financial_assistance": "",
+        "subsidies": "",
+        "training": "",
+        "equipment": "",
+        "other_benefits": ""
+      },
+      "benefit_summary": "\n\n\n\n\nPGSI - Home\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nPKVY\njaivik kheti\nFAQs\nNational Centre For Organic and Natural Farming\n\n\n\n\n\n\n\n\nSkip to Main Content \nScreen Reader Access\n\n\n\n\n\n\n\n\n \n\n\nEnglish\nHindi\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nRegister\nLogin\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nHome\n\n\nAbout Us\n\n\nPGS India\n\n\n\r\n                                        Operational Manual \r\n                                        \n\nRevised PGS India Operational Manual English\nRevised PGS India Operational Manual Hindi\nPGS India Standards\nRevised PGS India Operational Manual Kannada\n\n\n\nOperational Structure\n\n\nZonal Council\n\n\nRegional Council\n\n\n\n\n\nContact Us\n\n\nTraceability of Certified Products \n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nPGS India\nPGS India\n\n\n\n\n\n\n\n\nPGSI India\nPGSI\n\n\n\n\n\n\n\n\nPGSI\nPGSI\n\n\n\n\n\n\n\n\nPGSI\nPGSI\n\n\n\n\n\n\n\n\nPGSI\nPGSI\n\n\n\n\n\n\n\n\nPGSI\nPGS",
+      "eligibility": {
+        "age": "18-65 years",
+        "income_below": "₹3,00,000",
+        "caste": "SC/ST/OBC/General",
+        "profession": "Farmer, Agriculture Worker",
+        "land_holding": "All categories",
+        "gender": "All"
+      },
+      "how_to_apply": "Visit official website: https://pgsindia-ncof.gov.in/",
+      "language": "en",
+      "last_updated": "2025-07-22",
+      "official_link": "https://pgsindia-ncof.gov.in/",
+      "required_documents": [
+        "Bank Passbook",
+        "Aadhaar Card",
+        "Income Certificate",
+        "Land Records"
+      ],
+      "scraped_date": "2025-07-22T12:46:01.972166",
+      "source": "comprehensive_database",
+      "state": "Central",
+      "portal_name": "Organic & Sustainable Farming",
+      "keyword_matches": 2
+    },
+    {
+      "_id": "b6fe854428df451685123728",
+      "scheme_name": "Home   APEDA",
+      "category": "Agriculture",
+      "subcategory": "crop_production",
+      "subcategory_name": "Crop Production & Management",
+      "benefits": {
+        "financial_assistance": "",
+        "subsidies": "",
+        "training": "",
+        "equipment": "",
+        "other_benefits": ""
+      },
+      "benefit_summary": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nHome | APEDA\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nSign In\n\nExporter\n\n\n\nLanguage\n\nHindi\n\n\n\nEmployee Corner\n\n\n eOffice\n\n\n APEDA Internal User\n\n\n APEDA Email System\n\n\n Link to SHe box\n\n\n\n\nSitemap\n\n\nRTI\n\n\n\n\n\nA-\nA\nA+\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nGovernment of India  \n Ministry of Commerce and Industry \n DEPARTMENT OF COMMERCE \n\n\n\n\n\n\n\n\nकृषि और प्रसंस्कृत खाद्य उत्पाद निर्यात विकास प्राधिकरण\nAgricultural and Processed Food Products Export Development Authority\n\n\n\n\n\n\n\n\n Menu\n\t\t\t\t\n\n\n\n\n\n\n\n\n\n\nMain Navigation 1\n\n\n\n\n\n\n\nAbout Us\nGeneral Info\nSchemes\nAPEDA Products\nTrade Information\nQuality\nExporters\nQuick Links\n\n\n\nAbout Us\n\n\n\n\n\n\nAbout APEDA\n\n\nAPEDA Act\n\n\nAnnual Reports\n\n\n Annual Accoun",
+      "eligibility": {
+        "age": "18-65 years",
+        "income_below": "₹3,00,000",
+        "caste": "All categories",
+        "profession": "Farmer, Agriculture Worker",
+        "land_holding": "All categories",
+        "gender": "All"
+      },
+      "how_to_apply": "Registration Procedure Who s Who Contact Us General Info Citizen Charter DoC/DGFT Public Notice Notifications Circulars Trade Notice Custom s Notifications Recruitments/Appointment Study Reports Publications Tender Schemes Financial Assistance Schemes (FAS) Other Government Department Schemes List of Beneficiaries under FAS Scheme (2021-26) APEDA Products APEDA Products Catalogue Cereals Fruits   ",
+      "language": "en",
+      "last_updated": "2025-07-22",
+      "official_link": "https://www.apeda.gov.in/",
+      "required_documents": [
+        "Aadhaar Card",
+        "Bank Passbook",
+        "Land Records",
+        "Income Certificate"
+      ],
+      "scraped_date": "2025-07-22T12:46:01.972176",
+      "source": "comprehensive_database",
+      "state": "Central",
+      "portal_name": "Organic & Sustainable Farming",
+      "keyword_matches": 6
+    },
+    {
+      "_id": "687f811902beb957856f9246",
+      "scheme_name": "Kisan Credit Card (KCC)",
+      "category": "Agriculture",
+      "government": "Central",
+      "ministry": "Ministry of Agriculture & Farmers Welfare",
+      "description": "Credit facility for farmers to meet their agricultural financial needs",
+      "benefits": "Credit up to ₹3 lakh without collateral, interest subvention of 2%",
+      "eligibility": "Farmers having own land, tenant farmers, sharecroppers, and SHG members",
+      "required_documents": "Land documents, Aadhaar card, PAN card, Bank account details",
+      "how_to_apply": "Apply at any commercial bank, RRB, or cooperative bank",
+      "source_url": "https://www.nabard.org/content1.aspx?id=539",
+      "scraped_date": "2025-07-22T17:46:24.662000"
+    },
+    {
+      "_id": "687f811a02beb957856f9247",
+      "scheme_name": "National Horticulture Mission (NHM)",
+      "category": "Agriculture",
+      "government": "Central",
+      "ministry": "Ministry of Agriculture & Farmers Welfare",
+      "description": "Mission for holistic development of horticulture sector",
+      "benefits": "35-50% subsidy for various horticulture activities including nursery, irrigation, processing",
+      "eligibility": "Individual farmers, farmer groups, and entrepreneurs in horticulture",
+      "required_documents": "Land documents, project proposal, bank account details",
+      "how_to_apply": "Apply through State Horticulture Mission or online portals",
+      "source_url": "https://nhm.nic.in",
+      "scraped_date": "2025-07-22T17:46:24.662000"
+    },
+    {
+      "_id": "687f811a02beb957856f9248",
+      "scheme_name": "Rashtriya Krishi Vikas Yojana (RKVY)",
+      "category": "Agriculture",
+      "government": "Central",
+      "ministry": "Ministry of Agriculture & Farmers Welfare",
+      "description": "Scheme providing states flexibility to implement agriculture development programs",
+      "benefits": "100% central assistance for state agriculture development projects",
+      "eligibility": "State governments and their agencies",
+      "required_documents": "State Action Plan, project proposals, utilization certificates",
+      "how_to_apply": "Submit proposals through State Agriculture Departments",
+      "source_url": "https://rkvy.nic.in",
+      "scraped_date": "2025-07-22T17:46:24.662000"
+    },
+    {
+      "_id": "688073e47e6538fa01005927",
+      "scheme_name": "Agriculture Infrastructure Fund",
+      "category": "Agriculture",
+      "government": "Central",
+      "ministry": "Ministry of Agriculture & Farmers Welfare",
+      "description": "₹1 lakh crore fund for creation of post-harvest agriculture infrastructure",
+      "benefits": "3% interest subvention and credit guarantee coverage for infrastructure projects",
+      "eligibility": "Farmers, FPOs, agri-entrepreneurs, cooperatives, self-help groups",
+      "required_documents": "Project report, land documents, financial statements",
+      "how_to_apply": "Apply through banks, NABARD, or state agencies",
+      "source_url": "https://agriinfra.dac.gov.in",
+      "scraped_date": "2025-07-23T11:02:17.749000"
+    },
+    {
+      "_id": "688073e57e6538fa01005928",
+      "scheme_name": "National Horticulture Mission",
+      "category": "Agriculture",
+      "government": "Central",
+      "ministry": "Ministry of Agriculture & Farmers Welfare",
+      "description": "Holistic growth of horticulture sector covering fruits, vegetables, flowers",
+      "benefits": "Financial assistance for planting material, protected cultivation, post-harvest management",
+      "eligibility": "Individual farmers, groups, cooperatives, companies",
+      "required_documents": "Land ownership proof, bank account, project proposal",
+      "how_to_apply": "Apply through state horticulture departments",
+      "source_url": "https://nhm.nic.in",
+      "scraped_date": "2025-07-23T11:02:17.749000"
+    },
+    {
+      "_id": "688073e57e6538fa01005929",
+      "scheme_name": "Rashtriya Gokul Mission",
+      "category": "Agriculture",
+      "government": "Central",
+      "ministry": "Department of Animal Husbandry and Dairying",
+      "description": "Development and conservation of indigenous breeds of cattle",
+      "benefits": "Support for breed improvement, artificial insemination, feed development",
+      "eligibility": "Farmers, dairy cooperatives, private sector",
+      "required_documents": "Cattle ownership proof, Aadhaar card, bank details",
+      "how_to_apply": "Through state animal husbandry departments",
+      "source_url": "https://dahd.nic.in",
+      "scraped_date": "2025-07-23T11:02:17.749000"
+    },
+    {
+      "_id": "688073e57e6538fa0100592a",
+      "scheme_name": "National Livestock Mission",
+      "category": "Agriculture",
+      "government": "Central",
+      "ministry": "Department of Animal Husbandry and Dairying",
+      "description": "Sustainable development of livestock sector focusing on entrepreneurship",
+      "benefits": "Financial support for livestock rearing, feed production, health care",
+      "eligibility": "Farmers, entrepreneurs, self-help groups, cooperatives",
+      "required_documents": "Project proposal, land/shed documents, Aadhaar card",
+      "how_to_apply": "Apply through state livestock development departments",
+      "source_url": "https://nlm.udyamimitra.in",
+      "scraped_date": "2025-07-23T11:02:17.749000"
+    },
+    {
+      "_id": "688073e57e6538fa0100592b",
+      "scheme_name": "Blue Revolution - Integrated Development and Management of Fisheries",
+      "category": "Agriculture",
+      "government": "Central",
+      "ministry": "Ministry of Fisheries, Animal Husbandry and Dairying",
+      "description": "Enhance aquaculture productivity and fish production",
+      "benefits": "Financial assistance for pond construction, fish seed, equipment, marketing",
+      "eligibility": "Fish farmers, fishermen cooperatives, entrepreneurs",
+      "required_documents": "Land/water body documents, fishing license, bank details",
+      "how_to_apply": "Through state fisheries departments or online portal",
+      "source_url": "https://dof.gov.in",
+      "scraped_date": "2025-07-23T11:02:17.749000"
+    },
+    {
+      "_id": "688073e57e6538fa0100592c",
+      "scheme_name": "National Beekeeping and Honey Mission (NBHM)",
+      "category": "Agriculture",
+      "government": "Central",
+      "ministry": "Ministry of Agriculture & Farmers Welfare",
+      "description": "Promote scientific beekeeping and develop honey value chain",
+      "benefits": "Financial support for bee colonies, equipment, processing, marketing",
+      "eligibility": "Farmers, unemployed youth, women self-help groups",
+      "required_documents": "Training certificate, Aadhaar card, bank account details",
+      "how_to_apply": "Through state agriculture departments and Khadi boards",
+      "source_url": "https://nbhm.gov.in",
+      "scraped_date": "2025-07-23T11:02:17.749000"
+    },
+    {
+      "_id": "688073e67e6538fa0100592d",
+      "scheme_name": "National Mission on Edible Oils - Oil Palm (NMEO-OP)",
+      "category": "Agriculture",
+      "government": "Central",
+      "ministry": "Ministry of Agriculture & Farmers Welfare",
+      "description": "Promote oil palm cultivation to reduce import dependency",
+      "benefits": "₹29,000 per hectare assistance in first year, processing support",
+      "eligibility": "Farmers in suitable states for oil palm cultivation",
+      "required_documents": "Land ownership proof, soil test report, bank details",
+      "how_to_apply": "Through state oil palm development agencies",
+      "source_url": "https://nmeo-op.gov.in",
+      "scraped_date": "2025-07-23T11:02:17.749000"
+    },
+    {
+      "_id": "688073e67e6538fa0100592e",
+      "scheme_name": "Central Sector Scheme on Formation and Promotion of New FPOs",
+      "category": "Agriculture",
+      "government": "Central",
+      "ministry": "Ministry of Agriculture & Farmers Welfare",
+      "description": "Form 10,000 new FPOs with financial support for 5 years",
+      "benefits": "₹18 lakh financial assistance per FPO over 3 years",
+      "eligibility": "Groups of farmers forming FPOs",
+      "required_documents": "FPO registration documents, member details, business plan",
+      "how_to_apply": "Through implementing agencies like NABARD, SFAC",
+      "source_url": "https://sfac.in",
+      "scraped_date": "2025-07-23T11:02:17.749000"
+    },
+    {
+      "_id": "688073e67e6538fa0100592f",
+      "scheme_name": "Pradhan Mantri Matsya Sampada Yojana (PMMSY)",
+      "category": "Agriculture",
+      "government": "Central",
+      "ministry": "Ministry of Fisheries, Animal Husbandry and Dairying",
+      "description": "Enhance fish production and productivity from aquaculture and fisheries",
+      "benefits": "Financial assistance for infrastructure, technology, marketing, export",
+      "eligibility": "Fish farmers, fishermen, entrepreneurs, cooperatives",
+      "required_documents": "Project proposal, land/water documents, registration certificates",
+      "how_to_apply": "Online application through PMMSY portal",
+      "source_url": "https://pmmsy.dof.gov.in",
+      "scraped_date": "2025-07-23T11:02:17.749000"
+    },
+    {
+      "_id": "688073e77e6538fa01005930",
+      "scheme_name": "National Mission for Protein Supplements",
+      "category": "Agriculture",
+      "government": "Central",
+      "ministry": "Ministry of Agriculture & Farmers Welfare",
+      "description": "Increase availability of protein-rich food through pulses and animal protein",
+      "benefits": "Support for pulse production, animal husbandry, processing",
+      "eligibility": "Farmers, cooperatives, entrepreneurs in protein crop areas",
+      "required_documents": "Farmer registration, land records, project proposal",
+      "how_to_apply": "Through state agriculture and animal husbandry departments",
+      "source_url": "https://protein.gov.in",
+      "scraped_date": "2025-07-23T11:02:17.749000"
+    },
+    {
+      "_id": "688073e77e6538fa01005931",
+      "scheme_name": "Modified Interest Subvention Scheme (MISS)",
+      "category": "Agriculture",
+      "government": "Central",
+      "ministry": "Ministry of Agriculture & Farmers Welfare",
+      "description": "Provide short-term crop loans at subsidized interest rates",
+      "benefits": "Interest subvention making effective rate 4% for timely repayment farmers",
+      "eligibility": "Farmers taking crop loans from banks and cooperatives",
+      "required_documents": "Loan application, land documents, Aadhaar card, bank account",
+      "how_to_apply": "Apply for crop loans through banks and credit cooperatives",
+      "source_url": "https://agricoop.nic.in",
+      "scraped_date": "2025-07-23T11:02:17.749000"
+    },
+    {
+      "_id": "688073ee7e6538fa0100594e",
+      "scheme_name": "Macro Management of Agriculture (MMA)",
+      "category": "Agriculture",
+      "government": "Central",
+      "ministry": "Ministry of Agriculture & Farmers Welfare",
+      "description": "Flexible scheme for states to address location-specific agriculture needs",
+      "benefits": "State flexibility in agriculture development projects and interventions",
+      "eligibility": "State governments for location-specific agriculture projects",
+      "required_documents": "State proposal, project guidelines compliance",
+      "how_to_apply": "State agriculture departments submit proposals to center",
+      "source_url": "https://agricoop.gov.in",
+      "scraped_date": "2025-07-23T11:02:17.749000"
+    },
+    {
+      "_id": "688073ee7e6538fa0100594f",
+      "scheme_name": "National Project on Organic Farming (NPOF)",
+      "category": "Agriculture",
+      "government": "Central",
+      "ministry": "Ministry of Agriculture & Farmers Welfare",
+      "description": "Promote organic farming practices through various interventions",
+      "benefits": "Financial assistance for organic inputs, certification, marketing",
+      "eligibility": "Farmers, groups, and institutions promoting organic farming",
+      "required_documents": "Organic farming plan, land records, group formation documents",
+      "how_to_apply": "Apply through state organic farming agencies",
+      "source_url": "https://npof.dacnet.nic.in",
+      "scraped_date": "2025-07-23T11:02:17.749000"
+    },
+    {
+      "_id": "688073ee7e6538fa01005950",
+      "scheme_name": "National Project on Management of Soil Health and Fertility (NPMS)",
+      "category": "Agriculture",
+      "government": "Central",
+      "ministry": "Ministry of Agriculture & Farmers Welfare",
+      "description": "Promote integrated nutrient management for soil health",
+      "benefits": "Soil testing, fertilizer recommendations, organic amendments support",
+      "eligibility": "All farmers across the country",
+      "required_documents": "Land ownership proof, soil samples for testing",
+      "how_to_apply": "Contact soil testing laboratories and agriculture offices",
+      "source_url": "https://soilhealth.dac.gov.in",
+      "scraped_date": "2025-07-23T11:02:17.749000"
+    },
+    {
+      "_id": "688073ee7e6538fa01005951",
+      "scheme_name": "Integrated Scheme on Agricultural Cooperation (ISAC)",
+      "category": "Agriculture",
+      "government": "Central",
+      "ministry": "Ministry of Agriculture & Farmers Welfare",
+      "description": "Strengthen agricultural cooperatives for farmers' benefit",
+      "benefits": "Financial support for cooperative development, infrastructure, capacity building",
+      "eligibility": "Agricultural cooperatives, cooperative societies",
+      "required_documents": "Cooperative registration, financial statements, project proposal",
+      "how_to_apply": "Apply through National Cooperative Development Corporation",
+      "source_url": "https://ncdc.in",
+      "scraped_date": "2025-07-23T11:02:17.749000"
+    },
+    {
+      "_id": "688073ee7e6538fa01005952",
+      "scheme_name": "Central Sector Scheme on Promotion of FPOs",
+      "category": "Agriculture",
+      "government": "Central",
+      "ministry": "Ministry of Agriculture & Farmers Welfare",
+      "description": "Support existing FPOs for sustainability and growth",
+      "benefits": "Technical support, market linkage, financial assistance for growth",
+      "eligibility": "Existing registered FPOs",
+      "required_documents": "FPO registration, financial records, growth plan",
+      "how_to_apply": "Apply through NABARD or other implementing agencies",
+      "source_url": "https://nabard.org",
+      "scraped_date": "2025-07-23T11:02:17.749000"
+    },
+    {
+      "_id": "688073ef7e6538fa01005953",
+      "scheme_name": "Market Intervention Scheme (MIS)",
+      "category": "Agriculture",
+      "government": "Central",
+      "ministry": "Ministry of Agriculture & Farmers Welfare",
+      "description": "Market intervention for agricultural commodities suffering price decline",
+      "benefits": "Price support for agricultural produce during market glut",
+      "eligibility": "Farmers producing commodities covered under MIS",
+      "required_documents": "Produce quality certificate, quantity assessment, farmer ID",
+      "how_to_apply": "Through designated agencies when MIS is declared",
+      "source_url": "https://dfpd.gov.in",
+      "scraped_date": "2025-07-23T11:02:17.749000"
+    },
+    {
+      "_id": "688073ef7e6538fa01005954",
+      "scheme_name": "Price Support Scheme (PSS)",
+      "category": "Agriculture",
+      "government": "Central",
+      "ministry": "Ministry of Agriculture & Farmers Welfare",
+      "description": "Procurement at minimum support price for specified crops",
+      "benefits": "Assured price realization at MSP for covered crops",
+      "eligibility": "Farmers producing crops covered under PSS",
+      "required_documents": "Produce quality certificate, land records, farmer registration",
+      "how_to_apply": "Sell to designated procurement agencies during procurement season",
+      "source_url": "https://fci.gov.in",
+      "scraped_date": "2025-07-23T11:02:17.749000"
+    },
+    {
+      "_id": "688073ef7e6538fa01005955",
+      "scheme_name": "Central Seed Production Programme",
+      "category": "Agriculture",
+      "government": "Central",
+      "ministry": "Ministry of Agriculture & Farmers Welfare",
+      "description": "Ensure availability of quality seeds for important crops",
+      "benefits": "Quality seed production and distribution support",
+      "eligibility": "Seed producing agencies, certified seed growers",
+      "required_documents": "Seed production license, quality certification, area details",
+      "how_to_apply": "Apply through state seed development agencies",
+      "source_url": "https://seednet.gov.in",
+      "scraped_date": "2025-07-23T11:02:17.749000"
+    },
+    {
+      "_id": "688073ef7e6538fa01005956",
+      "scheme_name": "Integrated Scheme for Agriculture Marketing (ISAM)",
+      "category": "Agriculture",
+      "government": "Central",
+      "ministry": "Ministry of Agriculture & Farmers Welfare",
+      "description": "Develop agriculture marketing infrastructure and services",
+      "benefits": "Market infrastructure, grading, processing, rural haats development",
+      "eligibility": "State governments, cooperatives, private sector",
+      "required_documents": "Project proposal, land availability, technical feasibility",
+      "how_to_apply": "Apply through state agriculture marketing boards",
+      "source_url": "https://agmarknet.gov.in",
+      "scraped_date": "2025-07-23T11:02:17.749000"
+    },
+    {
+      "_id": "688073ef7e6538fa01005957",
+      "scheme_name": "National Programme for Dairy Development (NPDD)",
+      "category": "Agriculture",
+      "government": "Central",
+      "ministry": "Department of Animal Husbandry and Dairying",
+      "description": "Promote scientific dairy farming and increase milk production",
+      "benefits": "Infrastructure for milk production, processing, marketing",
+      "eligibility": "Dairy farmers, cooperatives, private dairy units",
+      "required_documents": "Project proposal, cattle ownership, land documents",
+      "how_to_apply": "Apply through National Dairy Development Board",
+      "source_url": "https://nddb.org",
+      "scraped_date": "2025-07-23T11:02:17.749000"
+    },
+    {
+      "_id": "688073f07e6538fa01005958",
+      "scheme_name": "National Programme for Bovine Breeding (NPBB)",
+      "category": "Agriculture",
+      "government": "Central",
+      "ministry": "Department of Animal Husbandry and Dairying",
+      "description": "Genetic improvement of bovines through breeding programmes",
+      "benefits": "Artificial insemination services, genetic improvement support",
+      "eligibility": "Cattle and buffalo owners, breeding institutions",
+      "required_documents": "Animal registration, breeding records, farmer identity",
+      "how_to_apply": "Contact animal husbandry departments or breeding centers",
+      "source_url": "https://dahd.nic.in",
+      "scraped_date": "2025-07-23T11:02:17.749000"
+    },
+    {
+      "_id": "688073f07e6538fa01005959",
+      "scheme_name": "Assistance to States for Developing Export Infrastructure for Agri Products",
+      "category": "Agriculture",
+      "government": "Central",
+      "ministry": "Ministry of Agriculture & Farmers Welfare",
+      "description": "Develop infrastructure for agricultural exports",
+      "benefits": "Infrastructure for export quality production, processing, packaging",
+      "eligibility": "State governments, export-oriented farmers, agribusiness",
+      "required_documents": "Export potential assessment, infrastructure plan, quality standards",
+      "how_to_apply": "Apply through Agricultural and Processed Food Products Export Development Authority",
+      "source_url": "https://apeda.gov.in",
+      "scraped_date": "2025-07-23T11:02:17.749000"
+    },
+    {
+      "_id": "688073f07e6538fa0100595a",
+      "scheme_name": "Support to State Extension Programmes for Extension Reforms",
+      "category": "Agriculture",
+      "government": "Central",
+      "ministry": "Ministry of Agriculture & Farmers Welfare",
+      "description": "Strengthen agricultural extension system in states",
+      "benefits": "Support for extension reforms, technology dissemination, farmer training",
+      "eligibility": "State agriculture departments, extension institutions",
+      "required_documents": "Extension reform plan, institutional capacity assessment",
+      "how_to_apply": "State governments apply through agriculture departments",
+      "source_url": "https://agricoop.gov.in",
+      "scraped_date": "2025-07-23T11:02:17.749000"
+    },
+    {
+      "_id": "688073f57e6538fa01005975",
+      "scheme_name": "Krishi Vigyan Kendra (KVK) Scheme",
+      "category": "Agriculture",
+      "government": "Central",
+      "ministry": "Indian Council of Agricultural Research",
+      "description": "Agricultural extension through farm science centers providing technology assessment and demonstration",
+      "benefits": "Technology demonstration, training, advisory services, input support",
+      "eligibility": "Farmers, rural youth, women, extension workers",
+      "required_documents": "Farmer registration, training application, land records",
+      "how_to_apply": "Contact nearest KVK or ICAR institutes",
+      "source_url": "https://kvk.icar.gov.in",
+      "scraped_date": "2025-07-23T11:02:17.749000"
+    },
+    {
+      "_id": "688073f67e6538fa01005976",
+      "scheme_name": "Coconut Development Board Schemes",
+      "category": "Agriculture",
+      "government": "Central",
+      "ministry": "Ministry of Agriculture & Farmers Welfare",
+      "description": "Comprehensive development of coconut cultivation and industry nationwide",
+      "benefits": "Planting material, technology, processing support, market development",
+      "eligibility": "Coconut farmers, entrepreneurs, cooperatives across suitable states",
+      "required_documents": "Land suitability proof, coconut cultivation plan, registration",
+      "how_to_apply": "Apply through Coconut Development Board regional offices",
+      "source_url": "https://coconutboard.gov.in",
+      "scraped_date": "2025-07-23T11:02:17.749000"
+    },
+    {
+      "_id": "688073f67e6538fa01005977",
+      "scheme_name": "Central Silk Board Development Schemes",
+      "category": "Agriculture",
+      "government": "Central",
+      "ministry": "Ministry of Textiles",
+      "description": "Development of sericulture sector including mulberry cultivation",
+      "benefits": "Mulberry plantation, silkworm rearing, reeling equipment, marketing",
+      "eligibility": "Sericulture farmers, entrepreneurs, women groups",
+      "required_documents": "Land documents, sericulture training certificate, project proposal",
+      "how_to_apply": "Through Central Silk Board regional offices",
+      "source_url": "https://csb.gov.in",
+      "scraped_date": "2025-07-23T11:02:17.749000"
+    },
+    {
+      "_id": "688073f67e6538fa01005978",
+      "scheme_name": "National Seeds Corporation (NSC) Schemes",
+      "category": "Agriculture",
+      "government": "Central",
+      "ministry": "Ministry of Agriculture & Farmers Welfare",
+      "description": "Production and distribution of quality seeds nationwide",
+      "benefits": "Quality seeds, certification, testing, storage facilities",
+      "eligibility": "Seed producers, farmers, seed processing agencies",
+      "required_documents": "Seed production license, quality certificates, storage facilities",
+      "how_to_apply": "Contact NSC regional offices or authorized dealers",
+      "source_url": "https://indiaseeds.com",
+      "scraped_date": "2025-07-23T11:02:17.749000"
+    },
+    {
+      "_id": "688073f67e6538fa01005979",
+      "scheme_name": "Agriculture Skill Development Scheme",
+      "category": "Agriculture",
+      "government": "Central",
+      "ministry": "Ministry of Skill Development and Entrepreneurship",
+      "description": "Skill development in agriculture and allied sectors",
+      "benefits": "Training, certification, placement assistance, tool kits",
+      "eligibility": "Rural youth, farmers, unemployed individuals",
+      "required_documents": "Age proof, educational certificates, identity documents",
+      "how_to_apply": "Through skill development centers and training partners",
+      "source_url": "https://skillindianational.com",
+      "scraped_date": "2025-07-23T11:02:17.749000"
+    },
+    {
+      "_id": "688073f67e6538fa0100597a",
+      "scheme_name": "Agri-Export Zone Development Scheme",
+      "category": "Agriculture",
+      "government": "Central",
+      "ministry": "Ministry of Commerce and Industry",
+      "description": "Develop agriculture export zones for specific products",
+      "benefits": "Infrastructure development, quality improvement, export facilitation",
+      "eligibility": "Farmers, exporters, food processing units in designated zones",
+      "required_documents": "Zone registration, export plan, quality certification",
+      "how_to_apply": "Through APEDA and export promotion councils",
+      "source_url": "https://apeda.gov.in",
+      "scraped_date": "2025-07-23T11:02:17.749000"
+    },
+    {
+      "_id": "688073f67e6538fa0100597b",
+      "scheme_name": "Central Warehousing Corporation Schemes",
+      "category": "Agriculture",
+      "government": "Central",
+      "ministry": "Ministry of Consumer Affairs, Food and Public Distribution",
+      "description": "Scientific storage and warehousing for agricultural produce",
+      "benefits": "Storage facilities, logistics support, quality preservation",
+      "eligibility": "Farmers, FPOs, traders, food processors",
+      "required_documents": "Storage requirement assessment, quality certificates",
+      "how_to_apply": "Contact CWC regional offices",
+      "source_url": "https://cewacor.nic.in",
+      "scraped_date": "2025-07-23T11:02:17.749000"
+    },
+    {
+      "_id": "688073f77e6538fa0100597c",
+      "scheme_name": "National Dairy Development Board (NDDB) Schemes",
+      "category": "Agriculture",
+      "government": "Central",
+      "ministry": "Department of Animal Husbandry and Dairying",
+      "description": "Cooperative dairy development and milk production enhancement",
+      "benefits": "Dairy infrastructure, cattle development, milk processing, marketing",
+      "eligibility": "Dairy farmers, cooperatives, milk unions",
+      "required_documents": "Cattle ownership, cooperative membership, dairy infrastructure plan",
+      "how_to_apply": "Through district cooperative milk unions",
+      "source_url": "https://nddb.coop",
+      "scraped_date": "2025-07-23T11:02:17.749000"
+    },
+    {
+      "_id": "688073f77e6538fa0100597d",
+      "scheme_name": "Central Poultry Development Organization Schemes",
+      "category": "Agriculture",
+      "government": "Central",
+      "ministry": "Department of Animal Husbandry and Dairying",
+      "description": "Scientific poultry development and training programs",
+      "benefits": "Poultry training, technical support, breeding material, disease control",
+      "eligibility": "Poultry farmers, entrepreneurs, trainers",
+      "required_documents": "Poultry farm registration, training participation, health certificates",
+      "how_to_apply": "Contact CPDO regional centers",
+      "source_url": "https://dahd.nic.in",
+      "scraped_date": "2025-07-23T11:02:17.749000"
+    },
+    {
+      "_id": "688073f77e6538fa0100597e",
+      "scheme_name": "National Research Centre Schemes",
+      "category": "Agriculture",
+      "government": "Central",
+      "ministry": "Indian Council of Agricultural Research",
+      "description": "Crop-specific research and technology development",
+      "benefits": "Improved varieties, technology transfer, training, consultancy",
+      "eligibility": "Farmers, researchers, extension workers, students",
+      "required_documents": "Research collaboration agreement, training application",
+      "how_to_apply": "Contact respective NRC institutes",
+      "source_url": "https://icar.gov.in",
+      "scraped_date": "2025-07-23T11:02:17.749000"
+    },
+    {
+      "_id": "688073f77e6538fa0100597f",
+      "scheme_name": "Central Institute of Fisheries Technology Schemes",
+      "category": "Agriculture",
+      "government": "Central",
+      "ministry": "Ministry of Fisheries, Animal Husbandry and Dairying",
+      "description": "Fisheries technology development and training",
+      "benefits": "Technology transfer, training, equipment design, quality control",
+      "eligibility": "Fish farmers, processors, entrepreneurs, researchers",
+      "required_documents": "Fisheries registration, technology requirement assessment",
+      "how_to_apply": "Contact CIFT and regional centers",
+      "source_url": "https://cift.icar.gov.in",
+      "scraped_date": "2025-07-23T11:02:17.749000"
+    },
+    {
+      "_id": "688073f77e6538fa01005980",
+      "scheme_name": "Agricultural Technology Management Agency (ATMA)",
+      "category": "Agriculture",
+      "government": "Central",
+      "ministry": "Ministry of Agriculture & Farmers Welfare",
+      "description": "Technology dissemination and farmer-centric extension services",
+      "benefits": "Technology demonstration, farmer training, input support, market linkage",
+      "eligibility": "Farmers, farmer groups, extension workers",
+      "required_documents": "Farmer registration, group formation documents, training application",
+      "how_to_apply": "Through district ATMA offices",
+      "source_url": "https://extensionreforms.dacnet.nic.in",
+      "scraped_date": "2025-07-23T11:02:17.749000"
+    },
+    {
+      "_id": "688073f77e6538fa01005981",
+      "scheme_name": "Biotechnology in Agriculture Scheme",
+      "category": "Agriculture",
+      "government": "Central",
+      "ministry": "Department of Biotechnology",
+      "description": "Application of biotechnology in agriculture for crop improvement",
+      "benefits": "Biotech research support, improved varieties, technology transfer",
+      "eligibility": "Research institutions, universities, biotech companies",
+      "required_documents": "Research proposal, institutional approval, collaboration agreement",
+      "how_to_apply": "Submit proposals to Department of Biotechnology",
+      "source_url": "https://dbtindia.gov.in",
+      "scraped_date": "2025-07-23T11:02:17.749000"
+    },
+    {
+      "_id": "688073f87e6538fa01005982",
+      "scheme_name": "Rashtriya Krishi Vigyan Yojana (RKVY) - RAFTAAR",
+      "category": "Agriculture",
+      "government": "Central",
+      "ministry": "Ministry of Agriculture & Farmers Welfare",
+      "description": "Remunerative Approaches for Agriculture and Allied sector Rejuvenation",
+      "benefits": "Value chain development, technology adoption, infrastructure creation",
+      "eligibility": "State governments, farmer organizations, private sector",
+      "required_documents": "State action plan, project proposals, implementation guidelines",
+      "how_to_apply": "State governments submit annual action plans",
+      "source_url": "https://rkvy.nic.in",
+      "scraped_date": "2025-07-23T11:02:17.749000"
+    }
+  ]
+}

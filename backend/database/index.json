@@ -1,0 +1,91 @@
+{
+  "title": "Government Schemes Database Export",
+  "description": "Exported scheme data from MongoDB Atlas - Organized by Government Type",
+  "exported_at": "2025-07-26T22:40:39.881504",
+  "total_schemes": 841,
+  "total_files": 10,
+  "organization": {
+    "TN_government": {
+      "folder": "TN_government/",
+      "total_schemes": 391,
+      "categories": ["education", "medical", "agriculture", "housing", "employment"]
+    },
+    "central_government": {
+      "folder": "central_government/", 
+      "total_schemes": 450,
+      "categories": ["education", "housing", "medical", "employment", "agriculture"]
+    }
+  },
+  "files": [
+    {
+      "filename": "TN_government/TN_government_education_schemes.json",
+      "database": "TN_government",
+      "collection": "education",
+      "scheme_count": 57,
+      "description": "57 schemes from TN_government.education"
+    },
+    {
+      "filename": "TN_government/TN_government_medical_schemes.json",
+      "database": "TN_government",
+      "collection": "medical",
+      "scheme_count": 73,
+      "description": "73 schemes from TN_government.medical"
+    },
+    {
+      "filename": "TN_government/TN_government_agriculture_schemes.json",
+      "database": "TN_government",
+      "collection": "agriculture",
+      "scheme_count": 107,
+      "description": "107 schemes from TN_government.agriculture"
+    },
+    {
+      "filename": "TN_government/TN_government_housing_schemes.json",
+      "database": "TN_government",
+      "collection": "housing",
+      "scheme_count": 83,
+      "description": "83 schemes from TN_government.housing"
+    },
+    {
+      "filename": "TN_government/TN_government_employment_schemes.json",
+      "database": "TN_government",
+      "collection": "employment",
+      "scheme_count": 71,
+      "description": "71 schemes from TN_government.employment"
+    },
+    {
+      "filename": "central_government/central_government_education_schemes.json",
+      "database": "central_government",
+      "collection": "education",
+      "scheme_count": 101,
+      "description": "101 schemes from central_government.education"
+    },
+    {
+      "filename": "central_government/central_government_housing_schemes.json",
+      "database": "central_government",
+      "collection": "housing",
+      "scheme_count": 108,
+      "description": "108 schemes from central_government.housing"
+    },
+    {
+      "filename": "central_government/central_government_medical_schemes.json",
+      "database": "central_government",
+      "collection": "medical",
+      "scheme_count": 77,
+      "description": "77 schemes from central_government.medical"
+    },
+    {
+      "filename": "central_government/central_government_employment_schemes.json",
+      "database": "central_government",
+      "collection": "employment",
+      "scheme_count": 80,
+      "description": "80 schemes from central_government.employment"
+    },
+    {
+      "filename": "central_government/central_government_agriculture_schemes.json",
+      "database": "central_government",
+      "collection": "agriculture",
+      "scheme_count": 84,
+      "description": "84 schemes from central_government.agriculture"
+    }
+  ]
+}

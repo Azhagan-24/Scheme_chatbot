@@ -1,0 +1,2437 @@
+{
+  "metadata": {
+    "database": "central_government",
+    "collection": "education",
+    "exported_at": "2025-07-26T22:40:39.289892",
+    "total_schemes": 101,
+    "export_source": "MongoDB Atlas"
+  },
+  "schemes": [
+    {
+      "_id": "687f1b859bc5208b4f6430fe",
+      "scheme_name": "National Apprenticeship Training Scheme",
+      "benefits": "This Portal is a Mission Mode Project under the National E-Governance Plan, and is owned, designed and developed by National Informatics Centre (NIC), Ministry of Electronics & Information Technology, Government of India. The content linked through NPI is owned and maintained by the respective Ministries/Departments.",
+      "category": "Education",
+      "eligibility": {
+        "age": "18+",
+        "income_below": "₹3 lakhs per annum",
+        "caste": "All",
+        "profession": "All"
+      },
+      "how_to_apply": "Visit https://www.india.gov.in/spotlight/national-apprenticeship-training-scheme or approach nearby CSC center",
+      "language": "en",
+      "last_updated": "2025-07-22",
+      "official_link": "https://www.india.gov.in/spotlight/national-apprenticeship-training-scheme",
+      "required_documents": [
+        "Aadhaar Card",
+        "Income Certificate",
+        "Bank Passbook",
+        "Caste Certificate (if applicable)"
+      ],
+      "scraped_date": "2025-07-22T10:48:35.284000",
+      "source": "government_portal",
+      "state": "All India"
+    },
+    {
+      "_id": "687f1f2c9bc5208b4f64311b",
+      "scheme_name": "Sarva Shiksha Abhiyan",
+      "benefits": "This Portal is a Mission Mode Project under the National E-Governance Plan, and is owned, designed and developed by National Informatics Centre (NIC), Ministry of Electronics & Information Technology, Government of India. The content linked through NPI is owned and maintained by the respective Ministries/Departments.",
+      "category": "Education",
+      "eligibility": {
+        "age": "18+",
+        "income_below": "₹3 lakhs per annum",
+        "caste": "All",
+        "profession": "All"
+      },
+      "how_to_apply": "Visit https://www.india.gov.in/spotlight/sarva-shiksha-abhiyan or approach nearby CSC center",
+      "language": "en",
+      "last_updated": "2025-07-22",
+      "official_link": "https://www.india.gov.in/spotlight/sarva-shiksha-abhiyan",
+      "required_documents": [
+        "Aadhaar Card",
+        "Income Certificate",
+        "Bank Passbook",
+        "Caste Certificate (if applicable)"
+      ],
+      "scraped_date": "2025-07-22T10:48:36.697000",
+      "source": "government_portal",
+      "state": "All India"
+    },
+    {
+      "_id": "687f1f2e9bc5208b4f64311c",
+      "scheme_name": "Mid Day Meal Scheme",
+      "benefits": "This Portal is a Mission Mode Project under the National E-Governance Plan, and is owned, designed and developed by National Informatics Centre (NIC), Ministry of Electronics & Information Technology, Government of India. The content linked through NPI is owned and maintained by the respective Ministries/Departments.",
+      "category": "Education",
+      "eligibility": {
+        "age": "18+",
+        "income_below": "₹3 lakhs per annum",
+        "caste": "All",
+        "profession": "All"
+      },
+      "how_to_apply": "Visit https://www.india.gov.in/spotlight/mid-day-meal-scheme or approach nearby CSC center",
+      "language": "en",
+      "last_updated": "2025-07-22",
+      "official_link": "https://www.india.gov.in/spotlight/mid-day-meal-scheme",
+      "required_documents": [
+        "Aadhaar Card",
+        "Income Certificate",
+        "Bank Passbook",
+        "Caste Certificate (if applicable)"
+      ],
+      "scraped_date": "2025-07-22T10:48:38.064000",
+      "source": "government_portal",
+      "state": "All India"
+    },
+    {
+      "_id": "687f1f309bc5208b4f64311d",
+      "scheme_name": "Digital India Programme",
+      "benefits": "This Portal is a Mission Mode Project under the National E-Governance Plan, and is owned, designed and developed by National Informatics Centre (NIC), Ministry of Electronics & Information Technology, Government of India. The content linked through NPI is owned and maintained by the respective Ministries/Departments.",
+      "category": "Education",
+      "eligibility": {
+        "age": "18+",
+        "income_below": "₹3 lakhs per annum",
+        "caste": "All",
+        "profession": "All"
+      },
+      "how_to_apply": "Visit https://www.india.gov.in/spotlight/digital-india-programme or approach nearby CSC center",
+      "language": "en",
+      "last_updated": "2025-07-22",
+      "official_link": "https://www.india.gov.in/spotlight/digital-india-programme",
+      "required_documents": [
+        "Aadhaar Card",
+        "Income Certificate",
+        "Bank Passbook",
+        "Caste Certificate (if applicable)"
+      ],
+      "scraped_date": "2025-07-22T10:48:40.662000",
+      "source": "government_portal",
+      "state": "All India"
+    },
+    {
+      "_id": "687f1f329bc5208b4f64311e",
+      "scheme_name": "Beti Bachao Beti Padhao",
+      "benefits": "This Portal is a Mission Mode Project under the National E-Governance Plan, and is owned, designed and developed by National Informatics Centre (NIC), Ministry of Electronics & Information Technology, Government of India. The content linked through NPI is owned and maintained by the respective Ministries/Departments.",
+      "category": "Education",
+      "eligibility": {
+        "age": "18+",
+        "income_below": "₹3 lakhs per annum",
+        "caste": "All",
+        "profession": "All"
+      },
+      "how_to_apply": "Visit https://www.india.gov.in/spotlight/beti-bachao-beti-padhao or approach nearby CSC center",
+      "language": "en",
+      "last_updated": "2025-07-22",
+      "official_link": "https://www.india.gov.in/spotlight/beti-bachao-beti-padhao",
+      "required_documents": [
+        "Aadhaar Card",
+        "Income Certificate",
+        "Bank Passbook",
+        "Caste Certificate (if applicable)"
+      ],
+      "scraped_date": "2025-07-22T10:48:42.012000",
+      "source": "government_portal",
+      "state": "All India"
+    },
+    {
+      "_id": "687f1f6d9bc5208b4f643140",
+      "scheme_name": "Pradhan Mantri Vidya Lakshmi Scheme",
+      "benefits": "Education loans for higher studies with government guarantee",
+      "category": "Education",
+      "eligibility": {
+        "age": "18+",
+        "income_below": "₹6 lakh per annum",
+        "caste": "All",
+        "profession": "Student"
+      },
+      "how_to_apply": "Apply online at vidyalakshmi.co.in",
+      "language": "en",
+      "last_updated": "2025-07-22",
+      "official_link": "https://vidyalakshmi.co.in/",
+      "required_documents": [
+        "Aadhaar Card",
+        "Admission Letter",
+        "Income Certificate"
+      ],
+      "scraped_date": "2025-07-22T10:49:41.726000",
+      "source": "verified_data",
+      "state": "All India"
+    },
+    {
+      "_id": "687f1f6d9bc5208b4f643141",
+      "scheme_name": "National Scholarship Portal",
+      "benefits": "Various scholarships for students from different backgrounds",
+      "category": "Education",
+      "eligibility": {
+        "age": "5-25 years",
+        "income_below": "Varies by scheme",
+        "caste": "All",
+        "profession": "Student"
+      },
+      "how_to_apply": "Apply online at scholarships.gov.in",
+      "language": "en",
+      "last_updated": "2025-07-22",
+      "official_link": "https://scholarships.gov.in/",
+      "required_documents": [
+        "Aadhaar Card",
+        "Income Certificate",
+        "Caste Certificate"
+      ],
+      "scraped_date": "2025-07-22T10:49:41.770000",
+      "source": "verified_data",
+      "state": "All India"
+    },
+    {
+      "_id": "687f33c13d850ef4c3f66084",
+      "scheme_name": "Post Matric Scholarship for SC Students",
+      "benefits": "Financial assistance for SC students pursuing post-matriculation studies including tuition fee reimbursement, maintenance allowance, and study materials support",
+      "category": "Education",
+      "eligibility": {
+        "age": "18-35 years",
+        "income_below": "₹2,50,000",
+        "caste": "SC",
+        "profession": "Student pursuing higher education"
+      },
+      "how_to_apply": "Apply online through National Scholarship Portal (scholarships.gov.in) with caste certificate, income certificate, and educational documents",
+      "language": "en",
+      "last_updated": "2025-07-22",
+      "official_link": "https://scholarships.gov.in/fresh/newstdRegfrmInstruction",
+      "required_documents": [
+        "Aadhaar Card",
+        "SC Caste Certificate",
+        "Income Certificate",
+        "Educational Certificates",
+        "Bank Passbook",
+        "Passport Size Photo"
+      ],
+      "scraped_date": "2025-07-22T12:16:11.520450",
+      "source": "comprehensive_database",
+      "state": "Central"
+    },
+    {
+      "_id": "687f33c23d850ef4c3f66085",
+      "scheme_name": "Prime Minister's Special Scholarship Scheme for J&K Students",
+      "benefits": "Special scholarship worth ₹30,000 per year for general degree courses and ₹1,25,000 for professional courses for J&K students",
+      "category": "Education",
+      "eligibility": {
+        "age": "17-25 years",
+        "income_below": "₹8,00,000",
+        "caste": "All categories",
+        "profession": "J&K domicile student"
+      },
+      "how_to_apply": "Apply through AICTE portal or designated education institutions with domicile certificate and academic records",
+      "language": "en",
+      "last_updated": "2025-07-22",
+      "official_link": "https://www.aicte-india.org/schemes/pm-special-scholarship-scheme",
+      "required_documents": [
+        "Domicile Certificate (J&K)",
+        "Academic Records",
+        "Aadhaar Card",
+        "Income Certificate",
+        "Bank Details"
+      ],
+      "scraped_date": "2025-07-22T12:16:11.520463",
+      "source": "comprehensive_database",
+      "state": "Central"
+    },
+    {
+      "_id": "687f33c23d850ef4c3f66086",
+      "scheme_name": "National Fellowship for Scheduled Caste Students",
+      "benefits": "Fellowship for SC students pursuing M.Phil/Ph.D with monthly fellowship of ₹25,000 for JRF and ₹28,000 for SRF plus contingency allowance",
+      "category": "Education",
+      "eligibility": {
+        "age": "22-35 years",
+        "income_below": "₹6,00,000",
+        "caste": "SC",
+        "profession": "Research Scholar, M.Phil/Ph.D student"
+      },
+      "how_to_apply": "Apply through UGC portal with research proposal, SC certificate, and university admission letter",
+      "language": "en",
+      "last_updated": "2025-07-22",
+      "official_link": "https://www.ugc.gov.in/oldpdf/Schemes/NF-SC.pdf",
+      "required_documents": [
+        "SC Certificate",
+        "M.Phil/Ph.D Admission Letter",
+        "Research Proposal",
+        "Academic Transcripts",
+        "Aadhaar Card",
+        "Bank Details"
+      ],
+      "scraped_date": "2025-07-22T12:16:11.520470",
+      "source": "comprehensive_database",
+      "state": "Central"
+    },
+    {
+      "_id": "687f33c23d850ef4c3f66087",
+      "scheme_name": "INSPIRE Fellowship Programme for Doctoral Research",
+      "benefits": "Fellowship for pursuing doctoral research in basic and applied sciences with monthly fellowship of ₹35,000 and research grant of ₹3,00,000",
+      "category": "Education",
+      "eligibility": {
+        "age": "22-32 years",
+        "income_below": "₹10,00,000",
+        "caste": "All categories",
+        "profession": "Science graduate, Research aspirant"
+      },
+      "how_to_apply": "Apply online through DST INSPIRE portal with detailed research proposal and supervisor consent",
+      "language": "en",
+      "last_updated": "2025-07-22",
+      "official_link": "https://online-inspire.gov.in/",
+      "required_documents": [
+        "Science Degree Certificate",
+        "Research Proposal",
+        "Supervisor Consent Letter",
+        "Aadhaar Card",
+        "Bank Details",
+        "GATE/NET Score"
+      ],
+      "scraped_date": "2025-07-22T12:16:11.520477",
+      "source": "comprehensive_database",
+      "state": "Central"
+    },
+    {
+      "_id": "687f33c33d850ef4c3f66088",
+      "scheme_name": "Ministry of Education   Government of India, Ministry of Education",
+      "benefits": "Grants Commission (Friday, 6 June 2025 - 5:18pm) - (311.",
+      "category": "Education",
+      "eligibility": {
+        "age": "18-35 years",
+        "income_below": "₹8,00,000",
+        "caste": "All categories",
+        "profession": "Student, Researcher"
+      },
+      "how_to_apply": "Application Who s Who Ministers DepartmentsSchool Education   Literacy Higher Education Documents   Reports StatisticsSchool Education Higher Education Expenditure on Education Miscellaneous InstitutionsSchool Education And Literacy Higher Education BoardsNational Boards Private National Boards International Boards MultimediaYouTube Channel Audio Photo Gallery DashboardSchool Education Dashboard H",
+      "language": "en",
+      "last_updated": "2025-07-22",
+      "official_link": "https://www.education.gov.in/en",
+      "required_documents": [
+        "Passport Size Photo"
+      ],
+      "scraped_date": "2025-07-22T12:16:15.583825",
+      "source": "dynamic_extraction",
+      "state": "Central"
+    },
+    {
+      "_id": "7e610dbb6ee0483dbffef90c",
+      "scheme_name": "Post Matric Scholarship for ST Students",
+      "category": "Education",
+      "benefits": "Complete financial support for ST students in higher education including tuition fees, hostel charges, and monthly maintenance allowance up to ₹1,200",
+      "eligibility": {
+        "age": "18-35 years",
+        "income_below": "₹2,50,000",
+        "caste": "ST",
+        "profession": "Student"
+      },
+      "how_to_apply": "Apply through official portal or visit designated office. Check official website: https://scholarships.gov.in/fresh/newstdRegfrmInstruction",
+      "language": "en",
+      "last_updated": "2025-07-22",
+      "official_link": "https://scholarships.gov.in/fresh/newstdRegfrmInstruction",
+      "required_documents": [
+        "Aadhaar Card",
+        "ST Caste Certificate",
+        "Income Certificate",
+        "Educational Certificates",
+        "Bank Passbook"
+      ],
+      "scraped_date": "2025-07-22T12:32:16.788331",
+      "source": "comprehensive_database",
+      "state": "Central"
+    },
+    {
+      "_id": "32918351a0b14c9493a84e77",
+      "scheme_name": "Post Matric Scholarship for OBC Students",
+      "category": "Education",
+      "benefits": "Educational assistance for OBC students with tuition fee support and maintenance allowance for pursuing graduate and post-graduate courses",
+      "eligibility": {
+        "age": "18-35 years",
+        "income_below": "₹1,00,000",
+        "caste": "OBC",
+        "profession": "Student"
+      },
+      "how_to_apply": "Apply through official portal or visit designated office. Check official website: https://scholarships.gov.in/fresh/newstdRegfrmInstruction",
+      "language": "en",
+      "last_updated": "2025-07-22",
+      "official_link": "https://scholarships.gov.in/fresh/newstdRegfrmInstruction",
+      "required_documents": [
+        "Aadhaar Card",
+        "OBC Certificate",
+        "Income Certificate",
+        "Educational Certificates",
+        "Bank Passbook"
+      ],
+      "scraped_date": "2025-07-22T12:32:16.788349",
+      "source": "comprehensive_database",
+      "state": "Central"
+    },
+    {
+      "_id": "6c180f89f3ae41a1a1cd1e27",
+      "scheme_name": "National Fellowship for OBC Students",
+      "category": "Education",
+      "benefits": "Research fellowship for OBC students in M.Phil/Ph.D programs with monthly stipend of ₹25,000-₹28,000 and research contingency grant",
+      "eligibility": {
+        "age": "22-35 years",
+        "income_below": "₹6,00,000",
+        "caste": "OBC",
+        "profession": "Research Scholar"
+      },
+      "how_to_apply": "Apply through official portal or visit designated office. Check official website: https://www.ugc.gov.in/schemes/",
+      "language": "en",
+      "last_updated": "2025-07-22",
+      "official_link": "https://www.ugc.gov.in/schemes/",
+      "required_documents": [
+        "OBC Certificate",
+        "Research Proposal",
+        "Academic Records",
+        "Aadhaar Card",
+        "Bank Details"
+      ],
+      "scraped_date": "2025-07-22T12:32:16.788390",
+      "source": "comprehensive_database",
+      "state": "Central"
+    },
+    {
+      "_id": "acff91c234c04274a1b6022c",
+      "scheme_name": "National Merit-cum-Means Scholarship Scheme",
+      "category": "Education",
+      "benefits": "Merit and means based scholarship for students from economically weaker sections with annual scholarship of ₹12,000 for graduate and ₹20,000 for post-graduate",
+      "eligibility": {
+        "age": "18-25 years",
+        "income_below": "₹6,00,000",
+        "caste": "All categories",
+        "profession": "Meritorious Student"
+      },
+      "how_to_apply": "Apply through official portal or visit designated office. Check official website: https://www.ugc.gov.in/schemes/",
+      "language": "en",
+      "last_updated": "2025-07-22",
+      "official_link": "https://www.ugc.gov.in/schemes/",
+      "required_documents": [
+        "Academic Records",
+        "Income Certificate",
+        "Aadhaar Card",
+        "Bank Details",
+        "Merit Certificate"
+      ],
+      "scraped_date": "2025-07-22T12:32:16.788423",
+      "source": "comprehensive_database",
+      "state": "Central"
+    },
+    {
+      "_id": "e8b8d4eaabe4425d8ee55155",
+      "scheme_name": "Central Sector Scheme of Scholarship for College and University Students",
+      "category": "Education",
+      "benefits": "Merit-based scholarship of ₹10,000 per year for undergraduate and ₹20,000 for postgraduate students based on 12th standard marks",
+      "eligibility": {
+        "age": "17-25 years",
+        "income_below": "₹6,00,000",
+        "caste": "All categories",
+        "profession": "College/University Student"
+      },
+      "how_to_apply": "Apply through official portal or visit designated office. Check official website: https://scholarships.gov.in/",
+      "language": "en",
+      "last_updated": "2025-07-22",
+      "official_link": "https://scholarships.gov.in/",
+      "required_documents": [
+        "12th Standard Marksheet",
+        "College Admission Letter",
+        "Income Certificate",
+        "Aadhaar Card",
+        "Bank Passbook"
+      ],
+      "scraped_date": "2025-07-22T12:32:16.788437",
+      "source": "comprehensive_database",
+      "state": "Central"
+    },
+    {
+      "_id": "30193bdef64c4f56a13fc1be",
+      "scheme_name": "Rajiv Gandhi National Fellowship for SC/ST Students",
+      "category": "Education",
+      "benefits": "Fellowship for SC/ST students pursuing research leading to M.Phil/Ph.D with monthly fellowship and contingency grant for research work",
+      "eligibility": {
+        "age": "22-35 years",
+        "income_below": "₹6,00,000",
+        "caste": "SC/ST",
+        "profession": "Research Scholar"
+      },
+      "how_to_apply": "Apply through official portal or visit designated office. Check official website: https://www.ugc.gov.in/schemes/",
+      "language": "en",
+      "last_updated": "2025-07-22",
+      "official_link": "https://www.ugc.gov.in/schemes/",
+      "required_documents": [
+        "SC/ST Certificate",
+        "Research Proposal",
+        "University Admission Letter",
+        "Academic Transcripts",
+        "Aadhaar Card"
+      ],
+      "scraped_date": "2025-07-22T12:32:16.788496",
+      "source": "comprehensive_database",
+      "state": "Central"
+    },
+    {
+      "_id": "a54e19c78b9840ac97b61d57",
+      "scheme_name": "Maulana Azad National Fellowship for Minority Students",
+      "category": "Education",
+      "benefits": "Fellowship for minority community students pursuing M.Phil/Ph.D with monthly fellowship of ₹25,000-₹28,000 and research contingency",
+      "eligibility": {
+        "age": "22-35 years",
+        "income_below": "₹6,00,000",
+        "caste": "Minority communities",
+        "profession": "Research Scholar"
+      },
+      "how_to_apply": "Apply through official portal or visit designated office. Check official website: https://www.ugc.gov.in/schemes/",
+      "language": "en",
+      "last_updated": "2025-07-22",
+      "official_link": "https://www.ugc.gov.in/schemes/",
+      "required_documents": [
+        "Minority Certificate",
+        "Research Proposal",
+        "Academic Records",
+        "Aadhaar Card",
+        "Bank Details"
+      ],
+      "scraped_date": "2025-07-22T12:32:16.788508",
+      "source": "comprehensive_database",
+      "state": "Central"
+    },
+    {
+      "_id": "37248a8e917645fa9e33085b",
+      "scheme_name": "National Scholarship for Persons with Disabilities",
+      "category": "Education",
+      "benefits": "Financial assistance for students with disabilities pursuing higher education with scholarship amount varying based on course and disability percentage",
+      "eligibility": {
+        "age": "18-35 years",
+        "income_below": "₹8,00,000",
+        "caste": "All categories",
+        "profession": "Student with disability"
+      },
+      "how_to_apply": "Apply through official portal or visit designated office. Check official website: https://scholarships.gov.in/",
+      "language": "en",
+      "last_updated": "2025-07-22",
+      "official_link": "https://scholarships.gov.in/",
+      "required_documents": [
+        "Disability Certificate",
+        "Medical Certificate",
+        "Educational Records",
+        "Income Certificate",
+        "Aadhaar Card"
+      ],
+      "scraped_date": "2025-07-22T12:32:16.788522",
+      "source": "comprehensive_database",
+      "state": "Central"
+    },
+    {
+      "_id": "6d7801d8d16c47f28ea675e4",
+      "scheme_name": "Kishore Vaigyanik Protsahan Yojana (KVPY)",
+      "category": "Education",
+      "benefits": "Scholarship program for students pursuing research career in science with monthly fellowship of ₹5,000 in UG and ₹7,000 in PG/PhD",
+      "eligibility": {
+        "age": "17-25 years",
+        "income_below": "₹12,00,000",
+        "caste": "All categories",
+        "profession": "Science student"
+      },
+      "how_to_apply": "Apply through official portal or visit designated office. Check official website: https://kvpy.iisc.ac.in/",
+      "language": "en",
+      "last_updated": "2025-07-22",
+      "official_link": "https://kvpy.iisc.ac.in/",
+      "required_documents": [
+        "KVPY Exam Certificate",
+        "Academic Records",
+        "Aadhaar Card",
+        "Bank Details",
+        "Science Course Enrollment"
+      ],
+      "scraped_date": "2025-07-22T12:32:16.788609",
+      "source": "comprehensive_database",
+      "state": "Central"
+    },
+    {
+      "_id": "516de0bad4bb4c928a6c29ca",
+      "scheme_name": "Junior Research Fellowship (CSIR-UGC NET)",
+      "category": "Education",
+      "benefits": "Research fellowship for qualifying CSIR-UGC NET with monthly fellowship of ₹31,000 and contingency grant for research scholars",
+      "eligibility": {
+        "age": "22-28 years",
+        "income_below": "No income limit",
+        "caste": "All categories",
+        "profession": "NET qualified research scholar"
+      },
+      "how_to_apply": "Apply through official portal or visit designated office. Check official website: https://csirhrdg.res.in/",
+      "language": "en",
+      "last_updated": "2025-07-22",
+      "official_link": "https://csirhrdg.res.in/",
+      "required_documents": [
+        "NET Certificate",
+        "Research Proposal",
+        "Academic Transcripts",
+        "Aadhaar Card",
+        "Bank Details"
+      ],
+      "scraped_date": "2025-07-22T12:32:16.788621",
+      "source": "comprehensive_database",
+      "state": "Central"
+    },
+    {
+      "_id": "687f87acb0c07a107b218aae",
+      "scheme_name": "Ministry of Education, GoI",
+      "sector": "education",
+      "scheme_type": "central",
+      "description": "School Education Shagun is an over reaching initiative to improve the school education system. The initiative involves creating a junction in the form of a platform for all portals and websites of the Department of School Education in the Government of India and all States and Union Territories (UTs). The word 'Shagun' is coined from two different words 'Shala', meaning Schools and 'Gunvatta' meaning Quality.",
+      "benefits": "Educational financial assistance and support",
+      "eligibility_criteria": "Contact institution for eligibility details",
+      "documents_required": "THEME DEBUGTHEME HOOK: 'menu__major_documents'FILE NAME SUGGESTIONS: * menu--major-documents.html.twig x menu.html.twigBEGIN OUTPUT from 'modules/menus_attribute/templates/menu.html.twig'PAB Minutes Recent Report New/Updated Guidelines Monthly Summary Detailed Demand for Grants Financial Sanction Finance Minutes Planning Audit ReportEND OUTPUT from 'modules/menus_attribute/templates/menu.html.twig'",
+      "application_process": "Apply through official website or concerned office",
+      "website_source": "dsel.education.gov.in",
+      "department_ministry": "Central Education Department",
+      "languages_available": [
+        "English"
+      ],
+      "tags": [
+        "research",
+        "infrastructure",
+        "digital",
+        "teacher",
+        "merit_based",
+        "vocational",
+        "technical",
+        "higher_education",
+        "scholarship",
+        "book",
+        "school"
+      ],
+      "last_updated": "2025-07-22T12:43:17.445000",
+      "official_scheme_url": "https://dsel.education.gov.in"
+    },
+    {
+      "_id": "687f87adb0c07a107b218aaf",
+      "scheme_name": "Ministry of Education, GoI",
+      "sector": "education",
+      "scheme_type": "central",
+      "description": "School Education Shagun is an over reaching initiative to improve the school education system. The initiative involves creating a junction in the form of a platform for all portals and websites of the Department of School Education in the Government of India and all States and Union Territories (UTs). The word 'Shagun' is coined from two different words 'Shala', meaning Schools and 'Gunvatta' meaning Quality.",
+      "benefits": "Educational financial assistance and support",
+      "eligibility_criteria": "Contact institution for eligibility details",
+      "documents_required": "THEME DEBUGTHEME HOOK: 'menu__major_documents'FILE NAME SUGGESTIONS: * menu--major-documents.html.twig x menu.html.twigBEGIN OUTPUT from 'modules/menus_attribute/templates/menu.html.twig'PAB Minutes Recent Report New/Updated Guidelines Monthly Summary Detailed Demand for Grants Financial Sanction Finance Minutes Planning Audit ReportEND OUTPUT from 'modules/menus_attribute/templates/menu.html.twig'",
+      "application_process": "Apply through official website or concerned office",
+      "website_source": "dsel.education.gov.in",
+      "department_ministry": "Central Education Department",
+      "languages_available": [
+        "English"
+      ],
+      "tags": [
+        "research",
+        "infrastructure",
+        "digital",
+        "teacher",
+        "merit_based",
+        "vocational",
+        "technical",
+        "higher_education",
+        "scholarship",
+        "book",
+        "school"
+      ],
+      "last_updated": "2025-07-22T12:43:19.692000",
+      "official_scheme_url": "https://dsel.education.gov.in/"
+    },
+    {
+      "_id": "687f87adb0c07a107b218ab0",
+      "scheme_name": "Higher Education Institution Directory",
+      "sector": "education",
+      "scheme_type": "central",
+      "description": "",
+      "benefits": "Educational financial assistance and support",
+      "eligibility_criteria": "Contact institution for eligibility details",
+      "documents_required": "Standard educational and identity documents",
+      "application_process": "Apply through official website or concerned office",
+      "website_source": "dashboard.aishe.gov.in",
+      "department_ministry": "Central Education Department",
+      "languages_available": [
+        "English"
+      ],
+      "tags": [
+        "higher_education"
+      ],
+      "last_updated": "2025-07-22T12:43:29.799000",
+      "official_scheme_url": "https://dashboard.aishe.gov.in"
+    },
+    {
+      "_id": "687f87adb0c07a107b218ab1",
+      "scheme_name": "Students Students",
+      "sector": "education",
+      "scheme_type": "central",
+      "description": "Dark Contrast",
+      "benefits": "Educational financial assistance and support",
+      "eligibility_criteria": "Contact institution for eligibility details",
+      "documents_required": "Standard educational and identity documents",
+      "application_process": "Apply through official website or concerned office",
+      "website_source": "scholarships.gov.in",
+      "department_ministry": "Central Education Department",
+      "languages_available": [
+        "English",
+        "<Li Class=\"Nav-Item Dropdown \">\n                            <A Class=\"Nav-Link Language\" Href=\"Home\" Role=\"Button\" Data-Bs-Toggle=\"Dropdown\" Aria-Expanded=\"False\">\n                                English <Img Src=\"/Public/Assets2425/Images/Icons/Arrow.Svg\"></A>\n                            </A>\n                            <Ul Class=\"Dropdown-Menu Language-Dropdownmenu\">\n                                <Li><A Class=\"Dropdown-Item\" Href=\"Home\">English</A></Li>\n                                <Li><A Class=\"Dropdown-Item\" Href=\"#\">Hindi</A></Li>\n\n                            </Ul>\n                        </Li>",
+        "<Div Class=\"Radio\">\n                <Label><Input Type=\"Radio\" Name=\"Optradio\" Value=\"Bengali\">Bengali</Label>\n              </Div>",
+        "Hindi",
+        "<Div Class=\"Radio\">\n                <Label><Input Type=\"Radio\" Name=\"Optradio\" Value=\"Marathi\">Marathi</Label>\n              </Div>\n             <Div Class=\"Radio\">\n                <Label><Input Type=\"Radio\" Name=\"Optradio\" Value=\"Assamese\">Assamese</Label>\n              </Div>\n              <Div Class=\"Radio\">\n                <Label><Input Type=\"Radio\" Name=\"Optradio\" Value=\"Gujarati\">Gujarati</Label>\n              </Div>\n              <Div Class=\"Radio\">\n                <Label><Input Type=\"Radio\" Name=\"Optradio\" Value=\"Kannada\">Kannada</Label>\n              </Div>\n            <Div Class=\"Radio\">\n                <Label><Input Type=\"Radio\" Name=\"Optradio\" Value=\"Malayalam\">Malayalam</Label>\n              </Div>\n             <Div Class=\"Radio\">\n                <Label><Input Type=\"Radio\" Name=\"Optradio\" Value=\"Nepali\">Nepali</Label>\n              </Div>\n              <Div Class=\"Radio\">\n                <Label><Input Type=\"Radio\" Name=\"Optradio\" Value=\"Oriya\">Oriya</Label>\n              </Div>\n              <Div Class=\"Radio\">\n                <Label><Input Type=\"Radio\" Name=\"Optradio\" Value=\"Punjabi\">Punjabi</Label>\n              </Div>\n            <Div Class=\"Radio\">\n                <Label><Input Type=\"Radio\" Name=\"Optradio\" Value=\"Tamil\">Tamil</Label>\n              </Div>\n            <Div Class=\"Radio\">\n                <Label><Input Type=\"Radio\" Name=\"Optradio\" Value=\"Telugu\">Telugu</Label>\n              </Div>"
+      ],
+      "tags": [
+        "scholarship",
+        "need_based",
+        "digital"
+      ],
+      "last_updated": "2025-07-22T12:43:56.372000",
+      "official_scheme_url": "https://scholarships.gov.in/home"
+    },
+    {
+      "_id": "687f87adb0c07a107b218ab2",
+      "scheme_name": "Students Students",
+      "sector": "education",
+      "scheme_type": "central",
+      "description": "Students Announcements Portal is now open for Academic Year 2025-26 to receive applications for both Pre/Post Matric and Top Class schemes of all Ministries/Departments. The students can now start registering in the portal to get their One Time Registration(OTR) numbers. View all OTR One Time Registration (OTR) is a unique 14-digit number issued based on the Aadhaar/Aadhaar Enrolment ID (EID) and is applicable for the entire academic career of the student. OTR is required to apply for scholarshi...",
+      "benefits": "Educational financial assistance and support",
+      "eligibility_criteria": "Contact institution for eligibility details",
+      "documents_required": "Standard educational and identity documents",
+      "application_process": "(Opening soon…) --> Login with your OTR ID and PASSWORD to fill and check status of your Fresh and Renewal Scholarship application form AY 2024-25 onwards.Login",
+      "website_source": "scholarships.gov.in",
+      "department_ministry": "Central Education Department",
+      "languages_available": [
+        "English",
+        "<Li Class=\"Nav-Item Dropdown \">\n                            <A Class=\"Nav-Link Language\" Href=\"Home\" Role=\"Button\" Data-Bs-Toggle=\"Dropdown\" Aria-Expanded=\"False\">\n                                English <Img Src=\"/Public/Assets2425/Images/Icons/Arrow.Svg\"></A>\n                            </A>\n                            <Ul Class=\"Dropdown-Menu Language-Dropdownmenu\">\n                                <Li><A Class=\"Dropdown-Item\" Href=\"Home\">English</A></Li>\n                                <Li><A Class=\"Dropdown-Item\" Href=\"#\">Hindi</A></Li>\n\n                            </Ul>\n                        </Li>",
+        "<Div Class=\"Radio\">\n                <Label><Input Type=\"Radio\" Name=\"Optradio\" Value=\"Bengali\">Bengali</Label>\n              </Div>",
+        "Hindi",
+        "<Div Class=\"Radio\">\n                <Label><Input Type=\"Radio\" Name=\"Optradio\" Value=\"Marathi\">Marathi</Label>\n              </Div>\n             <Div Class=\"Radio\">\n                <Label><Input Type=\"Radio\" Name=\"Optradio\" Value=\"Assamese\">Assamese</Label>\n              </Div>\n              <Div Class=\"Radio\">\n                <Label><Input Type=\"Radio\" Name=\"Optradio\" Value=\"Gujarati\">Gujarati</Label>\n              </Div>\n              <Div Class=\"Radio\">\n                <Label><Input Type=\"Radio\" Name=\"Optradio\" Value=\"Kannada\">Kannada</Label>\n              </Div>\n            <Div Class=\"Radio\">\n                <Label><Input Type=\"Radio\" Name=\"Optradio\" Value=\"Malayalam\">Malayalam</Label>\n              </Div>\n             <Div Class=\"Radio\">\n                <Label><Input Type=\"Radio\" Name=\"Optradio\" Value=\"Nepali\">Nepali</Label>\n              </Div>\n              <Div Class=\"Radio\">\n                <Label><Input Type=\"Radio\" Name=\"Optradio\" Value=\"Oriya\">Oriya</Label>\n              </Div>\n              <Div Class=\"Radio\">\n                <Label><Input Type=\"Radio\" Name=\"Optradio\" Value=\"Punjabi\">Punjabi</Label>\n              </Div>\n            <Div Class=\"Radio\">\n                <Label><Input Type=\"Radio\" Name=\"Optradio\" Value=\"Tamil\">Tamil</Label>\n              </Div>\n            <Div Class=\"Radio\">\n                <Label><Input Type=\"Radio\" Name=\"Optradio\" Value=\"Telugu\">Telugu</Label>\n              </Div>"
+      ],
+      "tags": [
+        "scholarship"
+      ],
+      "last_updated": "2025-07-22T12:43:57.713000",
+      "official_scheme_url": "https://scholarships.gov.in/Students"
+    },
+    {
+      "_id": "687f87adb0c07a107b218ab3",
+      "scheme_name": "NSP : National Scholarship Portal",
+      "sector": "education",
+      "scheme_type": "central",
+      "description": "Default checkbox NSP registered Institutes",
+      "benefits": "Educational financial assistance and support",
+      "eligibility_criteria": "Contact institution for eligibility details",
+      "documents_required": "Standard educational and identity documents",
+      "application_process": "Apply through official website or concerned office",
+      "website_source": "scholarships.gov.in",
+      "department_ministry": "Central Education Department",
+      "languages_available": [
+        "English"
+      ],
+      "tags": [
+        "scholarship"
+      ],
+      "last_updated": "2025-07-22T12:43:58.912000",
+      "official_scheme_url": "https://scholarships.gov.in/otrapplication/#/login-page"
+    },
+    {
+      "_id": "687f87aeb0c07a107b218ab4",
+      "scheme_name": "National Scholarship Portal",
+      "sector": "education",
+      "scheme_type": "central",
+      "description": "",
+      "benefits": "Educational financial assistance and support",
+      "eligibility_criteria": "Contact institution for eligibility details",
+      "documents_required": "Standard educational and identity documents",
+      "application_process": "Apply through official website or concerned office",
+      "website_source": "scholarships.gov.in",
+      "department_ministry": "Central Education Department",
+      "languages_available": [
+        "English"
+      ],
+      "tags": [
+        "scholarship"
+      ],
+      "last_updated": "2025-07-22T12:44:00.119000",
+      "official_scheme_url": "https://scholarships.gov.in/ApplicationForm/"
+    },
+    {
+      "_id": "687f87aeb0c07a107b218ab5",
+      "scheme_name": "Students Students",
+      "sector": "education",
+      "scheme_type": "central",
+      "description": "Schemes Schemes On NSP Schemes On NSP Central Sector Schemes Centrally Sponsored Schemes State Schemes Search Central Sector Scheme Select Scheme All India Council For Technical Education Department of Empowerment of Persons with Disabilities Department of Higher Education Department of School Education & Literacy Department of Social Justice & Empowerment Ministry of Home Affairs Ministry of Labour & Employment Ministry of Railways (Railway Board) Ministry of Tribal Affairs North Eastern Counci...",
+      "benefits": "by Ministry of Labour & EmploymentScheme Open from : 02-06-2025Student Application Open till : 31-08-2025Defective Application Verification Open till:15-09-2025Institute Verification Open till:15-09-2025DNO/SNO/MNO Verification Open till:30-09-2025Specifications FAQ",
+      "eligibility_criteria": "Contact institution for eligibility details",
+      "documents_required": "Standard educational and identity documents",
+      "application_process": "Apply through official website or concerned office",
+      "website_source": "scholarships.gov.in",
+      "department_ministry": "by Ministry of Railways (Railway Board)Scheme Open from : 02-06-2025Student Application Open till : 31-10-2025Defective Application Verification Open till:15-11-2025Institute Verification Open till:15-11-2025DNO/SNO/MNO Verification Open till:30-11-2025Specifications FAQ",
+      "languages_available": [
+        "English",
+        "<Li Class=\"Nav-Item Dropdown \">\n                            <A Class=\"Nav-Link Language\" Href=\"Home\" Role=\"Button\" Data-Bs-Toggle=\"Dropdown\" Aria-Expanded=\"False\">\n                                English <Img Src=\"/Public/Assets2425/Images/Icons/Arrow.Svg\"></A>\n                            </A>\n                            <Ul Class=\"Dropdown-Menu Language-Dropdownmenu\">\n                                <Li><A Class=\"Dropdown-Item\" Href=\"Home\">English</A></Li>\n                                <Li><A Class=\"Dropdown-Item\" Href=\"#\">Hindi</A></Li>\n\n                            </Ul>\n                        </Li>",
+        "<Div Class=\"Radio\">\n                <Label><Input Type=\"Radio\" Name=\"Optradio\" Value=\"Bengali\">Bengali</Label>\n              </Div>",
+        "Hindi",
+        "<Div Class=\"Radio\">\n                <Label><Input Type=\"Radio\" Name=\"Optradio\" Value=\"Marathi\">Marathi</Label>\n              </Div>\n             <Div Class=\"Radio\">\n                <Label><Input Type=\"Radio\" Name=\"Optradio\" Value=\"Assamese\">Assamese</Label>\n              </Div>\n              <Div Class=\"Radio\">\n                <Label><Input Type=\"Radio\" Name=\"Optradio\" Value=\"Gujarati\">Gujarati</Label>\n              </Div>\n              <Div Class=\"Radio\">\n                <Label><Input Type=\"Radio\" Name=\"Optradio\" Value=\"Kannada\">Kannada</Label>\n              </Div>\n            <Div Class=\"Radio\">\n                <Label><Input Type=\"Radio\" Name=\"Optradio\" Value=\"Malayalam\">Malayalam</Label>\n              </Div>\n             <Div Class=\"Radio\">\n                <Label><Input Type=\"Radio\" Name=\"Optradio\" Value=\"Nepali\">Nepali</Label>\n              </Div>\n              <Div Class=\"Radio\">\n                <Label><Input Type=\"Radio\" Name=\"Optradio\" Value=\"Oriya\">Oriya</Label>\n              </Div>\n              <Div Class=\"Radio\">\n                <Label><Input Type=\"Radio\" Name=\"Optradio\" Value=\"Punjabi\">Punjabi</Label>\n              </Div>\n            <Div Class=\"Radio\">\n                <Label><Input Type=\"Radio\" Name=\"Optradio\" Value=\"Tamil\">Tamil</Label>\n              </Div>\n            <Div Class=\"Radio\">\n                <Label><Input Type=\"Radio\" Name=\"Optradio\" Value=\"Telugu\">Telugu</Label>\n              </Div>"
+      ],
+      "tags": [
+        "research",
+        "merit_based",
+        "technical",
+        "girl_education",
+        "higher_education",
+        "scholarship",
+        "school"
+      ],
+      "last_updated": "2025-07-22T12:44:03.269000",
+      "official_scheme_url": "https://scholarships.gov.in/All-Scholarships"
+    },
+    {
+      "_id": "687f87aeb0c07a107b218ab6",
+      "scheme_name": "Students Students",
+      "sector": "education",
+      "scheme_type": "central",
+      "description": "Government of India Ministry of Electronics & Information Technology Academic Year 2025-26 Student Institute Officer Students Students Apply For One Time Registration (OTR) Apply For Scholarship Schemes on NSP Track Your Payment Aadhaar Seva Kendra Check Aadhaar Seeding Status NSP OTR APP Check UDID details How to seed Aadhaar with the Bank Account Institute Institutes How to fill Registration Form Registration Form Login Know your AISHE Code Get AISHE code UDISE+ website details Officers Office...",
+      "benefits": "Educational financial assistance and support",
+      "eligibility_criteria": "Contact institution for eligibility details",
+      "documents_required": "Standard educational and identity documents",
+      "application_process": "Application Type ---Choose Application Type--- Fresh Renewal",
+      "website_source": "scholarships.gov.in",
+      "department_ministry": "Ministry --Select Ministry-- Ministry of Minority Affairs Department of Social Justice & Empowerment Department of Higher Education Department of Empowerment of Persons with Disabilities Ministry of Tribal Affairs Department of School Education & Literacy Ministry of Labour & Employment Ministry of Home Affairs North Eastern Council(NEC),DoNER Ministry of Railways (Railway Board) All India Council For Technical Education UGC MOMA-MAEF Department of Social Justice & Empowerment(Backward Classes) All India Council for Technical Education -SSSJKL",
+      "languages_available": [
+        "English",
+        "<Li Class=\"Nav-Item Dropdown \">\n                            <A Class=\"Nav-Link Language\" Href=\"Home\" Role=\"Button\" Data-Bs-Toggle=\"Dropdown\" Aria-Expanded=\"False\">\n                                English <Img Src=\"/Public/Assets2425/Images/Icons/Arrow.Svg\"></A>\n                            </A>\n                            <Ul Class=\"Dropdown-Menu Language-Dropdownmenu\">\n                                <Li><A Class=\"Dropdown-Item\" Href=\"Home\">English</A></Li>\n                                <Li><A Class=\"Dropdown-Item\" Href=\"#\">Hindi</A></Li>\n\n                            </Ul>\n                        </Li>",
+        "<Div Class=\"Radio\">\n                <Label><Input Type=\"Radio\" Name=\"Optradio\" Value=\"Bengali\">Bengali</Label>\n              </Div>",
+        "Hindi",
+        "<Div Class=\"Radio\">\n                <Label><Input Type=\"Radio\" Name=\"Optradio\" Value=\"Marathi\">Marathi</Label>\n              </Div>\n             <Div Class=\"Radio\">\n                <Label><Input Type=\"Radio\" Name=\"Optradio\" Value=\"Assamese\">Assamese</Label>\n              </Div>\n              <Div Class=\"Radio\">\n                <Label><Input Type=\"Radio\" Name=\"Optradio\" Value=\"Gujarati\">Gujarati</Label>\n              </Div>\n              <Div Class=\"Radio\">\n                <Label><Input Type=\"Radio\" Name=\"Optradio\" Value=\"Kannada\">Kannada</Label>\n              </Div>\n            <Div Class=\"Radio\">\n                <Label><Input Type=\"Radio\" Name=\"Optradio\" Value=\"Malayalam\">Malayalam</Label>\n              </Div>\n             <Div Class=\"Radio\">\n                <Label><Input Type=\"Radio\" Name=\"Optradio\" Value=\"Nepali\">Nepali</Label>\n              </Div>\n              <Div Class=\"Radio\">\n                <Label><Input Type=\"Radio\" Name=\"Optradio\" Value=\"Oriya\">Oriya</Label>\n              </Div>\n              <Div Class=\"Radio\">\n                <Label><Input Type=\"Radio\" Name=\"Optradio\" Value=\"Punjabi\">Punjabi</Label>\n              </Div>\n            <Div Class=\"Radio\">\n                <Label><Input Type=\"Radio\" Name=\"Optradio\" Value=\"Tamil\">Tamil</Label>\n              </Div>\n            <Div Class=\"Radio\">\n                <Label><Input Type=\"Radio\" Name=\"Optradio\" Value=\"Telugu\">Telugu</Label>\n              </Div>",
+        "Tamil Nadu"
+      ],
+      "tags": [
+        "scholarship",
+        "digital",
+        "technical",
+        "uniform"
+      ],
+      "last_updated": "2025-07-22T12:44:13.463000",
+      "official_scheme_url": "https://scholarships.gov.in/onlineSanctionedList"
+    },
+    {
+      "_id": "687f87aeb0c07a107b218ab7",
+      "scheme_name": "Scholarship Eligibility Check",
+      "sector": "education",
+      "scheme_type": "central",
+      "description": "",
+      "benefits": "Educational financial assistance and support",
+      "eligibility_criteria": "Contact institution for eligibility details",
+      "documents_required": "Standard educational and identity documents",
+      "application_process": "Apply through official website or concerned office",
+      "website_source": "scholarships.gov.in",
+      "department_ministry": "Central Education Department",
+      "languages_available": [
+        "English"
+      ],
+      "tags": [
+        "scholarship"
+      ],
+      "last_updated": "2025-07-22T12:44:14.751000",
+      "official_scheme_url": "https://scholarships.gov.in/scholarshipEligibility"
+    },
+    {
+      "_id": "687f87aeb0c07a107b218ab8",
+      "scheme_name": "Students Students",
+      "sector": "education",
+      "scheme_type": "central",
+      "description": "Public Nodal Officers (Scheme-Wise) Select any Ministry State District Zone Select Ministry Choose your option All India Council For Technical Education Department of Empowerment of Persons with Disabilities Department of Higher Education Department of School Education & Literacy Department of Social Justice & Empowerment Department of Social Justice & Empowerment(Backward Classes) Ministry of Home Affairs Ministry of Labour & Employment Ministry of Minority Affairs Ministry of Railways (Railway...",
+      "benefits": "Educational financial assistance and support",
+      "eligibility_criteria": "Contact institution for eligibility details",
+      "documents_required": "Standard educational and identity documents",
+      "application_process": "Apply through official website or concerned office",
+      "website_source": "scholarships.gov.in",
+      "department_ministry": "Ministry",
+      "languages_available": [
+        "English",
+        "<Li Class=\"Nav-Item Dropdown \">\n                            <A Class=\"Nav-Link Language\" Href=\"Home\" Role=\"Button\" Data-Bs-Toggle=\"Dropdown\" Aria-Expanded=\"False\">\n                                English <Img Src=\"/Public/Assets2425/Images/Icons/Arrow.Svg\"></A>\n                            </A>\n                            <Ul Class=\"Dropdown-Menu Language-Dropdownmenu\">\n                                <Li><A Class=\"Dropdown-Item\" Href=\"Home\">English</A></Li>\n                                <Li><A Class=\"Dropdown-Item\" Href=\"#\">Hindi</A></Li>\n\n                            </Ul>\n                        </Li>",
+        "<Div Class=\"Radio\">\n                <Label><Input Type=\"Radio\" Name=\"Optradio\" Value=\"Bengali\">Bengali</Label>\n              </Div>",
+        "Hindi",
+        "<Div Class=\"Radio\">\n                <Label><Input Type=\"Radio\" Name=\"Optradio\" Value=\"Marathi\">Marathi</Label>\n              </Div>\n             <Div Class=\"Radio\">\n                <Label><Input Type=\"Radio\" Name=\"Optradio\" Value=\"Assamese\">Assamese</Label>\n              </Div>\n              <Div Class=\"Radio\">\n                <Label><Input Type=\"Radio\" Name=\"Optradio\" Value=\"Gujarati\">Gujarati</Label>\n              </Div>\n              <Div Class=\"Radio\">\n                <Label><Input Type=\"Radio\" Name=\"Optradio\" Value=\"Kannada\">Kannada</Label>\n              </Div>\n            <Div Class=\"Radio\">\n                <Label><Input Type=\"Radio\" Name=\"Optradio\" Value=\"Malayalam\">Malayalam</Label>\n              </Div>\n             <Div Class=\"Radio\">\n                <Label><Input Type=\"Radio\" Name=\"Optradio\" Value=\"Nepali\">Nepali</Label>\n              </Div>\n              <Div Class=\"Radio\">\n                <Label><Input Type=\"Radio\" Name=\"Optradio\" Value=\"Oriya\">Oriya</Label>\n              </Div>\n              <Div Class=\"Radio\">\n                <Label><Input Type=\"Radio\" Name=\"Optradio\" Value=\"Punjabi\">Punjabi</Label>\n              </Div>\n            <Div Class=\"Radio\">\n                <Label><Input Type=\"Radio\" Name=\"Optradio\" Value=\"Tamil\">Tamil</Label>\n              </Div>\n            <Div Class=\"Radio\">\n                <Label><Input Type=\"Radio\" Name=\"Optradio\" Value=\"Telugu\">Telugu</Label>\n              </Div>",
+        "Tamil Nadu"
+      ],
+      "tags": [
+        "minority",
+        "uniform",
+        "technical",
+        "higher_education",
+        "school"
+      ],
+      "last_updated": "2025-07-22T12:44:16.197000",
+      "official_scheme_url": "https://scholarships.gov.in/nodelOfficerDetails"
+    },
+    {
+      "_id": "687f87afb0c07a107b218ab9",
+      "scheme_name": "Students Students",
+      "sector": "education",
+      "scheme_type": "central",
+      "description": "Public Nodal Officers (District-Wise) State Choose your option ANDAMAN AND NICOBAR ANDHRA PRADESH ARUNACHAL PRADESH ASSAM BIHAR CHANDIGARH CHHATTISGARH DELHI GOA GUJARAT HARYANA HIMACHAL PRADESH JAMMU AND KASHMIR JHARKHAND KARNATAKA KERALA LADAKH LAKSHADWEEP MADHYA PRADESH MAHARASHTRA MANIPUR MEGHALAYA MIZORAM NAGALAND ODISHA PUDUCHERRY PUNJAB RAJASTHAN SIKKIM TAMIL NADU TELANGANA THE DADRA AND NAGAR HAVELI AND DAMAN AND DIU TRIPURA UTTARAKHAND UTTAR PRADESH WEST BENGAL District Select District ...",
+      "benefits": "Educational financial assistance and support",
+      "eligibility_criteria": "Contact institution for eligibility details",
+      "documents_required": "Standard educational and identity documents",
+      "application_process": "Apply through official website or concerned office",
+      "website_source": "scholarships.gov.in",
+      "department_ministry": "Central Education Department",
+      "languages_available": [
+        "English",
+        "<Li Class=\"Nav-Item Dropdown \">\n                            <A Class=\"Nav-Link Language\" Href=\"Home\" Role=\"Button\" Data-Bs-Toggle=\"Dropdown\" Aria-Expanded=\"False\">\n                                English <Img Src=\"/Public/Assets2425/Images/Icons/Arrow.Svg\"></A>\n                            </A>\n                            <Ul Class=\"Dropdown-Menu Language-Dropdownmenu\">\n                                <Li><A Class=\"Dropdown-Item\" Href=\"Home\">English</A></Li>\n                                <Li><A Class=\"Dropdown-Item\" Href=\"#\">Hindi</A></Li>\n\n                            </Ul>\n                        </Li>",
+        "<Div Class=\"Radio\">\n                <Label><Input Type=\"Radio\" Name=\"Optradio\" Value=\"Bengali\">Bengali</Label>\n              </Div>",
+        "Hindi",
+        "<Div Class=\"Radio\">\n                <Label><Input Type=\"Radio\" Name=\"Optradio\" Value=\"Marathi\">Marathi</Label>\n              </Div>\n             <Div Class=\"Radio\">\n                <Label><Input Type=\"Radio\" Name=\"Optradio\" Value=\"Assamese\">Assamese</Label>\n              </Div>\n              <Div Class=\"Radio\">\n                <Label><Input Type=\"Radio\" Name=\"Optradio\" Value=\"Gujarati\">Gujarati</Label>\n              </Div>\n              <Div Class=\"Radio\">\n                <Label><Input Type=\"Radio\" Name=\"Optradio\" Value=\"Kannada\">Kannada</Label>\n              </Div>\n            <Div Class=\"Radio\">\n                <Label><Input Type=\"Radio\" Name=\"Optradio\" Value=\"Malayalam\">Malayalam</Label>\n              </Div>\n             <Div Class=\"Radio\">\n                <Label><Input Type=\"Radio\" Name=\"Optradio\" Value=\"Nepali\">Nepali</Label>\n              </Div>\n              <Div Class=\"Radio\">\n                <Label><Input Type=\"Radio\" Name=\"Optradio\" Value=\"Oriya\">Oriya</Label>\n              </Div>\n              <Div Class=\"Radio\">\n                <Label><Input Type=\"Radio\" Name=\"Optradio\" Value=\"Punjabi\">Punjabi</Label>\n              </Div>\n            <Div Class=\"Radio\">\n                <Label><Input Type=\"Radio\" Name=\"Optradio\" Value=\"Tamil\">Tamil</Label>\n              </Div>\n            <Div Class=\"Radio\">\n                <Label><Input Type=\"Radio\" Name=\"Optradio\" Value=\"Telugu\">Telugu</Label>\n              </Div>",
+        "Tamil Nadu"
+      ],
+      "tags": [],
+      "last_updated": "2025-07-22T12:44:17.558000",
+      "official_scheme_url": "https://scholarships.gov.in/districtNodelOfficerDetails"
+    },
+    {
+      "_id": "687f87afb0c07a107b218aba",
+      "scheme_name": "Students Students",
+      "sector": "education",
+      "scheme_type": "central",
+      "description": "Student-FAQS FAQ's Student FAQ's Click here One Time Registration (OTR) FAQ's Click here Renewal Student FAQ Click here Standard Operating Procedures Click here",
+      "benefits": "Educational financial assistance and support",
+      "eligibility_criteria": "Contact institution for eligibility details",
+      "documents_required": "Standard educational and identity documents",
+      "application_process": "Apply through official website or concerned office",
+      "website_source": "scholarships.gov.in",
+      "department_ministry": "Central Education Department",
+      "languages_available": [
+        "English",
+        "<Li Class=\"Nav-Item Dropdown \">\n                            <A Class=\"Nav-Link Language\" Href=\"Home\" Role=\"Button\" Data-Bs-Toggle=\"Dropdown\" Aria-Expanded=\"False\">\n                                English <Img Src=\"/Public/Assets2425/Images/Icons/Arrow.Svg\"></A>\n                            </A>\n                            <Ul Class=\"Dropdown-Menu Language-Dropdownmenu\">\n                                <Li><A Class=\"Dropdown-Item\" Href=\"Home\">English</A></Li>\n                                <Li><A Class=\"Dropdown-Item\" Href=\"#\">Hindi</A></Li>\n\n                            </Ul>\n                        </Li>",
+        "<Div Class=\"Radio\">\n                <Label><Input Type=\"Radio\" Name=\"Optradio\" Value=\"Bengali\">Bengali</Label>\n              </Div>",
+        "Hindi",
+        "<Div Class=\"Radio\">\n                <Label><Input Type=\"Radio\" Name=\"Optradio\" Value=\"Marathi\">Marathi</Label>\n              </Div>\n             <Div Class=\"Radio\">\n                <Label><Input Type=\"Radio\" Name=\"Optradio\" Value=\"Assamese\">Assamese</Label>\n              </Div>\n              <Div Class=\"Radio\">\n                <Label><Input Type=\"Radio\" Name=\"Optradio\" Value=\"Gujarati\">Gujarati</Label>\n              </Div>\n              <Div Class=\"Radio\">\n                <Label><Input Type=\"Radio\" Name=\"Optradio\" Value=\"Kannada\">Kannada</Label>\n              </Div>\n            <Div Class=\"Radio\">\n                <Label><Input Type=\"Radio\" Name=\"Optradio\" Value=\"Malayalam\">Malayalam</Label>\n              </Div>\n             <Div Class=\"Radio\">\n                <Label><Input Type=\"Radio\" Name=\"Optradio\" Value=\"Nepali\">Nepali</Label>\n              </Div>\n              <Div Class=\"Radio\">\n                <Label><Input Type=\"Radio\" Name=\"Optradio\" Value=\"Oriya\">Oriya</Label>\n              </Div>\n              <Div Class=\"Radio\">\n                <Label><Input Type=\"Radio\" Name=\"Optradio\" Value=\"Punjabi\">Punjabi</Label>\n              </Div>\n            <Div Class=\"Radio\">\n                <Label><Input Type=\"Radio\" Name=\"Optradio\" Value=\"Tamil\">Tamil</Label>\n              </Div>\n            <Div Class=\"Radio\">\n                <Label><Input Type=\"Radio\" Name=\"Optradio\" Value=\"Telugu\">Telugu</Label>\n              </Div>"
+      ],
+      "tags": [],
+      "last_updated": "2025-07-22T12:44:18.927000",
+      "official_scheme_url": "https://scholarships.gov.in/studentFAQs"
+    },
+    {
+      "_id": "687f87afb0c07a107b218abb",
+      "scheme_name": "Students Students",
+      "sector": "education",
+      "scheme_type": "central",
+      "description": "Students Students Announcements Portal is now open for Academic Year 2025-26 to receive applications for both Pre/Post Matric and Top Class schemes of all Ministries/Departments. NPCI has launched Bharat Aadhaar Seeding Enabler (BASE) platform to facilitate Aadhaar Seeding and De-seeding activities in self-service mode for Direct Benefit Transfer(DBT) by enabling the citizens to carry out certain activities in digital mode. For more details click here NSP services are now available at Common Ser...",
+      "benefits": "Educational financial assistance and support",
+      "eligibility_criteria": "Contact institution for eligibility details",
+      "documents_required": "Standard educational and identity documents",
+      "application_process": "Apply through official website or concerned office",
+      "website_source": "scholarships.gov.in",
+      "department_ministry": "Central Education Department",
+      "languages_available": [
+        "English",
+        "<Li Class=\"Nav-Item Dropdown \">\n                            <A Class=\"Nav-Link Language\" Href=\"Home\" Role=\"Button\" Data-Bs-Toggle=\"Dropdown\" Aria-Expanded=\"False\">\n                                English <Img Src=\"/Public/Assets2425/Images/Icons/Arrow.Svg\"></A>\n                            </A>\n                            <Ul Class=\"Dropdown-Menu Language-Dropdownmenu\">\n                                <Li><A Class=\"Dropdown-Item\" Href=\"Home\">English</A></Li>\n                                <Li><A Class=\"Dropdown-Item\" Href=\"#\">Hindi</A></Li>\n\n                            </Ul>\n                        </Li>",
+        "<Div Class=\"Radio\">\n                <Label><Input Type=\"Radio\" Name=\"Optradio\" Value=\"Bengali\">Bengali</Label>\n              </Div>",
+        "Hindi",
+        "<Div Class=\"Radio\">\n                <Label><Input Type=\"Radio\" Name=\"Optradio\" Value=\"Marathi\">Marathi</Label>\n              </Div>\n             <Div Class=\"Radio\">\n                <Label><Input Type=\"Radio\" Name=\"Optradio\" Value=\"Assamese\">Assamese</Label>\n              </Div>\n              <Div Class=\"Radio\">\n                <Label><Input Type=\"Radio\" Name=\"Optradio\" Value=\"Gujarati\">Gujarati</Label>\n              </Div>\n              <Div Class=\"Radio\">\n                <Label><Input Type=\"Radio\" Name=\"Optradio\" Value=\"Kannada\">Kannada</Label>\n              </Div>\n            <Div Class=\"Radio\">\n                <Label><Input Type=\"Radio\" Name=\"Optradio\" Value=\"Malayalam\">Malayalam</Label>\n              </Div>\n             <Div Class=\"Radio\">\n                <Label><Input Type=\"Radio\" Name=\"Optradio\" Value=\"Nepali\">Nepali</Label>\n              </Div>\n              <Div Class=\"Radio\">\n                <Label><Input Type=\"Radio\" Name=\"Optradio\" Value=\"Oriya\">Oriya</Label>\n              </Div>\n              <Div Class=\"Radio\">\n                <Label><Input Type=\"Radio\" Name=\"Optradio\" Value=\"Punjabi\">Punjabi</Label>\n              </Div>\n            <Div Class=\"Radio\">\n                <Label><Input Type=\"Radio\" Name=\"Optradio\" Value=\"Tamil\">Tamil</Label>\n              </Div>\n            <Div Class=\"Radio\">\n                <Label><Input Type=\"Radio\" Name=\"Optradio\" Value=\"Telugu\">Telugu</Label>\n              </Div>"
+      ],
+      "tags": [
+        "scholarship",
+        "digital"
+      ],
+      "last_updated": "2025-07-22T12:44:20.331000",
+      "official_scheme_url": "https://scholarships.gov.in/student-announcements"
+    },
+    {
+      "_id": "687f87afb0c07a107b218abc",
+      "scheme_name": "Students Students",
+      "sector": "education",
+      "scheme_type": "central",
+      "description": "Announcements Announcements Portal is now open for Academic Year 2025-26 to receive applications for both Pre/Post Matric and Top Class schemes of all Ministries/Departments. NPCI has launched Bharat Aadhaar Seeding Enabler (BASE) platform to facilitate Aadhaar Seeding and De-seeding activities in self-service mode for Direct Benefit Transfer(DBT) by enabling the citizens to carry out certain activities in digital mode. For more details click here NSP services are now available at Common Service...",
+      "benefits": "Educational financial assistance and support",
+      "eligibility_criteria": "Contact institution for eligibility details",
+      "documents_required": "Standard educational and identity documents",
+      "application_process": "Apply through official website or concerned office",
+      "website_source": "scholarships.gov.in",
+      "department_ministry": "Central Education Department",
+      "languages_available": [
+        "English",
+        "<Li Class=\"Nav-Item Dropdown \">\n                            <A Class=\"Nav-Link Language\" Href=\"Home\" Role=\"Button\" Data-Bs-Toggle=\"Dropdown\" Aria-Expanded=\"False\">\n                                English <Img Src=\"/Public/Assets2425/Images/Icons/Arrow.Svg\"></A>\n                            </A>\n                            <Ul Class=\"Dropdown-Menu Language-Dropdownmenu\">\n                                <Li><A Class=\"Dropdown-Item\" Href=\"Home\">English</A></Li>\n                                <Li><A Class=\"Dropdown-Item\" Href=\"#\">Hindi</A></Li>\n\n                            </Ul>\n                        </Li>",
+        "<Div Class=\"Radio\">\n                <Label><Input Type=\"Radio\" Name=\"Optradio\" Value=\"Bengali\">Bengali</Label>\n              </Div>",
+        "Hindi",
+        "<Div Class=\"Radio\">\n                <Label><Input Type=\"Radio\" Name=\"Optradio\" Value=\"Marathi\">Marathi</Label>\n              </Div>\n             <Div Class=\"Radio\">\n                <Label><Input Type=\"Radio\" Name=\"Optradio\" Value=\"Assamese\">Assamese</Label>\n              </Div>\n              <Div Class=\"Radio\">\n                <Label><Input Type=\"Radio\" Name=\"Optradio\" Value=\"Gujarati\">Gujarati</Label>\n              </Div>\n              <Div Class=\"Radio\">\n                <Label><Input Type=\"Radio\" Name=\"Optradio\" Value=\"Kannada\">Kannada</Label>\n              </Div>\n            <Div Class=\"Radio\">\n                <Label><Input Type=\"Radio\" Name=\"Optradio\" Value=\"Malayalam\">Malayalam</Label>\n              </Div>\n             <Div Class=\"Radio\">\n                <Label><Input Type=\"Radio\" Name=\"Optradio\" Value=\"Nepali\">Nepali</Label>\n              </Div>\n              <Div Class=\"Radio\">\n                <Label><Input Type=\"Radio\" Name=\"Optradio\" Value=\"Oriya\">Oriya</Label>\n              </Div>\n              <Div Class=\"Radio\">\n                <Label><Input Type=\"Radio\" Name=\"Optradio\" Value=\"Punjabi\">Punjabi</Label>\n              </Div>\n            <Div Class=\"Radio\">\n                <Label><Input Type=\"Radio\" Name=\"Optradio\" Value=\"Tamil\">Tamil</Label>\n              </Div>\n            <Div Class=\"Radio\">\n                <Label><Input Type=\"Radio\" Name=\"Optradio\" Value=\"Telugu\">Telugu</Label>\n              </Div>"
+      ],
+      "tags": [
+        "scholarship",
+        "digital"
+      ],
+      "last_updated": "2025-07-22T12:44:23.420000",
+      "official_scheme_url": "https://scholarships.gov.in/ViewMoreAnnouncement"
+    },
+    {
+      "_id": "688074f05bde70c1814d61ce",
+      "scheme_name": "PM SHRI Schools Scheme",
+      "sector": "education",
+      "scheme_type": "central",
+      "description": "Development of exemplary schools with modern infrastructure and quality education",
+      "benefits": "Modern infrastructure, quality education, technology integration, holistic development",
+      "eligibility_criteria": "Selected government schools across states",
+      "documents_required": "School selection criteria, infrastructure assessment, academic performance",
+      "application_process": "Schools selected through central assessment process",
+      "website_source": "https://www.education.gov.in",
+      "department_ministry": "Ministry of Education",
+      "languages_available": [
+        "English",
+        "Hindi"
+      ],
+      "tags": [
+        "digital",
+        "technical",
+        "infrastructure",
+        "school"
+      ],
+      "last_updated": "2025-07-23T05:36:48.499000",
+      "official_scheme_url": "https://www.education.gov.in"
+    },
+    {
+      "_id": "688074f05bde70c1814d61cf",
+      "scheme_name": "National Scholarship Portal (NSP)",
+      "sector": "education",
+      "scheme_type": "central",
+      "description": "Unified platform for all government scholarship schemes",
+      "benefits": "Easy application, multiple scholarships, transparent process, direct benefit transfer",
+      "eligibility_criteria": "Students from various categories including SC/ST/OBC/Minority",
+      "documents_required": "Academic certificates, income certificate, caste certificate, bank details",
+      "application_process": "Apply online through NSP portal",
+      "website_source": "https://scholarships.gov.in",
+      "department_ministry": "Ministry of Electronics and Information Technology",
+      "languages_available": [
+        "English",
+        "Hindi"
+      ],
+      "tags": [
+        "scholarship"
+      ],
+      "last_updated": "2025-07-23T05:36:48.592000",
+      "official_scheme_url": "https://scholarships.gov.in"
+    },
+    {
+      "_id": "688074f05bde70c1814d61d0",
+      "scheme_name": "Samagra Shiksha Scheme",
+      "sector": "education",
+      "scheme_type": "central",
+      "description": "Integrated scheme for school education covering pre-school to class XII",
+      "benefits": "Quality education, infrastructure development, teacher training, digital education",
+      "eligibility_criteria": "All government schools from pre-school to senior secondary",
+      "documents_required": "School enrollment data, infrastructure assessment, teacher qualifications",
+      "application_process": "Implemented through state education departments",
+      "website_source": "https://samagra.education.gov.in",
+      "department_ministry": "Ministry of Education",
+      "languages_available": [
+        "English",
+        "Hindi"
+      ],
+      "tags": [
+        "vocational",
+        "school",
+        "digital",
+        "teacher",
+        "infrastructure"
+      ],
+      "last_updated": "2025-07-23T05:36:48.680000",
+      "official_scheme_url": "https://samagra.education.gov.in"
+    },
+    {
+      "_id": "688074f05bde70c1814d61d1",
+      "scheme_name": "PM POSHAN (Mid Day Meal Scheme)",
+      "sector": "education",
+      "scheme_type": "central",
+      "description": "Providing nutritious meals to school children to improve enrollment and nutrition",
+      "benefits": "Free nutritious meals, improved nutrition, enhanced enrollment and attendance",
+      "eligibility_criteria": "Students in government and aided schools from classes I-VIII",
+      "documents_required": "School enrollment certificate, student attendance records",
+      "application_process": "Automatic enrollment through school registration",
+      "website_source": "https://pmposhan.education.gov.in",
+      "department_ministry": "Ministry of Education",
+      "languages_available": [
+        "English",
+        "Hindi"
+      ],
+      "tags": [
+        "meal",
+        "school"
+      ],
+      "last_updated": "2025-07-23T05:36:48.838000",
+      "official_scheme_url": "https://pmposhan.education.gov.in"
+    },
+    {
+      "_id": "688074f05bde70c1814d61d2",
+      "scheme_name": "National Education Policy (NEP) 2020 Implementation",
+      "sector": "education",
+      "scheme_type": "central",
+      "description": "Comprehensive reform of education system from foundational to higher education",
+      "benefits": "Flexible curriculum, skill development, research promotion, digital learning",
+      "eligibility_criteria": "All educational institutions and students",
+      "documents_required": "Institutional compliance reports, curriculum implementation plans",
+      "application_process": "Implemented through educational institutions and boards",
+      "website_source": "https://www.education.gov.in/nep",
+      "department_ministry": "Ministry of Education",
+      "languages_available": [
+        "English",
+        "Hindi"
+      ],
+      "tags": [
+        "higher_education",
+        "research",
+        "digital",
+        "vocational"
+      ],
+      "last_updated": "2025-07-23T05:36:48.931000",
+      "official_scheme_url": "https://www.education.gov.in/nep"
+    },
+    {
+      "_id": "688074f15bde70c1814d61d3",
+      "scheme_name": "Rashtriya Uchchatar Shiksha Abhiyan (RUSA)",
+      "sector": "education",
+      "scheme_type": "central",
+      "description": "Strategic funding for higher education institutions to improve quality and access",
+      "benefits": "Infrastructure development, faculty enhancement, research promotion, governance reforms",
+      "eligibility_criteria": "State universities, colleges, and higher education institutions",
+      "documents_required": "Institutional assessment reports, development plans, accreditation status",
+      "application_process": "State governments submit proposals to central government",
+      "website_source": "https://rusa.nic.in",
+      "department_ministry": "Ministry of Education",
+      "languages_available": [
+        "English",
+        "Hindi"
+      ],
+      "tags": [
+        "research",
+        "higher_education",
+        "teacher",
+        "infrastructure"
+      ],
+      "last_updated": "2025-07-23T05:36:49.015000",
+      "official_scheme_url": "https://rusa.nic.in"
+    },
+    {
+      "_id": "688074f15bde70c1814d61d4",
+      "scheme_name": "All India Council for Technical Education (AICTE) Scholarships",
+      "sector": "education",
+      "scheme_type": "central",
+      "description": "Various scholarship schemes for technical education students",
+      "benefits": "Financial assistance, merit scholarships, pragati scholarships for girls",
+      "eligibility_criteria": "Students in AICTE approved technical institutions",
+      "documents_required": "AICTE institution admission proof, academic records, income certificate",
+      "application_process": "Apply through AICTE scholarship portal",
+      "website_source": "https://www.aicte-india.org",
+      "department_ministry": "Ministry of Education",
+      "languages_available": [
+        "English",
+        "Hindi"
+      ],
+      "tags": [
+        "technical",
+        "merit_based",
+        "scholarship",
+        "girl_education"
+      ],
+      "last_updated": "2025-07-23T05:36:49.108000",
+      "official_scheme_url": "https://www.aicte-india.org"
+    },
+    {
+      "_id": "688074f15bde70c1814d61d5",
+      "scheme_name": "University Grants Commission (UGC) Scholarships",
+      "sector": "education",
+      "scheme_type": "central",
+      "description": "Research fellowships and scholarships for higher education and research",
+      "benefits": "Research fellowships, NET-JRF, post-doctoral fellowships, travel grants",
+      "eligibility_criteria": "Students and researchers in UGC recognized universities",
+      "documents_required": "NET qualification, research proposal, academic transcripts",
+      "application_process": "Apply through UGC official website and NET portal",
+      "website_source": "https://www.ugc.ac.in",
+      "department_ministry": "Ministry of Education",
+      "languages_available": [
+        "English",
+        "Hindi"
+      ],
+      "tags": [
+        "research",
+        "higher_education",
+        "scholarship"
+      ],
+      "last_updated": "2025-07-23T05:36:49.196000",
+      "official_scheme_url": "https://www.ugc.ac.in"
+    },
+    {
+      "_id": "688074f15bde70c1814d61d6",
+      "scheme_name": "INSPIRE Scholarship Scheme",
+      "sector": "education",
+      "scheme_type": "central",
+      "description": "Scholarships to attract talent to study science and pursue research careers",
+      "benefits": "Financial assistance, research exposure, mentorship, career guidance",
+      "eligibility_criteria": "Top 1% students in class XII in science stream",
+      "documents_required": "Class XII marksheet, science stream enrollment, merit ranking",
+      "application_process": "Apply online through INSPIRE portal",
+      "website_source": "https://inspire.gov.in",
+      "department_ministry": "Department of Science and Technology",
+      "languages_available": [
+        "English",
+        "Hindi"
+      ],
+      "tags": [
+        "research",
+        "scholarship"
+      ],
+      "last_updated": "2025-07-23T05:36:49.281000",
+      "official_scheme_url": "https://inspire.gov.in"
+    },
+    {
+      "_id": "688074f15bde70c1814d61d7",
+      "scheme_name": "National Means-cum-Merit Scholarship (NMMS)",
+      "sector": "education",
+      "scheme_type": "central",
+      "description": "Merit-cum-means scholarship for students from economically weaker sections",
+      "benefits": "Financial assistance of Rs. 12,000 per annum for classes IX-XII",
+      "eligibility_criteria": "Students studying in class VIII in government schools with parental income below Rs. 3.5 lakh",
+      "documents_required": "Class VIII marksheet, income certificate, school certificate, bank details",
+      "application_process": "Apply through state education departments and online portal",
+      "website_source": "https://scholarships.gov.in",
+      "department_ministry": "Ministry of Education",
+      "languages_available": [
+        "English",
+        "Hindi"
+      ],
+      "tags": [
+        "scholarship",
+        "merit_based"
+      ],
+      "last_updated": "2025-07-23T05:36:49.465000",
+      "official_scheme_url": "https://scholarships.gov.in"
+    },
+    {
+      "_id": "688074f15bde70c1814d61d8",
+      "scheme_name": "National Talent Search Examination (NTSE)",
+      "sector": "education",
+      "scheme_type": "central",
+      "description": "Scholarship examination to identify and nurture talented students",
+      "benefits": "Monthly scholarship, recognition, academic support for higher studies",
+      "eligibility_criteria": "Students studying in class X in recognized schools",
+      "documents_required": "Class X enrollment certificate, school recommendation, academic records",
+      "application_process": "Register through state education departments for NTSE examination",
+      "website_source": "https://ncert.nic.in/ntse",
+      "department_ministry": "National Council of Educational Research and Training",
+      "languages_available": [
+        "English",
+        "Hindi"
+      ],
+      "tags": [
+        "scholarship"
+      ],
+      "last_updated": "2025-07-23T05:36:49.598000",
+      "official_scheme_url": "https://ncert.nic.in/ntse"
+    },
+    {
+      "_id": "688074f15bde70c1814d61d9",
+      "scheme_name": "Central Teacher Eligibility Test (CTET)",
+      "sector": "education",
+      "scheme_type": "central",
+      "description": "Eligibility test for teaching positions in central government schools",
+      "benefits": "Teaching job eligibility, career advancement, professional certification",
+      "eligibility_criteria": "Graduates with education degree or diploma for primary/elementary teaching",
+      "documents_required": "Educational qualifications, teaching diploma/degree, identity proof",
+      "application_process": "Apply online through CBSE CTET portal",
+      "website_source": "https://ctet.nic.in",
+      "department_ministry": "Central Board of Secondary Education",
+      "languages_available": [
+        "English",
+        "Hindi"
+      ],
+      "tags": [
+        "teacher",
+        "school"
+      ],
+      "last_updated": "2025-07-23T05:36:49.756000",
+      "official_scheme_url": "https://ctet.nic.in"
+    },
+    {
+      "_id": "688074f15bde70c1814d61da",
+      "scheme_name": "Digital India e-Learning Program",
+      "sector": "education",
+      "scheme_type": "central",
+      "description": "Digital learning platform providing free online courses and certifications",
+      "benefits": "Free online courses, skill certifications, digital literacy, job-oriented training",
+      "eligibility_criteria": "All citizens interested in digital learning and skill development",
+      "documents_required": "Registration details, educational background, identity verification",
+      "application_process": "Register on digital learning platforms and government portals",
+      "website_source": "https://digitalindia.gov.in",
+      "department_ministry": "Ministry of Electronics and Information Technology",
+      "languages_available": [
+        "English",
+        "Hindi"
+      ],
+      "tags": [
+        "digital",
+        "vocational"
+      ],
+      "last_updated": "2025-07-23T05:36:49.873000",
+      "official_scheme_url": "https://digitalindia.gov.in"
+    },
+    {
+      "_id": "688074f25bde70c1814d61db",
+      "scheme_name": "Swayam Prabha Educational TV Channels",
+      "sector": "education",
+      "scheme_type": "central",
+      "description": "Educational TV channels providing curriculum-based courses for all levels",
+      "benefits": "Free educational content, curriculum-based learning, accessibility for remote areas",
+      "eligibility_criteria": "All students and learners across various educational levels",
+      "documents_required": "No specific documents required for viewing",
+      "application_process": "Access through DTH platforms and online streaming",
+      "website_source": "https://swayamprabha.gov.in",
+      "department_ministry": "Ministry of Education",
+      "languages_available": [
+        "English",
+        "Hindi"
+      ],
+      "tags": [],
+      "last_updated": "2025-07-23T05:36:49.965000",
+      "official_scheme_url": "https://swayamprabha.gov.in"
+    },
+    {
+      "_id": "688074f25bde70c1814d61dc",
+      "scheme_name": "Study in India Program",
+      "sector": "education",
+      "scheme_type": "central",
+      "description": "Program to attract international students to study in Indian institutions",
+      "benefits": "Scholarships for foreign students, cultural exchange, international exposure",
+      "eligibility_criteria": "International students seeking admission in Indian institutions",
+      "documents_required": "Academic transcripts, passport, admission letters, financial statements",
+      "application_process": "Apply through Study in India portal and Indian embassies",
+      "website_source": "https://studyinindia.gov.in",
+      "department_ministry": "Ministry of External Affairs",
+      "languages_available": [
+        "English",
+        "Hindi"
+      ],
+      "tags": [
+        "scholarship"
+      ],
+      "last_updated": "2025-07-23T05:36:50.062000",
+      "official_scheme_url": "https://studyinindia.gov.in"
+    },
+    {
+      "_id": "688074f25bde70c1814d61dd",
+      "scheme_name": "National Apprenticeship Promotion Scheme (NAPS)",
+      "sector": "education",
+      "scheme_type": "central",
+      "description": "Promote apprenticeship training to enhance employability skills",
+      "benefits": "Stipend support, skill training, job placement, industry exposure",
+      "eligibility_criteria": "Youth completing class 10th and above seeking skill training",
+      "documents_required": "Educational certificates, age proof, training agreement",
+      "application_process": "Register through apprenticeship portal and training providers",
+      "website_source": "https://apprenticeshipindia.gov.in",
+      "department_ministry": "Ministry of Skill Development and Entrepreneurship",
+      "languages_available": [
+        "English",
+        "Hindi"
+      ],
+      "tags": [
+        "scholarship",
+        "vocational"
+      ],
+      "last_updated": "2025-07-23T05:36:50.145000",
+      "official_scheme_url": "https://apprenticeshipindia.gov.in"
+    },
+    {
+      "_id": "688074f25bde70c1814d61de",
+      "scheme_name": "Ek Bharat Shreshtha Bharat Program",
+      "sector": "education",
+      "scheme_type": "central",
+      "description": "Program to enhance interaction between states through student exchanges",
+      "benefits": "Cultural exchange, language learning, national integration, travel support",
+      "eligibility_criteria": "Students in schools and higher education institutions",
+      "documents_required": "Student enrollment, institutional nomination, travel documents",
+      "application_process": "Participate through educational institutions and state governments",
+      "website_source": "https://www.mygov.in/campaigns/ek-bharat-shreshtha-bharat",
+      "department_ministry": "Ministry of Education",
+      "languages_available": [
+        "English",
+        "Hindi"
+      ],
+      "tags": [],
+      "last_updated": "2025-07-23T05:36:50.247000",
+      "official_scheme_url": "https://www.mygov.in/campaigns/ek-bharat-shreshtha-bharat"
+    },
+    {
+      "_id": "688074f25bde70c1814d61df",
+      "scheme_name": "National Initiative for School Heads' and Teachers' Holistic Advancement (NISHTHA)",
+      "sector": "education",
+      "scheme_type": "central",
+      "description": "Capacity building program for school teachers and heads",
+      "benefits": "Teacher training, professional development, curriculum enhancement, certification",
+      "eligibility_criteria": "School teachers and headmasters in government schools",
+      "documents_required": "Teaching qualification, employment certificate, training participation",
+      "application_process": "Enroll through state education departments and DIKSHA platform",
+      "website_source": "https://diksha.gov.in/nishtha",
+      "department_ministry": "Ministry of Education",
+      "languages_available": [
+        "English",
+        "Hindi"
+      ],
+      "tags": [
+        "teacher",
+        "infrastructure",
+        "vocational",
+        "school"
+      ],
+      "last_updated": "2025-07-23T05:36:50.365000",
+      "official_scheme_url": "https://diksha.gov.in/nishtha"
+    },
+    {
+      "_id": "688074f25bde70c1814d61e0",
+      "scheme_name": "Foundational Literacy and Numeracy Mission",
+      "sector": "education",
+      "scheme_type": "central",
+      "description": "Ensure foundational literacy and numeracy for all children by 2025",
+      "benefits": "Quality foundational education, learning assessment, teacher training",
+      "eligibility_criteria": "Children in primary classes (1-3) in all schools",
+      "documents_required": "School enrollment, learning assessment records",
+      "application_process": "Implemented through schools and education departments",
+      "website_source": "https://www.education.gov.in",
+      "department_ministry": "Ministry of Education",
+      "languages_available": [
+        "English",
+        "Hindi"
+      ],
+      "tags": [
+        "teacher",
+        "vocational"
+      ],
+      "last_updated": "2025-07-23T05:36:50.457000",
+      "official_scheme_url": "https://www.education.gov.in"
+    },
+    {
+      "_id": "688074f25bde70c1814d61e1",
+      "scheme_name": "CBSE Merit Scholarship Scheme",
+      "sector": "education",
+      "scheme_type": "central",
+      "description": "Merit-based scholarships for students with financial need",
+      "benefits": "Financial assistance, academic recognition, educational support",
+      "eligibility_criteria": "CBSE students with excellent academic performance and financial need",
+      "documents_required": "CBSE marksheets, income certificate, academic records",
+      "application_process": "Apply through CBSE scholarship portal",
+      "website_source": "https://cbse.gov.in",
+      "department_ministry": "Central Board of Secondary Education",
+      "languages_available": [
+        "English",
+        "Hindi"
+      ],
+      "tags": [
+        "scholarship",
+        "need_based",
+        "merit_based"
+      ],
+      "last_updated": "2025-07-23T05:36:50.584000",
+      "official_scheme_url": "https://cbse.gov.in"
+    },
+    {
+      "_id": "688074f25bde70c1814d61e2",
+      "scheme_name": "Indian Institute of Science Education and Research (IISER) Scholarships",
+      "sector": "education",
+      "scheme_type": "central",
+      "description": "Scholarships for students in IISER institutions for science education",
+      "benefits": "Merit scholarships, research opportunities, advanced science education",
+      "eligibility_criteria": "Students admitted to IISER institutions through entrance examinations",
+      "documents_required": "IISER admission letter, entrance exam scores, academic transcripts",
+      "application_process": "Apply during IISER admission process",
+      "website_source": "https://www.iiseradmission.in",
+      "department_ministry": "Ministry of Education",
+      "languages_available": [
+        "English",
+        "Hindi"
+      ],
+      "tags": [
+        "research",
+        "scholarship",
+        "merit_based"
+      ],
+      "last_updated": "2025-07-23T05:36:50.677000",
+      "official_scheme_url": "https://www.iiseradmission.in"
+    },
+    {
+      "_id": "688074f25bde70c1814d61e3",
+      "scheme_name": "National Institute of Technology (NIT) Fee Waiver Scheme",
+      "sector": "education",
+      "scheme_type": "central",
+      "description": "Fee waiver and scholarships for economically disadvantaged students in NITs",
+      "benefits": "Complete fee waiver, hostel fee waiver, monthly stipend",
+      "eligibility_criteria": "Students admitted to NITs with family income below specified limits",
+      "documents_required": "NIT admission letter, income certificate, caste certificate if applicable",
+      "application_process": "Apply through NIT admission counseling process",
+      "website_source": "https://nitadmission.nic.in",
+      "department_ministry": "Ministry of Education",
+      "languages_available": [
+        "English",
+        "Hindi"
+      ],
+      "tags": [
+        "infrastructure",
+        "digital",
+        "technical",
+        "scholarship"
+      ],
+      "last_updated": "2025-07-23T05:36:50.763000",
+      "official_scheme_url": "https://nitadmission.nic.in"
+    },
+    {
+      "_id": "688074f25bde70c1814d61e4",
+      "scheme_name": "Indian Institute of Information Technology (IIIT) Scholarships",
+      "sector": "education",
+      "scheme_type": "central",
+      "description": "Scholarships and fee concessions for IIIT students",
+      "benefits": "Merit scholarships, fee waiver, research assistantships",
+      "eligibility_criteria": "Students admitted to IIITs through JEE Main/Advanced",
+      "documents_required": "IIIT admission letter, JEE scores, income certificate",
+      "application_process": "Apply through IIIT admission process and scholarship portals",
+      "website_source": "https://www.iiitadmissions.in",
+      "department_ministry": "Ministry of Education",
+      "languages_available": [
+        "English",
+        "Hindi"
+      ],
+      "tags": [
+        "technical",
+        "scholarship",
+        "merit_based",
+        "research",
+        "digital"
+      ],
+      "last_updated": "2025-07-23T05:36:50.862000",
+      "official_scheme_url": "https://www.iiitadmissions.in"
+    },
+    {
+      "_id": "688074f25bde70c1814d61e5",
+      "scheme_name": "Central Armed Police Forces (CAPF) Education Scheme",
+      "sector": "education",
+      "scheme_type": "central",
+      "description": "Educational support for children of CAPF personnel",
+      "benefits": "Coaching assistance, educational allowances, scholarship support",
+      "eligibility_criteria": "Children of serving and retired CAPF personnel",
+      "documents_required": "Service certificate, family details, educational records",
+      "application_process": "Apply through respective CAPF welfare organizations",
+      "website_source": "https://www.mha.gov.in",
+      "department_ministry": "Ministry of Home Affairs",
+      "languages_available": [
+        "English",
+        "Hindi"
+      ],
+      "tags": [
+        "scholarship"
+      ],
+      "last_updated": "2025-07-23T05:36:50.945000",
+      "official_scheme_url": "https://www.mha.gov.in"
+    },
+    {
+      "_id": "688074f35bde70c1814d61e6",
+      "scheme_name": "Border Security Force (BSF) Education Scheme",
+      "sector": "education",
+      "scheme_type": "central",
+      "description": "Educational assistance for BSF personnel and their families",
+      "benefits": "Children education allowance, coaching assistance, scholarship support",
+      "eligibility_criteria": "BSF personnel and their dependents",
+      "documents_required": "BSF service record, family details, educational certificates",
+      "application_process": "Apply through BSF welfare and education cells",
+      "website_source": "https://www.bsf.nic.in",
+      "department_ministry": "Ministry of Home Affairs",
+      "languages_available": [
+        "English",
+        "Hindi"
+      ],
+      "tags": [
+        "scholarship"
+      ],
+      "last_updated": "2025-07-23T05:36:51.063000",
+      "official_scheme_url": "https://www.bsf.nic.in"
+    },
+    {
+      "_id": "688074f35bde70c1814d61e7",
+      "scheme_name": "Railway Children Education Allowance",
+      "sector": "education",
+      "scheme_type": "central",
+      "description": "Educational allowance for children of railway employees",
+      "benefits": "Monthly education allowance, hostel allowance, special coaching allowance",
+      "eligibility_criteria": "Children of railway employees up to specified age limits",
+      "documents_required": "Railway employee ID, children's educational records, school certificates",
+      "application_process": "Apply through railway personnel department",
+      "website_source": "https://www.indianrailways.gov.in",
+      "department_ministry": "Ministry of Railways",
+      "languages_available": [
+        "English",
+        "Hindi"
+      ],
+      "tags": [
+        "infrastructure"
+      ],
+      "last_updated": "2025-07-23T05:36:51.161000",
+      "official_scheme_url": "https://www.indianrailways.gov.in"
+    },
+    {
+      "_id": "688074f35bde70c1814d61e8",
+      "scheme_name": "Minorities Education Development Scheme",
+      "sector": "education",
+      "scheme_type": "central",
+      "description": "Educational development and support for minority communities",
+      "benefits": "Infrastructure support, scholarship schemes, educational institutions development",
+      "eligibility_criteria": "Students from minority communities (Muslim, Christian, Sikh, Buddhist, Jain, Parsi)",
+      "documents_required": "Minority community certificate, educational records, income certificate",
+      "application_process": "Apply through minority affairs department and institutions",
+      "website_source": "https://minorityaffairs.gov.in",
+      "department_ministry": "Ministry of Minority Affairs",
+      "languages_available": [
+        "English",
+        "Hindi"
+      ],
+      "tags": [
+        "infrastructure",
+        "minority",
+        "scholarship"
+      ],
+      "last_updated": "2025-07-23T05:36:51.257000",
+      "official_scheme_url": "https://minorityaffairs.gov.in"
+    },
+    {
+      "_id": "688074f35bde70c1814d61e9",
+      "scheme_name": "Scheduled Caste Post Matric Scholarship",
+      "sector": "education",
+      "scheme_type": "central",
+      "description": "Post-matriculation scholarships for Scheduled Caste students",
+      "benefits": "Tuition fee, maintenance allowance, additional allowances for books and equipment",
+      "eligibility_criteria": "SC students pursuing post-matriculation studies",
+      "documents_required": "SC certificate, income certificate, educational certificates, bank details",
+      "application_process": "Apply online through National Scholarship Portal",
+      "website_source": "https://scholarships.gov.in",
+      "department_ministry": "Ministry of Social Justice and Empowerment",
+      "languages_available": [
+        "English",
+        "Hindi"
+      ],
+      "tags": [
+        "scholarship",
+        "book"
+      ],
+      "last_updated": "2025-07-23T05:36:51.374000",
+      "official_scheme_url": "https://scholarships.gov.in"
+    },
+    {
+      "_id": "688074f35bde70c1814d61ea",
+      "scheme_name": "Scheduled Tribe Post Matric Scholarship",
+      "sector": "education",
+      "scheme_type": "central",
+      "description": "Post-matriculation scholarships for Scheduled Tribe students",
+      "benefits": "Full tuition fee reimbursement, maintenance allowance, book allowance",
+      "eligibility_criteria": "ST students pursuing studies after class 10th",
+      "documents_required": "ST certificate, income certificate, educational marksheets, admission proof",
+      "application_process": "Apply through National Scholarship Portal and tribal affairs department",
+      "website_source": "https://scholarships.gov.in",
+      "department_ministry": "Ministry of Tribal Affairs",
+      "languages_available": [
+        "English",
+        "Hindi"
+      ],
+      "tags": [
+        "scholarship",
+        "book"
+      ],
+      "last_updated": "2025-07-23T05:36:51.471000",
+      "official_scheme_url": "https://scholarships.gov.in"
+    },
+    {
+      "_id": "688074f35bde70c1814d61eb",
+      "scheme_name": "OBC Post Matric Scholarship",
+      "sector": "education",
+      "scheme_type": "central",
+      "description": "Scholarships for Other Backward Classes students for higher education",
+      "benefits": "Tuition fee assistance, maintenance allowance, study material support",
+      "eligibility_criteria": "OBC students with family income below specified limits",
+      "documents_required": "OBC certificate (non-creamy layer), income certificate, academic records",
+      "application_process": "Apply online through NSP portal",
+      "website_source": "https://scholarships.gov.in",
+      "department_ministry": "Ministry of Social Justice and Empowerment",
+      "languages_available": [
+        "English",
+        "Hindi"
+      ],
+      "tags": [
+        "higher_education",
+        "scholarship",
+        "book"
+      ],
+      "last_updated": "2025-07-23T05:36:51.590000",
+      "official_scheme_url": "https://scholarships.gov.in"
+    },
+    {
+      "_id": "6880761d4fcbec9a444b3a69",
+      "scheme_name": "National Research Fellowship (NRF)",
+      "sector": "education",
+      "scheme_type": "central",
+      "description": "Research fellowships for doctoral and post-doctoral studies",
+      "benefits": "Monthly fellowship, research grants, conference support, publication assistance",
+      "eligibility_criteria": "PhD scholars and post-doctoral researchers in recognized institutions",
+      "documents_required": "Research proposal, supervisor recommendation, academic transcripts",
+      "application_process": "Apply through National Research Foundation portal",
+      "website_source": "https://www.nrf.gov.in",
+      "department_ministry": "Ministry of Education",
+      "languages_available": [
+        "English",
+        "Hindi"
+      ],
+      "tags": [
+        "research"
+      ],
+      "last_updated": "2025-07-23T05:41:49.282000",
+      "official_scheme_url": "https://www.nrf.gov.in"
+    },
+    {
+      "_id": "6880761d4fcbec9a444b3a6a",
+      "scheme_name": "National Digital Education Architecture (NDEAR)",
+      "sector": "education",
+      "scheme_type": "central",
+      "description": "Digital infrastructure for education ecosystem",
+      "benefits": "Digital learning platforms, online assessments, virtual classrooms",
+      "eligibility_criteria": "Educational institutions and students across India",
+      "documents_required": "Institutional registration, technology requirements",
+      "application_process": "Register through NDEAR platform",
+      "website_source": "https://ndear.gov.in",
+      "department_ministry": "Ministry of Education",
+      "languages_available": [
+        "English",
+        "Hindi"
+      ],
+      "tags": [
+        "infrastructure",
+        "digital"
+      ],
+      "last_updated": "2025-07-23T05:41:49.363000",
+      "official_scheme_url": "https://ndear.gov.in"
+    },
+    {
+      "_id": "6880761d4fcbec9a444b3a6b",
+      "scheme_name": "Pradhan Mantri Innovative Learning Programme (PMILP)",
+      "sector": "education",
+      "scheme_type": "central",
+      "description": "Innovation and creativity in learning methodologies",
+      "benefits": "Innovation labs, project funding, mentorship, skill development",
+      "eligibility_criteria": "Students and teachers in government schools",
+      "documents_required": "Innovation proposal, institutional support letter",
+      "application_process": "Submit through innovation portal",
+      "website_source": "https://innovation.gov.in",
+      "department_ministry": "Ministry of Education",
+      "languages_available": [
+        "English",
+        "Hindi"
+      ],
+      "tags": [
+        "vocational"
+      ],
+      "last_updated": "2025-07-23T05:41:49.441000",
+      "official_scheme_url": "https://innovation.gov.in"
+    },
+    {
+      "_id": "6880761d4fcbec9a444b3a6c",
+      "scheme_name": "National Educational Alliance for Technology (NEAT)",
+      "sector": "education",
+      "scheme_type": "central",
+      "description": "Technology-enabled learning solutions for higher education",
+      "benefits": "EdTech solutions, AI-powered learning, skill assessments",
+      "eligibility_criteria": "Higher education students and institutions",
+      "documents_required": "Student enrollment, institutional participation",
+      "application_process": "Access through NEAT platform",
+      "website_source": "https://neat.aicte-india.org",
+      "department_ministry": "Ministry of Education",
+      "languages_available": [
+        "English",
+        "Hindi"
+      ],
+      "tags": [
+        "higher_education",
+        "digital",
+        "technical",
+        "vocational"
+      ],
+      "last_updated": "2025-07-23T05:41:49.517000",
+      "official_scheme_url": "https://neat.aicte-india.org"
+    },
+    {
+      "_id": "6880761d4fcbec9a444b3a6d",
+      "scheme_name": "Vidya Samiksha Kendra (VSK) Digital Monitoring",
+      "sector": "education",
+      "scheme_type": "central",
+      "description": "Digital monitoring and evaluation of education programs",
+      "benefits": "Real-time monitoring, data analytics, performance tracking",
+      "eligibility_criteria": "Schools and education administrators",
+      "documents_required": "School enrollment data, performance metrics",
+      "application_process": "Access through VSK portal",
+      "website_source": "https://vsk.education.gov.in",
+      "department_ministry": "Ministry of Education",
+      "languages_available": [
+        "English",
+        "Hindi"
+      ],
+      "tags": [
+        "digital"
+      ],
+      "last_updated": "2025-07-23T05:41:49.595000",
+      "official_scheme_url": "https://vsk.education.gov.in"
+    },
+    {
+      "_id": "6880761d4fcbec9a444b3a6e",
+      "scheme_name": "SWAYAM Online Courses Platform",
+      "sector": "education",
+      "scheme_type": "central",
+      "description": "Massive Open Online Courses for all levels of education",
+      "benefits": "Free online courses, certifications, credit transfer, skill development",
+      "eligibility_criteria": "Students from class IX to post-graduation and working professionals",
+      "documents_required": "Educational qualification, registration details",
+      "application_process": "Register on SWAYAM platform",
+      "website_source": "https://swayam.gov.in",
+      "department_ministry": "Ministry of Education",
+      "languages_available": [
+        "English",
+        "Hindi"
+      ],
+      "tags": [
+        "digital",
+        "vocational"
+      ],
+      "last_updated": "2025-07-23T05:41:49.672000",
+      "official_scheme_url": "https://swayam.gov.in"
+    },
+    {
+      "_id": "6880761d4fcbec9a444b3a6f",
+      "scheme_name": "DIKSHA Digital Learning Platform",
+      "sector": "education",
+      "scheme_type": "central",
+      "description": "Digital platform for school education with QR-coded textbooks",
+      "benefits": "Interactive content, teacher training, student assessments, multilingual support",
+      "eligibility_criteria": "Students and teachers in school education",
+      "documents_required": "School enrollment, teacher certification",
+      "application_process": "Download DIKSHA app and register",
+      "website_source": "https://diksha.gov.in",
+      "department_ministry": "Ministry of Education",
+      "languages_available": [
+        "English",
+        "Hindi"
+      ],
+      "tags": [
+        "school",
+        "digital",
+        "vocational",
+        "book",
+        "teacher"
+      ],
+      "last_updated": "2025-07-23T05:41:49.747000",
+      "official_scheme_url": "https://diksha.gov.in"
+    },
+    {
+      "_id": "6880761d4fcbec9a444b3a70",
+      "scheme_name": "National Programme on Technology Enhanced Learning (NPTEL)",
+      "sector": "education",
+      "scheme_type": "central",
+      "description": "Online certification courses in engineering and sciences",
+      "benefits": "Free courses, industry-recognized certificates, placement assistance",
+      "eligibility_criteria": "Engineering and science students, working professionals",
+      "documents_required": "Educational background, course enrollment",
+      "application_process": "Register on NPTEL platform",
+      "website_source": "https://nptel.ac.in",
+      "department_ministry": "Ministry of Education",
+      "languages_available": [
+        "English",
+        "Hindi"
+      ],
+      "tags": [
+        "digital",
+        "technical"
+      ],
+      "last_updated": "2025-07-23T05:41:49.831000",
+      "official_scheme_url": "https://nptel.ac.in"
+    },
+    {
+      "_id": "6880761d4fcbec9a444b3a71",
+      "scheme_name": "e-Pathshala Digital Learning Resources",
+      "sector": "education",
+      "scheme_type": "central",
+      "description": "Digital textbooks and educational resources portal",
+      "benefits": "Free digital textbooks, educational videos, interactive content",
+      "eligibility_criteria": "Students from classes I-XII, teachers, educators",
+      "documents_required": "No specific documents required",
+      "application_process": "Access through e-Pathshala portal",
+      "website_source": "https://epathshala.nic.in",
+      "department_ministry": "Ministry of Education",
+      "languages_available": [
+        "English",
+        "Hindi"
+      ],
+      "tags": [
+        "book",
+        "digital"
+      ],
+      "last_updated": "2025-07-23T05:41:49.903000",
+      "official_scheme_url": "https://epathshala.nic.in"
+    },
+    {
+      "_id": "6880761e4fcbec9a444b3a72",
+      "scheme_name": "National Academic Depository (NAD)",
+      "sector": "education",
+      "scheme_type": "central",
+      "description": "Digital repository for academic certificates and documents",
+      "benefits": "Digital certificate storage, verification system, fraud prevention",
+      "eligibility_criteria": "Students, educational institutions, employers",
+      "documents_required": "Academic certificates, institutional verification",
+      "application_process": "Register through NAD portal",
+      "website_source": "https://nad.digitalindia.gov.in",
+      "department_ministry": "Ministry of Education",
+      "languages_available": [
+        "English",
+        "Hindi"
+      ],
+      "tags": [
+        "digital"
+      ],
+      "last_updated": "2025-07-23T05:41:49.979000",
+      "official_scheme_url": "https://nad.digitalindia.gov.in"
+    },
+    {
+      "_id": "6880761e4fcbec9a444b3a73",
+      "scheme_name": "Unnat Bharat Abhiyan (UBA) Education",
+      "sector": "education",
+      "scheme_type": "central",
+      "description": "Connecting higher education institutions with rural communities",
+      "benefits": "Rural development projects, community engagement, practical learning",
+      "eligibility_criteria": "Higher education institutions and their students",
+      "documents_required": "Institutional participation agreement, project proposals",
+      "application_process": "Apply through UBA portal",
+      "website_source": "https://unnatbharatabhiyan.gov.in",
+      "department_ministry": "Ministry of Education",
+      "languages_available": [
+        "English",
+        "Hindi"
+      ],
+      "tags": [
+        "higher_education"
+      ],
+      "last_updated": "2025-07-23T05:41:50.053000",
+      "official_scheme_url": "https://unnatbharatabhiyan.gov.in"
+    },
+    {
+      "_id": "6880761e4fcbec9a444b3a74",
+      "scheme_name": "Impacting Research Innovation and Technology (IMPRINT)",
+      "sector": "education",
+      "scheme_type": "central",
+      "description": "Technology development for major engineering challenges",
+      "benefits": "Research funding, industry collaboration, innovation support",
+      "eligibility_criteria": "IITs, IISc, and centrally funded technical institutions",
+      "documents_required": "Research proposal, institutional endorsement",
+      "application_process": "Submit through IMPRINT portal",
+      "website_source": "https://imprint-india.org",
+      "department_ministry": "Ministry of Education",
+      "languages_available": [
+        "English",
+        "Hindi"
+      ],
+      "tags": [
+        "digital",
+        "technical",
+        "research"
+      ],
+      "last_updated": "2025-07-23T05:41:50.135000",
+      "official_scheme_url": "https://imprint-india.org"
+    },
+    {
+      "_id": "6880761e4fcbec9a444b3a75",
+      "scheme_name": "Study Webs of Active-Learning for Young Aspiring Minds (SWAYAM)",
+      "sector": "education",
+      "scheme_type": "central",
+      "description": "Comprehensive online education platform with credit transfer",
+      "benefits": "University-level courses, credit transfer, skill certification",
+      "eligibility_criteria": "Students seeking higher education and skill development",
+      "documents_required": "Educational qualification, course enrollment",
+      "application_process": "Register on SWAYAM portal",
+      "website_source": "https://swayam.gov.in",
+      "department_ministry": "Ministry of Education",
+      "languages_available": [
+        "English",
+        "Hindi"
+      ],
+      "tags": [
+        "higher_education",
+        "digital",
+        "vocational"
+      ],
+      "last_updated": "2025-07-23T05:41:50.208000",
+      "official_scheme_url": "https://swayam.gov.in"
+    },
+    {
+      "_id": "6880761e4fcbec9a444b3a76",
+      "scheme_name": "National Skill Development Mission - Education Component",
+      "sector": "education",
+      "scheme_type": "central",
+      "description": "Skill development integrated with formal education",
+      "benefits": "Vocational training, industry certification, employment assistance",
+      "eligibility_criteria": "Students and youth seeking skill-based education",
+      "documents_required": "Educational certificates, skill assessment",
+      "application_process": "Register through skill development centers",
+      "website_source": "https://nsdcindia.org",
+      "department_ministry": "Ministry of Skill Development and Entrepreneurship",
+      "languages_available": [
+        "English",
+        "Hindi"
+      ],
+      "tags": [
+        "vocational"
+      ],
+      "last_updated": "2025-07-23T05:41:50.283000",
+      "official_scheme_url": "https://nsdcindia.org"
+    },
+    {
+      "_id": "6880761e4fcbec9a444b3a77",
+      "scheme_name": "Pradhan Mantri Kaushal Vikas Yojana (PMKVY) - Education Integration",
+      "sector": "education",
+      "scheme_type": "central",
+      "description": "Skill development with formal education pathways",
+      "benefits": "Free skill training, certification, monetary rewards, job assistance",
+      "eligibility_criteria": "School dropouts, unemployed youth, students",
+      "documents_required": "Age proof, educational qualification, Aadhaar card",
+      "application_process": "Enroll through PMKVY centers",
+      "website_source": "https://pmkvyofficial.org",
+      "department_ministry": "Ministry of Skill Development and Entrepreneurship",
+      "languages_available": [
+        "English",
+        "Hindi"
+      ],
+      "tags": [
+        "vocational"
+      ],
+      "last_updated": "2025-07-23T05:41:50.384000",
+      "official_scheme_url": "https://pmkvyofficial.org"
+    },
+    {
+      "_id": "6880761e4fcbec9a444b3a78",
+      "scheme_name": "National Fellowship for Other Backward Classes (OBC)",
+      "sector": "education",
+      "scheme_type": "central",
+      "description": "Research fellowships for OBC students in higher education",
+      "benefits": "Monthly fellowship, research grants, book allowance",
+      "eligibility_criteria": "OBC (non-creamy layer) students in M.Phil/PhD programs",
+      "documents_required": "OBC certificate, income certificate, research enrollment",
+      "application_process": "Apply through National Fellowship Portal",
+      "website_source": "https://fellowship.gov.in",
+      "department_ministry": "Ministry of Social Justice and Empowerment",
+      "languages_available": [
+        "English",
+        "Hindi"
+      ],
+      "tags": [
+        "higher_education",
+        "book",
+        "research"
+      ],
+      "last_updated": "2025-07-23T05:41:50.503000",
+      "official_scheme_url": "https://fellowship.gov.in"
+    },
+    {
+      "_id": "6880761e4fcbec9a444b3a79",
+      "scheme_name": "Maulana Azad National Fellowship (MANF)",
+      "sector": "education",
+      "scheme_type": "central",
+      "description": "Research fellowships for minority students",
+      "benefits": "Monthly fellowship, contingency allowance, research support",
+      "eligibility_criteria": "Students from minority communities pursuing M.Phil/PhD",
+      "documents_required": "Minority certificate, research enrollment, academic records",
+      "application_process": "Apply through UGC portal",
+      "website_source": "https://www.ugc.ac.in",
+      "department_ministry": "Ministry of Minority Affairs",
+      "languages_available": [
+        "English",
+        "Hindi"
+      ],
+      "tags": [
+        "minority",
+        "research"
+      ],
+      "last_updated": "2025-07-23T05:41:50.583000",
+      "official_scheme_url": "https://www.ugc.ac.in"
+    },
+    {
+      "_id": "6880761e4fcbec9a444b3a7a",
+      "scheme_name": "National Fellowship for Persons with Disabilities",
+      "sector": "education",
+      "scheme_type": "central",
+      "description": "Research fellowships for students with disabilities",
+      "benefits": "Fellowship amount, special allowances, accessibility support",
+      "eligibility_criteria": "Students with disabilities pursuing higher education research",
+      "documents_required": "Disability certificate, research enrollment, medical reports",
+      "application_process": "Apply through designated fellowship portal",
+      "website_source": "https://www.ugc.ac.in",
+      "department_ministry": "Ministry of Social Justice and Empowerment",
+      "languages_available": [
+        "English",
+        "Hindi"
+      ],
+      "tags": [
+        "research"
+      ],
+      "last_updated": "2025-07-23T05:41:50.677000",
+      "official_scheme_url": "https://www.ugc.ac.in"
+    },
+    {
+      "_id": "6880761e4fcbec9a444b3a7b",
+      "scheme_name": "Rajiv Gandhi National Fellowship (RGNF)",
+      "sector": "education",
+      "scheme_type": "central",
+      "description": "Research fellowships for Scheduled Tribe students",
+      "benefits": "Monthly fellowship, research contingency, equipment support",
+      "eligibility_criteria": "ST students pursuing M.Phil/PhD in recognized universities",
+      "documents_required": "ST certificate, research registration, academic transcripts",
+      "application_process": "Apply through UGC and tribal affairs ministry",
+      "website_source": "https://tribal.nic.in",
+      "department_ministry": "Ministry of Tribal Affairs",
+      "languages_available": [
+        "English",
+        "Hindi"
+      ],
+      "tags": [
+        "research"
+      ],
+      "last_updated": "2025-07-23T05:41:50.753000",
+      "official_scheme_url": "https://tribal.nic.in"
+    },
+    {
+      "_id": "6880761e4fcbec9a444b3a7c",
+      "scheme_name": "Ishan Uday Special Scholarship Scheme",
+      "sector": "education",
+      "scheme_type": "central",
+      "description": "Special scholarships for students from North Eastern states",
+      "benefits": "Full fee waiver, maintenance allowance, special coaching",
+      "eligibility_criteria": "Students from NE states studying outside their home states",
+      "documents_required": "Domicile certificate, admission proof, income certificate",
+      "application_process": "Apply through UGC portal",
+      "website_source": "https://www.ugc.ac.in",
+      "department_ministry": "Ministry of Education",
+      "languages_available": [
+        "English",
+        "Hindi"
+      ],
+      "tags": [
+        "scholarship"
+      ],
+      "last_updated": "2025-07-23T05:41:50.834000",
+      "official_scheme_url": "https://www.ugc.ac.in"
+    },
+    {
+      "_id": "6880761e4fcbec9a444b3a7d",
+      "scheme_name": "National Overseas Scholarship Scheme",
+      "sector": "education",
+      "scheme_type": "central",
+      "description": "Scholarships for overseas higher education",
+      "benefits": "Full tuition fee, living allowance, visa and travel costs",
+      "eligibility_criteria": "SC/ST/OBC students for Masters/PhD abroad",
+      "documents_required": "Admission letter from foreign university, category certificate",
+      "application_process": "Apply through overseas scholarship portal",
+      "website_source": "https://socialjustice.nic.in",
+      "department_ministry": "Ministry of Social Justice and Empowerment",
+      "languages_available": [
+        "English",
+        "Hindi"
+      ],
+      "tags": [
+        "higher_education",
+        "scholarship"
+      ],
+      "last_updated": "2025-07-23T05:41:50.952000",
+      "official_scheme_url": "https://socialjustice.nic.in"
+    },
+    {
+      "_id": "6880761f4fcbec9a444b3a7e",
+      "scheme_name": "National Test for Teaching Aptitude (NTTA)",
+      "sector": "education",
+      "scheme_type": "central",
+      "description": "National level test for teaching aptitude assessment",
+      "benefits": "Teaching qualification, career guidance, professional development",
+      "eligibility_criteria": "Graduates seeking teaching careers",
+      "documents_required": "Educational qualification, teaching interest assessment",
+      "application_process": "Register for NTTA examination",
+      "website_source": "https://ntta.nic.in",
+      "department_ministry": "Ministry of Education",
+      "languages_available": [
+        "English",
+        "Hindi"
+      ],
+      "tags": [],
+      "last_updated": "2025-07-23T05:41:51.032000",
+      "official_scheme_url": "https://ntta.nic.in"
+    },
+    {
+      "_id": "6880761f4fcbec9a444b3a7f",
+      "scheme_name": "Inclusive Education for Disabled at Secondary Stage (IEDSS)",
+      "sector": "education",
+      "scheme_type": "central",
+      "description": "Inclusive education support for students with disabilities",
+      "benefits": "Special equipment, trained teachers, accessible infrastructure",
+      "eligibility_criteria": "Students with disabilities in secondary education",
+      "documents_required": "Disability certificate, school enrollment, assessment reports",
+      "application_process": "Apply through school administration",
+      "website_source": "https://www.education.gov.in",
+      "department_ministry": "Ministry of Education",
+      "languages_available": [
+        "English",
+        "Hindi"
+      ],
+      "tags": [
+        "infrastructure",
+        "teacher",
+        "school"
+      ],
+      "last_updated": "2025-07-23T05:41:51.110000",
+      "official_scheme_url": "https://www.education.gov.in"
+    },
+    {
+      "_id": "6880761f4fcbec9a444b3a80",
+      "scheme_name": "National Programme for Education of Girls at Elementary Level (NPEGEL)",
+      "sector": "education",
+      "scheme_type": "central",
+      "description": "Special focus on girls' education at elementary level",
+      "benefits": "Additional facilities for girls, gender-sensitive environment",
+      "eligibility_criteria": "Girls in elementary education in underperforming districts",
+      "documents_required": "Girl child enrollment, school attendance records",
+      "application_process": "Implementation through schools automatically",
+      "website_source": "https://www.education.gov.in",
+      "department_ministry": "Ministry of Education",
+      "languages_available": [
+        "English",
+        "Hindi"
+      ],
+      "tags": [
+        "girl_education",
+        "school"
+      ],
+      "last_updated": "2025-07-23T05:41:51.220000",
+      "official_scheme_url": "https://www.education.gov.in"
+    },
+    {
+      "_id": "6880761f4fcbec9a444b3a81",
+      "scheme_name": "Kasturba Gandhi Balika Vidyalaya (KGBV)",
+      "sector": "education",
+      "scheme_type": "central",
+      "description": "Residential schools for girls from disadvantaged communities",
+      "benefits": "Free residential education, meals, uniforms, books",
+      "eligibility_criteria": "Girls from SC/ST/OBC/minority communities in rural areas",
+      "documents_required": "Community certificate, rural residence proof, income certificate",
+      "application_process": "Apply through district education offices",
+      "website_source": "https://kgbv.nic.in",
+      "department_ministry": "Ministry of Education",
+      "languages_available": [
+        "English",
+        "Hindi"
+      ],
+      "tags": [
+        "book",
+        "girl_education",
+        "uniform",
+        "school"
+      ],
+      "last_updated": "2025-07-23T05:41:51.297000",
+      "official_scheme_url": "https://kgbv.nic.in"
+    },
+    {
+      "_id": "6880761f4fcbec9a444b3a82",
+      "scheme_name": "Model Residential Schools for Scheduled Castes",
+      "sector": "education",
+      "scheme_type": "central",
+      "description": "Quality residential education for SC students",
+      "benefits": "Free boarding, lodging, education, extracurricular activities",
+      "eligibility_criteria": "SC students with good academic performance",
+      "documents_required": "SC certificate, academic records, family income proof",
+      "application_process": "Apply through state SC welfare departments",
+      "website_source": "https://socialjustice.nic.in",
+      "department_ministry": "Ministry of Social Justice and Empowerment",
+      "languages_available": [
+        "English",
+        "Hindi"
+      ],
+      "tags": [
+        "school"
+      ],
+      "last_updated": "2025-07-23T05:41:51.372000",
+      "official_scheme_url": "https://socialjustice.nic.in"
+    },
+    {
+      "_id": "6880761f4fcbec9a444b3a83",
+      "scheme_name": "Eklavya Model Residential Schools (EMRS)",
+      "sector": "education",
+      "scheme_type": "central",
+      "description": "Quality education for tribal students in residential setup",
+      "benefits": "Modern facilities, quality education, cultural preservation",
+      "eligibility_criteria": "Tribal students in high tribal concentration areas",
+      "documents_required": "ST certificate, tribal area residence, admission test",
+      "application_process": "Apply through tribal welfare departments",
+      "website_source": "https://tribal.nic.in",
+      "department_ministry": "Ministry of Tribal Affairs",
+      "languages_available": [
+        "English",
+        "Hindi"
+      ],
+      "tags": [
+        "school"
+      ],
+      "last_updated": "2025-07-23T05:41:51.461000",
+      "official_scheme_url": "https://tribal.nic.in"
+    },
+    {
+      "_id": "6880761f4fcbec9a444b3a84",
+      "scheme_name": "Scheme for Construction and Running of Hostels for SC/ST Students",
+      "sector": "education",
+      "scheme_type": "central",
+      "description": "Hostel facilities for SC/ST students in higher education",
+      "benefits": "Subsidized accommodation, mess facilities, study environment",
+      "eligibility_criteria": "SC/ST students in colleges and universities",
+      "documents_required": "Caste certificate, college admission proof, income certificate",
+      "application_process": "Apply through college hostels or state welfare departments",
+      "website_source": "https://socialjustice.nic.in",
+      "department_ministry": "Ministry of Social Justice and Empowerment",
+      "languages_available": [
+        "English",
+        "Hindi"
+      ],
+      "tags": [
+        "infrastructure",
+        "higher_education"
+      ],
+      "last_updated": "2025-07-23T05:41:51.554000",
+      "official_scheme_url": "https://socialjustice.nic.in"
+    },
+    {
+      "_id": "6880761f4fcbec9a444b3a85",
+      "scheme_name": "Financial Assistance for Education of Wards of Armed Forces Personnel",
+      "sector": "education",
+      "scheme_type": "central",
+      "description": "Educational support for children of defense personnel",
+      "benefits": "Tuition fee assistance, educational allowances, coaching support",
+      "eligibility_criteria": "Children of serving and ex-servicemen",
+      "documents_required": "Service certificate, educational records, family details",
+      "application_process": "Apply through respective service headquarters",
+      "website_source": "https://www.mod.gov.in",
+      "department_ministry": "Ministry of Defence",
+      "languages_available": [
+        "English",
+        "Hindi"
+      ],
+      "tags": [],
+      "last_updated": "2025-07-23T05:41:51.629000",
+      "official_scheme_url": "https://www.mod.gov.in"
+    },
+    {
+      "_id": "6880761f4fcbec9a444b3a86",
+      "scheme_name": "Central Sector Scheme of Scholarships for College and University Students",
+      "sector": "education",
+      "scheme_type": "central",
+      "description": "Merit-based scholarships for higher education students",
+      "benefits": "Annual scholarship amount, academic recognition",
+      "eligibility_criteria": "Students in higher education with excellent academic records",
+      "documents_required": "Academic transcripts, college enrollment, merit ranking",
+      "application_process": "Apply through National Scholarship Portal",
+      "website_source": "https://scholarships.gov.in",
+      "department_ministry": "Ministry of Education",
+      "languages_available": [
+        "English",
+        "Hindi"
+      ],
+      "tags": [
+        "higher_education",
+        "scholarship",
+        "merit_based"
+      ],
+      "last_updated": "2025-07-23T05:41:51.704000",
+      "official_scheme_url": "https://scholarships.gov.in"
+    },
+    {
+      "_id": "6880761f4fcbec9a444b3a87",
+      "scheme_name": "Merit-cum-Means Scholarship for Professional and Technical Courses CS",
+      "sector": "education",
+      "scheme_type": "central",
+      "description": "Scholarships for professional and technical education",
+      "benefits": "Course fee assistance, maintenance allowance, equipment support",
+      "eligibility_criteria": "Students in recognized professional/technical courses",
+      "documents_required": "Course admission proof, income certificate, merit criteria",
+      "application_process": "Apply through NSP portal",
+      "website_source": "https://scholarships.gov.in",
+      "department_ministry": "Ministry of Education",
+      "languages_available": [
+        "English",
+        "Hindi"
+      ],
+      "tags": [
+        "merit_based",
+        "scholarship",
+        "technical"
+      ],
+      "last_updated": "2025-07-23T05:41:51.777000",
+      "official_scheme_url": "https://scholarships.gov.in"
+    },
+    {
+      "_id": "6880761f4fcbec9a444b3a88",
+      "scheme_name": "Prime Minister's Special Scholarship Scheme (PMSSS) for J&K",
+      "sector": "education",
+      "scheme_type": "central",
+      "description": "Special scholarships for students from Jammu & Kashmir",
+      "benefits": "Full fee waiver, maintenance allowance, special support",
+      "eligibility_criteria": "Students from J&K studying outside the state",
+      "documents_required": "J&K domicile, college admission, income certificate",
+      "application_process": "Apply through PMSSS portal",
+      "website_source": "https://pmsss.nic.in",
+      "department_ministry": "Ministry of Education",
+      "languages_available": [
+        "English",
+        "Hindi"
+      ],
+      "tags": [
+        "scholarship"
+      ],
+      "last_updated": "2025-07-23T05:41:51.868000",
+      "official_scheme_url": "https://pmsss.nic.in"
+    },
+    {
+      "_id": "6880761f4fcbec9a444b3a89",
+      "scheme_name": "Scheme for Providing Quality Education in Madrasas (SPQEM)",
+      "sector": "education",
+      "scheme_type": "central",
+      "description": "Quality improvement in madrasa education",
+      "benefits": "Teacher training, infrastructure development, curriculum enhancement",
+      "eligibility_criteria": "Madrasas and their students across India",
+      "documents_required": "Madrasa registration, student enrollment details",
+      "application_process": "Apply through state madrasa boards",
+      "website_source": "https://www.education.gov.in",
+      "department_ministry": "Ministry of Education",
+      "languages_available": [
+        "English",
+        "Hindi"
+      ],
+      "tags": [
+        "infrastructure",
+        "teacher",
+        "vocational"
+      ],
+      "last_updated": "2025-07-23T05:41:51.940000",
+      "official_scheme_url": "https://www.education.gov.in"
+    },
+    {
+      "_id": "688076204fcbec9a444b3a8a",
+      "scheme_name": "Vocational Education and Training (VET) Integration",
+      "sector": "education",
+      "scheme_type": "central",
+      "description": "Integration of vocational education with mainstream education",
+      "benefits": "Skill certification, industry exposure, employment linkages",
+      "eligibility_criteria": "Students in classes IX-XII seeking vocational skills",
+      "documents_required": "School enrollment, vocational course selection",
+      "application_process": "Enroll through schools offering vocational education",
+      "website_source": "https://www.education.gov.in",
+      "department_ministry": "Ministry of Education",
+      "languages_available": [
+        "English",
+        "Hindi"
+      ],
+      "tags": [
+        "vocational"
+      ],
+      "last_updated": "2025-07-23T05:41:52.020000",
+      "official_scheme_url": "https://www.education.gov.in"
+    }
+  ]
+}
